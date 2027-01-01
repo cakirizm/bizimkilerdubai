@@ -1,0 +1,84 @@
+Kira artışı|Rent increase|زيادة الإيجار
+Kayıp, bulundu|Lost & found|مفقودات وموجودات
+Eşya, evcil hayvan|Items, pets|أغراض وحيوانات أليفة
+Başıma bir iş geldi|Something went wrong|واجهت مشكلة
+Kira zammı, kayıp eşya, sahte iş, ödenmeyen maaş|Rent rise, lost items, fake jobs, unpaid salary|زيادة إيجار، مفقودات، وظائف وهمية، راتب متأخر
+En fazla ne kadar artırabilir?|What's the most they can raise it?|ما أقصى زيادة ممكنة؟
+Hangisi? Dokun, ne yapacağını gör.|Which one? Tap to see what to do.|أيها؟ اضغط لترى ما عليك فعله.
+Ev sahibi kirayı artırmak istiyor|My landlord wants to raise the rent|المالك يريد زيادة الإيجار
+Artış ancak sözleşme yenilenirken olur. En az # gün önce yazılı haber vermesi gerekir.|Rent can only rise at renewal. They must tell you in writing at least # days before.|الزيادة عند التجديد فقط، ويجب إبلاغك كتابيًا قبل # يومًا على الأقل.
+Ne kadar artırabileceğini Dubai Land Department’ın kira endeksi belirler. Kiran endekse yakınsa artış çıkmaz.|The Dubai Land Department rent index sets how much. If your rent is close to the index, there is no increase.|يحدد مؤشر الإيجار لدى دائرة الأراضي مقدار الزيادة. إن كان إيجارك قريبًا من المؤشر فلا زيادة.
+Anlaşamazsan Kira Uyuşmazlık Merkezi’ne başvurabilirsin.|If you can't agree, you can apply to the Rental Disputes Center.|إن لم تتفقا يمكنك التوجه إلى مركز فض المنازعات الإيجارية.
+Kira endeksine bak|Check the rent index|راجع مؤشر الإيجار
+Kira Uyuşmazlık Merkezi|Rental Disputes Center|مركز فض المنازعات الإيجارية
+Artışı hesapla|Calculate the increase|احسب الزيادة
+Ev sahibi çıkmamı istiyor|My landlord wants me out|المالك يريد إخراجي
+Satış veya kendi kullanımı için sözleşme bitişinde çıkarmak isterse # ay önceden, noter veya taahhütlü postayla bildirmesi gerekir.|To evict you at the end of the contract to sell or for own use, they must give # months' notice through a notary or registered mail.|للإخلاء عند انتهاء العقد للبيع أو للاستخدام الشخصي يجب الإخطار قبل # شهرًا عبر الكاتب العدل أو البريد المسجل.
+WhatsApp mesajı bu bildirimin yerine geçmez.|A WhatsApp message does not replace this notice.|رسالة واتساب لا تغني عن هذا الإخطار.
+Kira ödenmezse durum farklıdır, o zaman çok daha kısa sürede dava açılabilir.|Unpaid rent is different; a case can be filed much sooner.|عدم دفع الإيجار حالة مختلفة ويمكن رفع دعوى في مدة أقصر بكثير.
+Depozitomu geri vermiyorlar|They won't return my deposit|لا يعيدون مبلغ التأمين
+Ev girdiğin gibiyse ve fatura borcun yoksa depozito iade edilir. Normal yıpranma kesilmez.|The deposit is returned if the home is as you found it and no bills are owed. Normal wear can't be deducted.|يُعاد التأمين إن كان البيت كما استلمته ولا فواتير عليك. لا يُخصم الاستهلاك العادي.
+Önce yazılı iste. Giriş ve çıkış fotoğraflarını ekle.|Ask in writing first. Attach move-in and move-out photos.|اطلبه كتابيًا أولًا وأرفق صور الدخول والخروج.
+Olmazsa Kira Uyuşmazlık Merkezi’ne başvur. Harç, istenen tutarın %#’i, en az # AED. Ejari ve Emirates ID gerekir.|If that fails, apply to the Rental Disputes Center. The fee is #% of the amount, minimum # AED. You need Ejari and Emirates ID.|إن لم ينجح فتوجه إلى مركز فض المنازعات الإيجارية. الرسم #% من المبلغ وبحد أدنى # درهم. يلزم إيجاري والهوية.
+Bir şey kaybettim|I lost something|فقدت شيئًا
+Takside, metroda veya otobüste kaldıysa RTA’yı ara: # #. Plaka veya saat işe yarar.|If it was left in a taxi, metro or bus, call RTA: # #. The plate or time helps.|إن بقي في تاكسي أو مترو أو حافلة فاتصل بهيئة الطرق: # #. رقم اللوحة أو الوقت يفيد.
+Başka yerde kaybettiysen Dubai Police uygulamasından kayıp bildir, kayıp belgesi al.|If lost elsewhere, report it in the Dubai Police app and get a lost certificate.|إن فقدته في مكان آخر فأبلغ عبر تطبيق شرطة دبي واحصل على شهادة فقدان.
+Pasaportsa önce polis, sonra konsolosluk.|For a passport, police first, then the consulate.|للجواز: الشرطة أولًا ثم القنصلية.
+RTA’yı ara|Call RTA|اتصل بهيئة الطرق
+Dubai Polisi|Dubai Police|شرطة دبي
+Kayıp ilanı ver|Post a lost ad|انشر إعلان فقدان
+İş teklifi sahte olabilir|The job offer may be fake|قد يكون عرض العمل وهميًا
+Gerçek teklif bakanlığın formuyla gelir, üstünde seri numarası ve barkod olur. Numarayı MOHRE’den sorgula: # # #.|A real offer comes on the ministry's form with a serial number and barcode. Check the number with MOHRE: # # #.|العرض الحقيقي يأتي على نموذج الوزارة برقم تسلسلي وباركود. تحقق من الرقم لدى MOHRE: # # #.
+İş için para isteyen teklife güvenme. Vize masrafı işverenindir.|Don't trust an offer that asks for money. Visa costs are the employer's.|لا تثق بعرض يطلب مالًا. تكاليف التأشيرة على صاحب العمل.
+Serbest bölgelerde belge farklı olabilir, bölgenin kendisine sor.|Free zones may use a different document; ask the zone itself.|قد تختلف الوثيقة في المناطق الحرة، فاسأل المنطقة نفسها.
+MOHRE’yi ara|Call MOHRE|اتصل بـ MOHRE
+Dolandırıldım|I was scammed|تعرضت للاحتيال
+Hemen bankanı ara, kartı ve transferi durdurmaya çalış.|Call your bank at once and try to stop the card and transfer.|اتصل بالبنك فورًا وحاول إيقاف البطاقة والتحويل.
+Mesajların, ilanın ve ödemenin ekran görüntüsünü al, silme.|Screenshot the messages, ad and payment; don't delete them.|صوّر الرسائل والإعلان والدفع ولا تحذفها.
+Dubai Polisi’nin siber suç sayfasından bildir veya #’i ara.|Report it on the Dubai Police cybercrime page or call #.|أبلغ عبر صفحة الجرائم الإلكترونية لشرطة دبي أو اتصل بـ #.
+Siber suç bildir|Report cybercrime|أبلغ عن جريمة إلكترونية
+#’i ara|Call #|اتصل بـ #
+Maaşım ödenmiyor|My salary isn't being paid|راتبي لا يُدفع
+Sözleşmeni, banka dökümünü ve yazışmaları topla.|Collect your contract, bank statement and messages.|اجمع العقد وكشف الحساب والمراسلات.
+MOHRE’ye şikâyet ücretsiz. Uygulamasından, sitesinden veya telefonla yapılır.|Complaints to MOHRE are free, by app, website or phone.|الشكوى لدى MOHRE مجانية عبر التطبيق أو الموقع أو الهاتف.
+Serbest bölgede çalışıyorsan bölgenin kendi idaresine de sor.|If you work in a free zone, ask its authority too.|إن كنت تعمل في منطقة حرة فاسأل إدارتها أيضًا.
+Yaşayan birine sor|Ask someone who's been through it|اسأل من مرّ بذلك
+Forumda sor, aynısını yaşayan anlatsın. İsim, adres ve belge numarası yazma.|Ask on the forum. Don't write names, addresses or document numbers.|اسأل في المنتدى ولا تكتب أسماء أو عناوين أو أرقام وثائق.
+Türk avukatlar|Turkish lawyers|محامون أتراك
+Genel bilgidir, hukuki görüş değildir. Ocak #’de kontrol edildi.|General information, not legal advice. Checked in January #.|معلومات عامة وليست استشارة قانونية. تمت المراجعة في يناير #.
+Şimdiki yıllık kiran, AED|Your current yearly rent, AED|إيجارك السنوي الحالي بالدرهم
+Endeksteki kira, AED|Rent in the index, AED|الإيجار في المؤشر بالدرهم
+Bunu|Get this from the rent index on the|خذه من مؤشر الإيجار في موقع
+sitesindeki veya Dubai REST uygulamasındaki kira endeksinden al. İlan fiyatı sayılmaz.|site or in the Dubai REST app. Listing prices don't count.|أو في تطبيق Dubai REST. أسعار الإعلانات لا تُحتسب.
+Sözleşmen ne zaman bitiyor? (istersen)|When does your contract end? (optional)|متى ينتهي عقدك؟ (اختياري)
+Dubai’deki konutlar için. Sözleşmende farklı bir bildirim süresi yazıyorsa o geçerli olabilir. Genel bilgidir, hukuki görüş değildir.|For homes in Dubai. If your contract sets a different notice period, that may apply. General information, not legal advice.|للمساكن في دبي. إن نص عقدك على مدة إخطار مختلفة فقد تسري. معلومات عامة وليست استشارة قانونية.
+Ev sahibiyle anlaşamıyorum|I can't agree with my landlord|لا أتفق مع المالك
+En fazla %#|At most #%|بحد أقصى #%
+Artış yapılamaz|No increase allowed|لا تجوز الزيادة
+yeni kiran en fazla # AED olabilir|your new rent can be at most # AED|إيجارك الجديد بحد أقصى # درهم
+kiran endekse yakın veya üstünde|your rent is close to or above the index|إيجارك قريب من المؤشر أو أعلى
+Haber verme süresi * tarihinde doldu. O güne kadar yazılı haber gelmediyse bu yenilemede artış uygulanmaz.|The notice deadline passed on *. If you had no written notice by then, no increase applies at this renewal.|انتهت مهلة الإخطار في *. إن لم يصلك إخطار كتابي حتى ذلك اليوم فلا زيادة في هذا التجديد.
+Artış istiyorsa en geç * tarihine kadar yazılı haber vermeli.|To raise the rent they must tell you in writing by *.|لزيادة الإيجار يجب إبلاغك كتابيًا حتى * كحد أقصى.
+Bitiş tarihini yaz, # gün kala hatırlatalım. Kira sözleşmesini # gün kala hatırlatırız, zam için # gün kuralı var.|Enter the expiry date and we'll remind you # days before. For a tenancy contract it's # days, because rent changes need # days' notice.|اكتب تاريخ الانتهاء وسنذكّرك قبل # يومًا. ولعقد الإيجار قبل # يوم، لأن تغيير الإيجار يحتاج إخطارًا قبل # يومًا.
+Dubai’de Türk kadınlar|Turkish women in Dubai|نساء تركيات في دبي
+Dayanışma, tavsiye ve çay buluşmaları. Katılmak yönetici onayıyla.|Support, advice and tea meetups. Joining needs approval.|تضامن ونصائح ولقاءات شاي. الانضمام بموافقة المشرف.
+Fırsat ve indirimler|Deals and discounts|عروض وخصومات
+Gördüğün indirimi yaz, nerede ve ne zamana kadar olduğunu ekle.|Share a discount you saw, where it is and until when.|اكتب الخصم الذي رأيته ومكانه ومدته.
+Evcil hayvanlar|Pets|الحيوانات الأليفة
+Veteriner, bakıcı, kayıp ve sahiplendirme.|Vets, sitters, lost pets and adoption.|بيطري ورعاية ومفقودات وتبنٍّ.
+Hobi kulüpleri|Hobby clubs|نوادي الهوايات
+Dalış, müzik, kitap, fotoğraf. Aynı şeyi seven birini bul.|Diving, music, books, photography. Find someone who likes the same.|غوص وموسيقى وكتب وتصوير. ابحث عمن يحب ما تحب.
+Türkçe öğrenenler|Turkish learners|متعلمو التركية
+Türkçe öğrenmek veya pratik yapmak isteyenlerle tanış.|Meet people who want to learn or practise Turkish.|تعرّف على من يريد تعلم التركية أو ممارستها.
+Ev sahibi kirayı artırmak isteyince ne yaptınız?|What did you do when your landlord wanted more rent?|ماذا فعلتم عندما أراد المالك زيادة الإيجار؟
+# gün kuralını ve endeksi kullanan oldu mu, sonuç ne oldu?|Did anyone use the #-day rule and the index? How did it end?|هل استخدم أحد قاعدة # يومًا والمؤشر؟ وما النتيجة؟
+Depozitonuzu geri alabildiniz mi?|Did you get your deposit back?|هل استرددتم مبلغ التأمين؟
+Çıkarken neye dikkat etmeli, kaç günde geri geldi?|What to watch for when moving out, and how long did it take?|ما الذي يجب الانتباه له عند الخروج، وكم استغرق؟
+Bu hafta gördüğünüz en iyi indirim ne?|What's the best discount you saw this week?|ما أفضل خصم رأيتموه هذا الأسبوع؟
+Market, mobilya, çocuk kıyafeti. Yerini ve son gününü yazın.|Groceries, furniture, children's clothes. Add the place and last day.|بقالة وأثاث وملابس أطفال. اكتبوا المكان وآخر يوم.
+Yetişkinler için Türkçe dersi veren var mı?|Does anyone teach Turkish to adults?|هل من يدرّس التركية للكبار؟
+Eşi veya arkadaşı Türkçe öğrenmek isteyenler çok soruyor.|People whose partner or friend wants to learn often ask.|كثيرون يسألون لأن شريكهم أو صديقهم يريد التعلم.
+Türkiye’den kedi, köpek getiren var mı?|Has anyone brought a cat or dog from Türkiye?|هل أحضر أحد قطة أو كلبًا من تركيا؟
+Hangi belgeler istendi, ne kadar sürdü, kaça mal oldu?|Which documents, how long and how much did it cost?|ما الوثائق المطلوبة وكم استغرق وكم كلّف؟
+Aile hekiminizden memnun musunuz?|Are you happy with your family doctor?|هل أنتم راضون عن طبيب الأسرة؟
+Sigortanızın kabul edildiği yeri de yazarsanız iyi olur.|It helps to say where your insurance is accepted.|يفيد ذكر المكان الذي يقبل تأمينكم.

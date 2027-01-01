@@ -1,0 +1,3823 @@
+{
+ "venues": {
+  "nusret": {
+   "name": "Nusr-Et Steakhouse",
+   "cat": "restoran",
+   "area": "Four Seasons Resort, Jumeirah",
+   "phone": "+971 4 407 4100",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "et",
+    "ozel"
+   ],
+   "ig": "wearenusret",
+   "desc": "Nusret’in et lokantası, Four Seasons içinde.",
+   "hours": "Her gün 12:00-00:30",
+   "web": "https://www.nusr-et.com.tr/en/restaurants/dubai",
+   "pr": 3,
+   "eat": [
+    "Lokum bonfile",
+    "Baklava"
+   ]
+  },
+  "gunaydin": {
+   "name": "Günaydın",
+   "cat": "restoran",
+   "desc": "Et ağırlıklı, Souk Al Bahar şubesi Dubai Fountain manzaralı.",
+   "ig": "gunaydindubai",
+   "web": "https://gunaydindubai.com",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Souk Al Bahar",
+     "a": "Souk Al Bahar, Downtown",
+     "p": "+971 4 554 0700",
+     "h": "Paz-Per 12:00-01:00, Cum-Cmt 09:30-01:00"
+    },
+    {
+     "n": "Bluewaters",
+     "a": "Bluewaters Island",
+     "p": "+971 4 453 7937",
+     "h": "Pzt-Cum 11:30-24:00, Cmt-Paz 09:00-24:00"
+    }
+   ],
+   "tags": [
+    "et",
+    "kebap",
+    "manzara",
+    "ozel"
+   ],
+   "menu": "https://gunaydindubai.com",
+   "pr": 3,
+   "eat": [
+    "Kebap çeşitleri",
+    "Künefe"
+   ]
+  },
+  "bosporus": {
+   "name": "Bosporus",
+   "cat": "restoran",
+   "ig": "thebosporus",
+   "web": "https://thebosporus.com",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "JBR",
+     "a": "The Beach, JBR",
+     "p": "+971 4 380 8090"
+    },
+    {
+     "n": "Dubai Mall",
+     "a": "The Dubai Mall",
+     "p": "+971 4 380 8090"
+    },
+    {
+     "n": "Boulevard",
+     "a": "Downtown Boulevard",
+     "p": "+971 4 380 8090"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall",
+     "p": "+971 4 380 8090"
+    },
+    {
+     "n": "Mirdif",
+     "a": "City Centre Mirdif",
+     "p": "+971 4 380 8090"
+    },
+    {
+     "n": "Silicon Central",
+     "a": "Silicon Central Mall",
+     "p": "+971 4 380 8090"
+    }
+   ],
+   "tags": [
+    "kahvalti",
+    "kebap",
+    "aile"
+   ],
+   "desc": "Dubai’nin en yaygın Türk restoran zinciri. Kahvaltı, pide, kebap ve tatlı, manzaralı şubeler.",
+   "menu": "https://thebosporus.com",
+   "wa": "97143808090",
+   "pr": 2,
+   "eat": [
+    "Serpme kahvaltı",
+    "Pide",
+    "Künefe"
+   ]
+  },
+  "zouzou": {
+   "name": "Zouzou",
+   "cat": "restoran",
+   "desc": "Türk ve Lübnan mutfağı.",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Jumeirah 1",
+     "a": "47A Street, villa 1, Jumeirah 1",
+     "p": "+971 4 343 0093"
+    },
+    {
+     "n": "Dubai Mall",
+     "a": "Dubai Mall, LG 092, fıskiye tarafı",
+     "p": "+971 4 394 6394"
+    },
+    {
+     "n": "JBR",
+     "a": "The Beach, 3401, JBR",
+     "p": "+971 4 564 0778"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall, 1. kat, 004",
+     "p": "+971 4 221 1900"
+    }
+   ],
+   "web": "https://zouzoudubai.com",
+   "tags": [
+    "kebap",
+    "aile"
+   ],
+   "menu": "https://zouzoudubai.com",
+   "pr": 2,
+   "eat": [
+    "Karışık ızgara",
+    "Meze"
+   ]
+  },
+  "turkish-village": {
+   "name": "Turkish Village",
+   "cat": "restoran",
+   "ig": "turkishvillage",
+   "web": "https://turkishvillage.com",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Jumeirah 1",
+     "a": "Jumeirah Beach Road, Spinneys yanı, Jumeirah 1",
+     "p": "+971 4 344 9955",
+     "h": "Her gün 09:00-24:00"
+    },
+    {
+     "n": "Festival City",
+     "a": "Dubai Festival City Mall, Festival Bay, zemin kat",
+     "p": "+971 4 344 9955",
+     "h": "Her gün 08:00-24:00"
+    }
+   ],
+   "tags": [
+    "kahvalti",
+    "kebap",
+    "aile"
+   ],
+   "desc": "Dubai’nin eski Türk restoranlarından. Kebap, pide, tatlı; altında Türk marketi var.",
+   "wa": "97143449955",
+   "pr": 2,
+   "eat": [
+    "Menemen",
+    "Beyti",
+    "Bir metrelik pide"
+   ]
+  },
+  "grand-bazaar": {
+   "name": "Grand Bazaar Turkish Restaurant",
+   "cat": "restoran",
+   "area": "City Centre Me'aisem",
+   "phone": "+971 4 568 2845",
+   "ig": "grandbazaaruae",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kahvalti",
+    "aile"
+   ],
+   "desc": "City Centre Me’aisem içinde Türk restoranı, kahvaltı ve ızgara.",
+   "hours": "Her gün 09:00-22:30",
+   "pr": 2,
+   "eat": [
+    "Kahvaltı",
+    "Izgara"
+   ]
+  },
+  "kapadokya": {
+   "name": "Kapadokya Turkish Kitchen",
+   "cat": "restoran",
+   "area": "Rose Park Hotel, Al Barsha",
+   "phone": "+971 4 220 4528",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kebap"
+   ],
+   "ig": "kapadokyadubai",
+   "hours": "Her gün 10:00-24:00",
+   "desc": "Kebap, ızgara ve testi kebabı arayanlara Al Barsha’da klasik adres.",
+   "web": "https://kapadokyadubai.com",
+   "pr": 2,
+   "eat": [
+    "Testi kebabı",
+    "Karışık ızgara"
+   ]
+  },
+  "masa": {
+   "name": "Masa Turkish Eatery",
+   "cat": "restoran",
+   "area": "MENA Apart Hotel, Al Barsha 1",
+   "phone": "+971 4 408 8013",
+   "ig": "masaturkisheatery",
+   "src": "web",
+   "at": 1798760000000,
+   "st": "no",
+   "desc": "Kapanmış olabilir: aynı otelde artık Lokanta 1928 var.",
+   "note": "Yerinde artık Lokanta 1928 var."
+  },
+  "levantish": {
+   "name": "Levant'ish",
+   "cat": "restoran",
+   "area": "Baghdad Street",
+   "phone": "+971 4 265 7557",
+   "src": "web",
+   "at": 1798760000000,
+   "st": "no",
+   "desc": "Türk lokantası değil ve adı değişmiş görünüyor.",
+   "note": "Türk lokantası değil, adı da değişmiş."
+  },
+  "baba-iskender": {
+   "name": "Baba İskender",
+   "cat": "restoran",
+   "area": "Dubai Festival City, yemek katı",
+   "phone": "+971 4 320 4332",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kebap",
+    "pide",
+    "aile"
+   ],
+   "ig": "sultanbabaiskender",
+   "desc": "AVM’de tereyağlı iskender ve pide.",
+   "hours": "Her gün 12:00-24:00",
+   "pr": 2,
+   "eat": [
+    "İskender",
+    "Kıymalı kaşarlı pide"
+   ]
+  },
+  "sirali": {
+   "name": "Sıralı Dubai",
+   "cat": "restoran",
+   "area": "Al Habtoor City, Business Bay",
+   "phone": "+971 58 582 7092",
+   "desc": "Modern kebapçı, sıcak simitle açılış.",
+   "ig": "siralikebapdubai",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kebap",
+    "ozel"
+   ],
+   "hours": "Her gün 16:00-01:00",
+   "pr": 3,
+   "eat": [
+    "Adana",
+    "Sıcak simit",
+    "Kuzu kol"
+   ]
+  },
+  "besh": {
+   "name": "BESH Turkish Kitchen",
+   "cat": "restoran",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kahvalti"
+   ],
+   "area": "Sheraton Mall of the Emirates, Al Barsha 1",
+   "ig": "beshdubai",
+   "phone": "+971 4 377 2353",
+   "desc": "Otel içinde Türk restoranı, açık büfe kahvaltı.",
+   "hours": "Her gün 12:30-22:30",
+   "pr": 2,
+   "eat": [
+    "Açık büfe kahvaltı"
+   ]
+  },
+  "ruya": {
+   "name": "Rüya Dubai",
+   "cat": "restoran",
+   "area": "The St. Regis, The Palm",
+   "ig": "ruyadubai",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 218 0065",
+   "desc": "Modern Anadolu mutfağı, otel restoranı.",
+   "hours": "Her gün 12:00-23:00",
+   "web": "https://ruyarestaurants.com/dubai/",
+   "team": [
+    "Gökhan Çökelez, şef"
+   ],
+   "pr": 3,
+   "eat": [
+    "Keskek",
+    "Cağ kebabı",
+    "Midye dolma"
+   ],
+   "tags": [
+    "ozel"
+   ]
+  },
+  "babaji": {
+   "name": "Babaji",
+   "cat": "restoran",
+   "area": "43 Al Safa Street, Al Wasl",
+   "phone": "+971 4 385 4605",
+   "src": "web",
+   "at": 1798760000000,
+   "st": "no",
+   "desc": "Kapanmış olabilir, arayıp teyit et.",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "huqqa": {
+   "name": "Huqqa",
+   "cat": "restoran",
+   "area": "Fashion Avenue, 3. kat, The Dubai Mall, Downtown",
+   "desc": "Dubai Mall’da fıskiye tarafında kahvaltı, kahve ve akşam yemeği.",
+   "ig": "huqqame",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kahvalti",
+    "ozel"
+   ],
+   "phone": "+971 800 48772",
+   "web": "https://www.huqqa.com/dubai-huqqa/",
+   "hours": "Her gün 10:00-02:00",
+   "wa": "971521733376",
+   "pr": 3,
+   "eat": [
+    "Serpme kahvaltı",
+    "Lahmacun"
+   ]
+  },
+  "mado": {
+   "name": "MADO",
+   "cat": "kafe",
+   "src": "web",
+   "at": 1,
+   "web": "https://mado.ae",
+   "desc": "Kahvaltı, tatlı ve Maraş dondurması.",
+   "branches": [
+    {
+     "n": "Dubai Mall",
+     "a": "The District, Dubai Mall",
+     "p": "+971 4 388 2588",
+     "h": "Pzt-Per 09:00-24:00, Cum-Paz 09:00-01:00"
+    },
+    {
+     "n": "Jumeirah",
+     "a": "553 Jumeirah Street, Umm Suqeim 1",
+     "p": "+971 4 222 2338",
+     "h": "Her gün 08:00-01:00"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall, 1. kat",
+     "p": "+971 4 343 5400",
+     "h": "Pzt-Per 09:00-24:00, Cum-Paz 09:00-01:00"
+    }
+   ],
+   "tags": [
+    "tatli",
+    "kahvalti",
+    "aile"
+   ],
+   "ig": "madouae",
+   "pr": 2,
+   "eat": [
+    "Kahvaltı",
+    "Maraş dondurması"
+   ]
+  },
+  "bakkal": {
+   "name": "Bakkal Turkish Grocery",
+   "cat": "market",
+   "area": "Turkish Village zemin katı, Jumeirah 1",
+   "desc": "Türkiye'den gelen taze, kuru ve dondurulmuş ürünler.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "gurme"
+   ]
+  },
+  "istanbul-supermarket": {
+   "name": "Istanbul Supermarket",
+   "cat": "market",
+   "area": "Baghdad Street, Al Nahda 2",
+   "src": "web",
+   "at": 1,
+   "desc": "Al Nahda’da geç saate kadar açık, Türk ürünleri bulabileceğin büyük market.",
+   "tags": [
+    "buyuk"
+   ]
+  },
+  "mahalle": {
+   "name": "Mahalle",
+   "cat": "market",
+   "desc": "Türk marketi.",
+   "src": "web",
+   "at": 1,
+   "area": "The Elite Business Centre, Al Barsha 1",
+   "tags": [
+    "gurme"
+   ]
+  },
+  "turquaz": {
+   "name": "Turquaz Gourmet",
+   "cat": "market",
+   "area": "Hamad Saif Building, Jumeirah Street, Umm Suqeim 2",
+   "desc": "Peynir, zeytin, çay ve tatlı. Mobil uygulaması da var.",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 298 4621",
+   "hours": "Her gün 08:00-24:00",
+   "tags": [
+    "teslimat",
+    "gurme"
+   ]
+  },
+  "antiochia": {
+   "name": "Antiochia Turkish Gents Salon",
+   "cat": "berber",
+   "src": "web",
+   "at": 1,
+   "desc": "Al Jaddaf ve Al Barsha’da Türk erkek kuaförü.",
+   "tags": [
+    "erkek"
+   ],
+   "branches": [
+    {
+     "n": "Al Jaddaf",
+     "a": "Al Jaddaf",
+     "p": ""
+    },
+    {
+     "n": "Al Barsha",
+     "a": "1st Street, Al Barsha 1",
+     "p": "",
+     "h": "Her gün 10:00-23:00"
+    }
+   ]
+  },
+  "adres": {
+   "name": "Adres Turkish Gents Salon",
+   "cat": "berber",
+   "area": "Al Barsha 1, Al Raha binası, dükkân 4",
+   "phone": "+971 4 399 0686",
+   "desc": "2009'dan beri açık.",
+   "web": "https://adresgentssalon.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "erkek"
+   ],
+   "hours": "Cmt-Per 09:00-22:00, Cum 10:30-22:00"
+  },
+  "barberhouse": {
+   "name": "The Barber House",
+   "cat": "berber",
+   "desc": "Marina şubesinde üç Türk usta var. Sitesinden isim seçerek randevu alınıyor, eve de geliyorlar.",
+   "web": "https://thebarberhouse.ae",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Marina",
+     "a": "Marinascape Mall 11A, Dubai Marina",
+     "p": "+971 55 697 2614"
+    },
+    {
+     "n": "JLT",
+     "a": "Saba Tower 2, Cluster Q, JLT",
+     "p": "+971 58 203 2070"
+    }
+   ],
+   "ig": "thebarberhouse.dxb",
+   "hours": "Marina 09:00-23:00, JLT 09:00-24:00",
+   "tags": [
+    "erkek"
+   ],
+   "team": [
+    "Onur, klasik kesim ve sıcak havlulu tıraş",
+    "Bedirhan, berber",
+    "İsmail, berber"
+   ]
+  },
+  "hola": {
+   "name": "Hola Gents Salon",
+   "cat": "berber",
+   "area": "Vita Mall, dükkân 3, Al Wasl Road, Jumeirah",
+   "desc": "Türk işletmesi.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "erkek"
+   ],
+   "team": [
+    "Emir, berber"
+   ]
+  },
+  "drfk": {
+   "name": "DRFK Turkish International",
+   "cat": "saglik",
+   "area": "Villa 2, Al Athar Street, Jumeirah 3",
+   "desc": "Türk tıp merkezi: diş, estetik, cerrahi. Birden fazla adresi görünüyor, gitmeden ara.",
+   "web": "https://drfk.ae",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 882 1015",
+   "tags": [
+    "dis",
+    "hastane",
+    "cocuk",
+    "estetik"
+   ],
+   "hours": "Her gün 09:00-18:00",
+   "team": [
+    "Dr. Fatih Kırar, beyin cerrahisi",
+    "Dr. Haticenur Kırar, çocuk",
+    "Dr. Mehmet Öztürk, çocuk",
+    "Dr. Kübra Ece Kalafatlar, plastik cerrahi",
+    "Dr. Sedef Gökçe Şenocak Gökçeoğlu, genel"
+   ]
+  },
+  "tosun": {
+   "name": "Dr. Tosun Dental Clinic",
+   "cat": "saglik",
+   "area": "Villa 886, Al Wasl Road, Umm Suqeim 1",
+   "desc": "Türk hekimlerin kurduğu diş ve ortodonti kliniği, kadro Türkçe konuşuyor.",
+   "web": "https://drtosundental.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "dis"
+   ],
+   "team": [
+    "Dr. Yahya Şerif Tosun, ortodonti",
+    "Dr. Dilşad Özdoğan",
+    "Dr. Bülent Özdoğan",
+    "Dr. Sevinç Behruzoğlu"
+   ],
+   "phone": "+971 4 343 5051",
+   "hours": "Pzt 08:00-18:00, Sal 09:00-19:00, Çar 08:00-18:00, Per 09:00-19:00, Cum 08:00-16:00, Cmt 08:00-18:00",
+   "svc": [
+    "Genel diş",
+    "Ortodonti, Invisalign",
+    "İmplant",
+    "Kanal tedavisi",
+    "Diş eti",
+    "Ağız cerrahisi",
+    "Estetik diş hekimliği"
+   ]
+  },
+  "ekiz": {
+   "name": "Ekiz Dental Clinic",
+   "cat": "saglik",
+   "area": "Villa 4, 921 Al Wasl Road, Al Manara",
+   "desc": "Kendi sitesinde Dubai şubesi görünmüyor, sadece İstanbul var. Arayıp teyit et.",
+   "web": "https://ekizclinic.com",
+   "src": "web",
+   "at": 1798795000000,
+   "tags": [
+    "dis"
+   ],
+   "st": "no",
+   "note": "Aynı adreste GIA Clinics var, o zaten listede."
+  },
+  "nicolas": {
+   "name": "Nicolas & Asp",
+   "cat": "saglik",
+   "desc": "Türkçe konuşan diş hekimleri olduğunu belirtiyor.",
+   "web": "https://www.nicolasandasp.com",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Jumeirah",
+     "a": "Villa 446, Jumeirah Beach Road, Jumeirah 3",
+     "p": "+971 4 394 7777"
+    },
+    {
+     "n": "Marina Walk",
+     "a": "Dubai Marina Walk, Starbucks üstü",
+     "p": "+971 4 360 9977"
+    },
+    {
+     "n": "Springs",
+     "a": "The Springs Souk, 1. kat",
+     "p": "+971 4 255 9977"
+    },
+    {
+     "n": "Mirdif",
+     "a": "Uptown Mirdif",
+     "p": ""
+    }
+   ],
+   "tags": [
+    "dis"
+   ],
+   "team": [
+    "Dr. Hakan Akıncıbay, diş eti"
+   ]
+  },
+  "dimax": {
+   "name": "Dimax",
+   "cat": "usta",
+   "area": "Pyramid Center, M02, Oud Metha",
+   "phone": "+971 52 516 5497",
+   "desc": "Mobilya ve anahtar teslim döşeme.",
+   "web": "https://dimax.ae",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "mobilya",
+    "tadilat"
+   ]
+  },
+  "istikbal": {
+   "name": "İstikbal UAE",
+   "cat": "usta",
+   "desc": "Dubai mağazası bulunamadı, sadece Şarika kaydı var. Teyit et.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "mobilya"
+   ],
+   "st": "wait"
+  },
+  "veevere": {
+   "name": "Veevere",
+   "cat": "usta",
+   "desc": "Türk mobilyası satan mağaza.",
+   "web": "https://veevere.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "mobilya"
+   ]
+  },
+  "wcs": {
+   "name": "World Company Setup",
+   "cat": "hukuk",
+   "area": "Dubai Digital Park A2, Dubai Silicon Oasis",
+   "desc": "Şirket kuruluşu, vize ve banka hesabı için Türkçe danışmanlık.",
+   "web": "https://worldcompanysetup.com",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 58 520 4103",
+   "ig": "worldcompanysetup",
+   "svc": [
+    "Şirket kuruluşu",
+    "Banka hesabı",
+    "Vize"
+   ],
+   "tags": [
+    "vizesirket"
+   ]
+  },
+  "oslaw": {
+   "name": "OS Law Dubai Desk",
+   "cat": "hukuk",
+   "area": "İtalya'dan yönetiliyor",
+   "desc": "Ev alımı, vasiyet, vize ve şirket için Türkçe konuşan avukatlar.",
+   "web": "https://oslaw.eu/tr/dubai-desk/",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "avukat",
+    "vizesirket"
+   ]
+  },
+  "mizan": {
+   "name": "Mizan Partners",
+   "cat": "finans",
+   "area": "Dubai Digital Park A1, Silicon Oasis",
+   "phone": "+971 55 898 5268",
+   "desc": "Muhasebe, şirket kuruluşu, marka tescili.",
+   "web": "https://mizanpartners.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "muhasebe",
+    "sirket"
+   ]
+  },
+  "tekce": {
+   "name": "TEKCE Dubai",
+   "cat": "emlak",
+   "desc": "Türk gayrimenkul şirketinin Dubai ofisi.",
+   "src": "web",
+   "at": 1,
+   "area": "Düsseldorf Business Point, ofis 906, Al Barsha 1",
+   "phone": "+971 52 195 8490",
+   "web": "https://tekce.com",
+   "tags": [
+    "satis"
+   ]
+  },
+  "parcel": {
+   "name": "Parcel Estates",
+   "cat": "emlak",
+   "desc": "Dubai odaklı Türk gayrimenkul danışmanlığı.",
+   "src": "web",
+   "at": 1,
+   "area": "Bay Square 11, ofis 603, Business Bay",
+   "phone": "+971 58 940 0705",
+   "web": "https://www.parcelestates.com",
+   "tags": [
+    "satis"
+   ]
+  },
+  "rota": {
+   "name": "Rota Prime Estates",
+   "cat": "emlak",
+   "area": "Binghatti Azure, ofis 116, JVC",
+   "desc": "Türkçe gayrimenkul danışmanlığı.",
+   "web": "https://rotaprime.ae",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 570 9456",
+   "ig": "rotaprime.ae",
+   "tags": [
+    "satis"
+   ]
+  },
+  "truhauz": {
+   "name": "TruHauz",
+   "cat": "emlak",
+   "area": "Fifty One Tower, ofis 1307, Marasi Drive, Business Bay",
+   "desc": "İstanbul'da da ofisi olan emlak ajansı.",
+   "web": "https://truhauz.com/tr/",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 52 971 5488",
+   "tags": []
+  },
+  "turkce-saatleri": {
+   "name": "Dubai Türkçe Saatleri",
+   "cat": "egitim",
+   "area": "Türkiye Dubai Başkonsolosluğu",
+   "desc": "Hafta sonu çocuklar için Türkçe dersleri.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "cocukders"
+   ]
+  },
+  "learn-turkish": {
+   "name": "Learn Turkish Dubai",
+   "cat": "egitim",
+   "desc": "Çocuklara oyunlarla Türkçe. Bilgi eski, aramadan önce sor.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "cocukders"
+   ]
+  },
+  "yee": {
+   "name": "Yunus Emre Enstitüsü",
+   "cat": "egitim",
+   "area": "Çevrim içi",
+   "desc": "Çocuk ve yetişkinler için çevrim içi Türkçe kursu.",
+   "web": "https://www.yee.org.tr",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "cocukders",
+    "yetiskin",
+    "online"
+   ]
+  },
+  "konsolosluk": {
+   "name": "T.C. Dubai Başkonsolosluğu",
+   "cat": "ceviri",
+   "desc": "Pasaport, kimlik, nüfus ve noter işlemleri. 7/24 çağrı merkezi: +90 312 292 29 29",
+   "web": "https://dubai-cg.mfa.gov.tr",
+   "src": "web",
+   "at": 1,
+   "area": "Dubai World Trade Centre, 29. kat, Sheikh Zayed Road",
+   "phone": "+971 4 376 0600",
+   "hours": "Pzt-Cum 08:30-12:00, 13:00-16:30",
+   "tags": [
+    "resmi"
+   ]
+  },
+  "ankara-tercume": {
+   "name": "Ankara Translation & Businessman Services",
+   "cat": "ceviri",
+   "phone": "+971 4 268 6748",
+   "desc": "Başkonsolosluğun 2022 tarihli tercüman duyurusunda yer alıyor.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tercume"
+   ]
+  },
+  "imove": {
+   "name": "iMove (İnter Lojistik)",
+   "cat": "nakliye",
+   "area": "Türkiye-Dubai",
+   "desc": "Evden eve, kapıdan kapıya taşıma.",
+   "web": "https://imove.com.tr/turkiye-dubai-ev-tasima/",
+   "src": "web",
+   "at": 1,
+   "phone": "+90 532 630 08 93",
+   "tags": [
+    "evtasima"
+   ]
+  },
+  "filo": {
+   "name": "Filo Nakliyat",
+   "cat": "nakliye",
+   "area": "Türkiye-Dubai",
+   "desc": "Uluslararası ev taşıma.",
+   "web": "https://filonakliyat.com.tr",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "evtasima"
+   ]
+  },
+  "alfaomega": {
+   "name": "Alfa Omega World",
+   "cat": "nakliye",
+   "area": "Türkiye-Dubai",
+   "phone": "+90 444 56 93",
+   "desc": "İki yönlü ev ve ofis taşıma, depolama.",
+   "web": "https://www.alfaomegaworld.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "evtasima"
+   ]
+  },
+  "atlas": {
+   "name": "Atlas Movers",
+   "cat": "nakliye",
+   "area": "Türkiye-Dubai",
+   "desc": "Ev, ofis taşıma ve depolama.",
+   "web": "https://dubai.atlasmovers.com.tr",
+   "src": "web",
+   "at": 1,
+   "phone": "+90 532 607 97 96",
+   "svc": [
+    "Ev taşıma",
+    "Ofis taşıma",
+    "Depolama"
+   ],
+   "tags": [
+    "evtasima"
+   ]
+  },
+  "asadi": {
+   "name": "Asadi Express Cargo",
+   "cat": "nakliye",
+   "area": "Al Ras, Deira",
+   "phone": "+971 58 941 1000",
+   "desc": "İstanbul ve Dubai ofisli kargo.",
+   "web": "https://asadi.express/tr/",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kargo"
+   ]
+  },
+  "tbc": {
+   "name": "Turkish Business Council Dubai",
+   "cat": "diger",
+   "desc": "Dubai ve Kuzey Emirlikleri Türk İş Konseyi. Seminer, iş buluşması ve spor turnuvaları düzenliyor. E-posta: office@tbcdubai.org",
+   "web": "https://tbcdubai.org",
+   "src": "web",
+   "at": 1
+  },
+  "bilgidubai": {
+   "name": "BilgiDubai",
+   "cat": "diger",
+   "area": "Çevrim içi",
+   "desc": "Dubai Türkleri için bilgi sitesi.",
+   "web": "https://www.bilgidubai.com",
+   "src": "web",
+   "at": 1
+  },
+  "hafiz": {
+   "name": "Hafız Mustafa 1864",
+   "cat": "kafe",
+   "desc": "Baklava, kadayıf, lokum, sütlü tatlı.",
+   "web": "https://www.hm1864.ae",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Dubai Mall",
+     "a": "The Dubai Mall, LG 093",
+     "p": "+971 4 584 4694",
+     "h": "Pzt-Per 08:00-24:00, Cum-Paz 08:00-01:00"
+    },
+    {
+     "n": "Mall of the Emirates",
+     "a": "Mall of the Emirates, 1. kat, Al Barsha 1",
+     "p": "+971 4 297 0759",
+     "h": "Paz-Per 09:00-24:00, Cum-Cmt 09:00-01:00"
+    },
+    {
+     "n": "JBR",
+     "a": "Sadaf 19, zemin kat, JBR",
+     "p": "+971 4 577 0345",
+     "h": "Paz-Per 09:00-24:00, Cum-Cmt 09:00-01:00"
+    },
+    {
+     "n": "Madinat",
+     "a": "Souk Madinat Jumeirah",
+     "p": "+971 4 552 3704",
+     "h": "Her gün 09:00-24:00"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall",
+     "p": "+971 4 557 3065",
+     "h": "Her gün 08:00-01:00"
+    }
+   ],
+   "tags": [
+    "tatli"
+   ],
+   "menu": "https://online.hafizmustafa.com",
+   "ig": "hafizmustafa1864",
+   "pr": 2,
+   "eat": [
+    "Baklava",
+    "Kadayıf",
+    "Lokum"
+   ]
+  },
+  "cesme": {
+   "name": "Çeşme Bazlama Kahvaltı",
+   "cat": "restoran",
+   "area": "94, 20C Street, Al Safa 1",
+   "phone": "+971 4 236 4056",
+   "desc": "Sınırsız serpme kahvaltı, iki katlı villada.",
+   "web": "https://bazlamakahvalti.com/dubai-sube",
+   "hours": "Her gün 09:00-17:00",
+   "tags": [
+    "kahvalti",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Sınırsız serpme kahvaltı",
+    "Su böreği"
+   ]
+  },
+  "lokanta1928": {
+   "name": "Lokanta 1928",
+   "cat": "restoran",
+   "area": "MENA ApartHotel, Al Barsha 1",
+   "phone": "+971 55 848 1928",
+   "desc": "Ev yemekleri, Mall of the Emirates yakını.",
+   "web": "https://lokanta1928.com",
+   "hours": "Her gün 10:00-24:00",
+   "tags": [
+    "ev",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Tencere yemeği"
+   ]
+  },
+  "cznburak": {
+   "name": "CZN Burak Dubai",
+   "cat": "restoran",
+   "desc": "Hatay mutfağı.",
+   "ig": "cznburakdubai",
+   "web": "https://cznburak.com",
+   "tags": [
+    "kebap",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Downtown",
+     "a": "Boulevard Point, Downtown",
+     "p": "+971 58 108 0081"
+    },
+    {
+     "n": "Gurme, Dubai Mall",
+     "a": "Dubai Mall, alt zemin kat, şelale yanı",
+     "p": "+971 4 554 3693",
+     "h": "Pzt-Per 09:00-24:00, Cum-Paz 09:00-01:00"
+    }
+   ],
+   "pr": 3,
+   "eat": [
+    "Hatay mezeleri",
+    "Kebap"
+   ]
+  },
+  "lalezar": {
+   "name": "Lalezar",
+   "cat": "restoran",
+   "area": "Claren Tower, Downtown",
+   "phone": "+971 56 537 9499",
+   "ig": "lalezardubai",
+   "web": "https://lalezardubai.com",
+   "tags": [
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "desc": "Downtown’da kebap ve Türk mutfağı.",
+   "hours": "Her gün 10:00-01:00",
+   "pr": 2,
+   "eat": [
+    "Serpme kahvaltı",
+    "Kebap"
+   ]
+  },
+  "mercan": {
+   "name": "Mercan",
+   "cat": "restoran",
+   "area": "Marina Promenade, Nasaq Street, Dubai Marina",
+   "phone": "+971 50 695 1419",
+   "desc": "Kahvaltı, meze ve pide.",
+   "ig": "mercanrestaurant.uae",
+   "web": "https://mercandubai.com",
+   "tags": [
+    "kahvalti",
+    "pide"
+   ],
+   "src": "web",
+   "at": 1,
+   "menu": "https://mercandubai.com",
+   "hours": "Her gün 10:00-24:00",
+   "pr": 2,
+   "eat": [
+    "Kelle paça",
+    "Kuşbaşılı pide",
+    "Katmer"
+   ]
+  },
+  "deniz": {
+   "name": "Deniz Restaurant",
+   "cat": "restoran",
+   "area": "The Torch, Al Sharta Street, Dubai Marina",
+   "ig": "denizrestaurantdubai",
+   "tags": [
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "desc": "Dubai Marina’da kebap ve kahvaltı.",
+   "phone": "+971 4 447 1606",
+   "hours": "Her gün 09:00-00:30",
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Kahvaltı"
+   ]
+  },
+  "sedir": {
+   "name": "Sedir Turkish Gourmet",
+   "cat": "restoran",
+   "area": "DAMAC The Waves, dükkân 5, Dubai Marina",
+   "phone": "+971 50 586 5282",
+   "tags": [
+    "kahvalti",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "desc": "Marina’da küçük gurme: kahvaltılık ve ev usulü yemek.",
+   "pr": 1,
+   "eat": [
+    "Kahvaltılık",
+    "Ev yemeği"
+   ]
+  },
+  "pidekeyfi": {
+   "name": "Pide Keyfi",
+   "cat": "restoran",
+   "area": "Al Hassani Building, District 13, JVC",
+   "phone": "+971 54 476 6060",
+   "desc": "Pide, lahmacun ve kebap.",
+   "web": "https://pidekeyfi.ae",
+   "hours": "Paz-Per 08:00-02:00, Cum-Cmt 08:00-03:00",
+   "tags": [
+    "pide",
+    "kebap",
+    "kahvalti",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "menu": "https://pidekeyfi.ae",
+   "pr": 1,
+   "eat": [
+    "Pide",
+    "Lahmacun"
+   ]
+  },
+  "harput": {
+   "name": "Harput Restaurant",
+   "cat": "restoran",
+   "area": "Abdullah Meheiri Building, Al Barsha 1",
+   "phone": "+971 4 347 4921",
+   "desc": "Uygun fiyatlı döner, Adana ve lahmacun.",
+   "tags": [
+    "kebap",
+    "doner",
+    "pide",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 08:00-03:00",
+   "pr": 1,
+   "eat": [
+    "Adana",
+    "Lahmacun",
+    "Döner"
+   ]
+  },
+  "mekan": {
+   "name": "Mekan Turkish Restaurant",
+   "cat": "restoran",
+   "area": "Jumeirah Street, Umm Suqeim 1",
+   "desc": "Kömür ızgara kebaplar.",
+   "ig": "mekandxb",
+   "tags": [
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Pzt-Per 11:00-02:00, Cum-Paz 09:00-02:00",
+   "pr": 1,
+   "eat": [
+    "Kahvaltı",
+    "Mercimek çorbası",
+    "Döner"
+   ]
+  },
+  "ziyafet": {
+   "name": "Ziyafet",
+   "cat": "restoran",
+   "area": "Umm Suqeim 2",
+   "phone": "+971 4 548 4418",
+   "desc": "Simitli Türk kahvaltısı ve meze.",
+   "ig": "ziyafetdubai",
+   "tags": [
+    "kahvalti"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-01:00",
+   "pr": 2,
+   "eat": [
+    "Simitli kahvaltı",
+    "Meze"
+   ]
+  },
+  "pasha": {
+   "name": "Pasha Sarayi",
+   "cat": "restoran",
+   "area": "Mercato Mall, 1. kat, Jumeirah 1",
+   "phone": "+971 56 684 6399",
+   "tags": [
+    "kahvalti",
+    "et",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "ig": "pasha_sarayi",
+   "desc": "Renkli fenerli, bol dekorlu AVM restoranı.",
+   "hours": "Pzt-Per 11:00-23:00, Cum 11:00-24:00, Cmt-Paz 10:00-24:00",
+   "pr": 2,
+   "eat": [
+    "Kahvaltı",
+    "Karışık ızgara"
+   ]
+  },
+  "bebek": {
+   "name": "Bebek Restaurant",
+   "cat": "restoran",
+   "area": "Villa 531, Jumeirah Beach Road, Jumeirah 3",
+   "phone": "+971 4 349 0024",
+   "desc": "Kahvaltı ve pide, gece geç saate kadar açık.",
+   "ig": "bebekrestaurant",
+   "tags": [
+    "kahvalti",
+    "pide",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-04:00",
+   "pr": 2,
+   "eat": [
+    "Kahvaltı",
+    "Pide"
+   ]
+  },
+  "etciumut": {
+   "name": "Etçi Umut",
+   "cat": "restoran",
+   "area": "Aykon City, 11. kat, Business Bay",
+   "phone": "+971 4 541 0050",
+   "desc": "Ankara çıkışlı et lokantası.",
+   "tags": [
+    "et"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 12:00-24:00",
+   "pr": 2,
+   "eat": [
+    "Et",
+    "Meze"
+   ]
+  },
+  "mesealti": {
+   "name": "Meşealtı",
+   "cat": "restoran",
+   "area": "Kempinski The Boulevard, Downtown",
+   "desc": "Bodrum çıkışlı ocakbaşı.",
+   "web": "https://mesealti.com",
+   "tags": [
+    "kebap",
+    "et",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 16:00-02:00",
+   "pr": 3,
+   "eat": [
+    "Adana",
+    "Ocakbaşı"
+   ]
+  },
+  "odoner": {
+   "name": "ÖDöner",
+   "cat": "restoran",
+   "desc": "Yaprak döner.",
+   "ig": "odoner_me",
+   "tags": [
+    "doner",
+    "aile",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Al Seef",
+     "a": "Marsa Mall, Al Seef, Bur Dubai",
+     "p": "",
+     "h": "Paz-Per 09:00-24:00, Cum-Cmt 09:00-01:00"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall",
+     "p": "+971 4 570 4864",
+     "h": "Paz-Per 10:00-24:00, Cum-Cmt 10:00-01:00"
+    },
+    {
+     "n": "World Trade Centre",
+     "a": "Dubai World Trade Centre, Sheikh Zayed Road",
+     "p": ""
+    },
+    {
+     "n": "Palm",
+     "a": "Golden Mile 1, Palm Jumeirah",
+     "p": "+971 4 276 9833"
+    }
+   ],
+   "pr": 1,
+   "eat": [
+    "Yaprak döner",
+    "Metre döner"
+   ]
+  },
+  "cardak": {
+   "name": "Çardak Cağ Kebap",
+   "cat": "restoran",
+   "area": "ATA Residence, Jumeirah 1",
+   "phone": "+971 4 824 7115",
+   "desc": "Erzurum usulü cağ kebabı.",
+   "tags": [
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Pzt-Per 12:00-24:00, Cum-Paz 12:00-01:00",
+   "pr": 2,
+   "eat": [
+    "Cağ kebabı",
+    "Nazlık",
+    "Mantı"
+   ]
+  },
+  "ankara": {
+   "name": "Ankara Restaurant",
+   "cat": "restoran",
+   "area": "Al Khaleej Road, Al Baraha, Deira",
+   "tags": [
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 273 1855",
+   "desc": "Deira’da uygun fiyatlı kebapçı.",
+   "pr": 1,
+   "eat": [
+    "Kebap"
+   ]
+  },
+  "mawlana": {
+   "name": "Mawlana Turkish Cuisine",
+   "cat": "restoran",
+   "area": "Dragon Mart 2, International City",
+   "phone": "+971 4 514 9108",
+   "tags": [
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "desc": "Dragon Mart alışverişinin mola yeri.",
+   "pr": 1,
+   "eat": [
+    "Kebap"
+   ]
+  },
+  "beyoglu": {
+   "name": "Beyoğlu Baklava",
+   "cat": "kafe",
+   "area": "732 Jumeirah Street, Umm Suqeim 2",
+   "phone": "+971 58 115 3210",
+   "desc": "Baklava, künefe, katmer ve börek.",
+   "web": "https://www.beyoglubaklavadubai.com",
+   "tags": [
+    "tatli",
+    "kahvalti"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 08:00-24:00",
+   "pr": 2,
+   "eat": [
+    "Soğuk baklava",
+    "Künefe",
+    "Katmer"
+   ]
+  },
+  "milas": {
+   "name": "Milas Turkish Sweets",
+   "cat": "kafe",
+   "area": "Madinat Hind 4, DAMAC Hills",
+   "desc": "Türk tatlıları ve fırın.",
+   "tags": [
+    "tatli",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-22:30",
+   "phone": "+971 52 237 4850",
+   "pr": 1,
+   "eat": [
+    "Baklava",
+    "Tiramisu"
+   ]
+  },
+  "simitsarayi": {
+   "name": "Simit Sarayı",
+   "cat": "kafe",
+   "area": "Meadows Village",
+   "phone": "+971 4 298 2329",
+   "tags": [
+    "kahvalti",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "desc": "Simit, poğaça ve çay.",
+   "pr": 1,
+   "eat": [
+    "Simit",
+    "Poğaça"
+   ]
+  },
+  "galata": {
+   "name": "Galata Fine Foods",
+   "cat": "market",
+   "area": "Al Wadi Building, 154 Sheikh Zayed Road",
+   "phone": "+971 4 250 1317",
+   "web": "https://galatafinefoods.com",
+   "src": "web",
+   "at": 1,
+   "desc": "Türk gıda ürünleri, toptan ve perakende.",
+   "tags": [
+    "gurme",
+    "toptan"
+   ]
+  },
+  "orontes": {
+   "name": "Orontes Grocery",
+   "cat": "market",
+   "area": "Al Quoz Industrial 4",
+   "desc": "Peynir, zeytin, kahvaltılık. Altı emirliğe teslimat.",
+   "web": "https://orontesgrocery.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "teslimat",
+    "gurme"
+   ]
+  },
+  "prime": {
+   "name": "Prime Turkish Supermarket",
+   "cat": "market",
+   "area": "Rose 10 Building, dükkân 2, JVC",
+   "desc": "Çay, sucuk, pastırma, peynir.",
+   "web": "https://primemarket.ae",
+   "hours": "7/24 açık",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "gurme",
+    "acik24"
+   ]
+  },
+  "directfresh": {
+   "name": "Direct Fresh Gourmet",
+   "cat": "market",
+   "area": "Dream Tower 1, Al Marsa Street, Dubai Marina",
+   "desc": "Haritada çalışma saati yok, bir yorumda telefonların kapalı olduğu yazıyor. Arayıp teyit et.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "gurme"
+   ],
+   "st": "no",
+   "note": "Telefonları kapalı, saati yok."
+  },
+  "bebeksalon": {
+   "name": "Bebek Turkish Gents Salon",
+   "cat": "berber",
+   "area": "Prive Residence, Dubai Hills",
+   "phone": "+971 58 517 6109",
+   "web": "https://www.bebekturkishsalon.ae",
+   "hours": "Her gün 10:00-23:00",
+   "src": "web",
+   "at": 1,
+   "desc": "Dubai Hills’te Türk erkek kuaförü.",
+   "tags": [
+    "erkek"
+   ],
+   "team": [
+    "Mehmet, berber",
+    "Hüseyin Açıkyol, berber",
+    "Hasan, sakal ve fade",
+    "Şahin, berber",
+    "Ziko, berber",
+    "Servet, berber"
+   ]
+  },
+  "eser": {
+   "name": "Eser Turkish Gents Salon",
+   "cat": "berber",
+   "area": "Hamdan Juma Building, dükkân 5, Al Barsha 1",
+   "phone": "+971 50 871 7868",
+   "ig": "eser_turkish__gents_salon",
+   "src": "web",
+   "at": 1,
+   "desc": "Al Barsha’da Türk erkek kuaförü.",
+   "tags": [
+    "erkek"
+   ],
+   "team": [
+    "Eser, berber, salonun sahibi"
+   ],
+   "hours": "Her gün 10:00-23:00"
+  },
+  "hosgeldin": {
+   "name": "Hoşgeldin Turkish Men Salon",
+   "cat": "berber",
+   "src": "web",
+   "at": 1,
+   "desc": "Al Barsha South ve JVC’de Türk erkek kuaförü.",
+   "tags": [
+    "erkek"
+   ],
+   "branches": [
+    {
+     "n": "Al Barsha South",
+     "a": "Umm Suqeim Street, Al Barsha South 2",
+     "p": "+971 4 580 3674",
+     "h": "Her gün 10:00-23:00"
+    },
+    {
+     "n": "JVC",
+     "a": "JVC",
+     "p": "",
+     "h": "Her gün 09:00-24:00"
+    }
+   ]
+  },
+  "hairpalace": {
+   "name": "The Hair Palace by Ozzy",
+   "cat": "berber",
+   "area": "Villa 23, Al Wasl Road, Al Safa 2",
+   "phone": "+971 4 337 3656",
+   "desc": "Türk kadın kuaförü; renk, kesim, kaynak.",
+   "web": "https://thehairpalace.ae",
+   "hours": "Her gün 10:00-21:00",
+   "src": "web",
+   "at": 1,
+   "svc": [
+    "Kesim",
+    "Renk",
+    "Kaynak"
+   ],
+   "tags": [
+    "kadinkuafor"
+   ],
+   "team": [
+    "Ozzy, renk ve kesim, salonun sahibi"
+   ]
+  },
+  "enza": {
+   "name": "Enza Home",
+   "cat": "usta",
+   "area": "Bu Ameem 2, Umm Hurair Road, Al Karama",
+   "phone": "+971 4 357 0056",
+   "desc": "Yataş grubunun mobilya markası.",
+   "ig": "enzahome.uae",
+   "web": "https://enzahomeuae.com",
+   "hours": "Her gün 10:00-22:00",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "mobilya"
+   ]
+  },
+  "oydo": {
+   "name": "OYDO",
+   "cat": "egitim",
+   "area": "Saleh Bin Lahej Building 2, Al Barsha 1",
+   "phone": "+971 58 973 5981",
+   "desc": "Çocuk ve yetişkinlere Türkçe, İngilizce ve kulüpler. MEB okulu değildir.",
+   "ig": "oydodubai",
+   "web": "https://www.oydoglobal.com/tr/services.html",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "cocukders",
+    "yetiskin"
+   ]
+  },
+  "ortac": {
+   "name": "Ortaç Global",
+   "cat": "finans",
+   "area": "Dubai ofisi var",
+   "desc": "Türkçe muhasebe, KDV ve kurumlar vergisi beyanı. Fiyatlarını sitesinde yayımlıyor.",
+   "web": "https://ortacglobal.com/dubai/muhasebe",
+   "src": "web",
+   "at": 1,
+   "svc": [
+    "Aylık muhasebe",
+    "KDV beyanı",
+    "Kurumlar vergisi beyanı"
+   ],
+   "tags": [
+    "muhasebe"
+   ]
+  },
+  "ics": {
+   "name": "ICS Global Dubai",
+   "cat": "finans",
+   "desc": "Türk mali müşavir kökenli ekip.",
+   "web": "https://dubai-sirket-kur.com/muhasebe/",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "muhasebe"
+   ]
+  },
+  "kasibeyaz": {
+   "name": "Kaşıbeyaz",
+   "cat": "restoran",
+   "area": "Dubai Hills Mall, 1. kat",
+   "phone": "+971 4 363 7007",
+   "desc": "İstanbul’un bilinen kebapçılarından. Kebap, meze ve teras.",
+   "ig": "kasibeyazdubai",
+   "hours": "Her gün 09:00-24:00",
+   "tags": [
+    "kebap",
+    "kahvalti",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://kasibeyaz.com.tr/en/our-branches/dubai-uae/",
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Meze"
+   ]
+  },
+  "qasab": {
+   "name": "The Qasab Turkish Cuisine",
+   "cat": "restoran",
+   "area": "Ibn Battuta Mall, Persian Court",
+   "phone": "+971 4 583 1973",
+   "desc": "Kebap, künefe ve Türk kahvesi. Ailece gidilecek AVM restoranı.",
+   "ig": "theqasabdubai",
+   "hours": "Her gün 09:00-24:00",
+   "tags": [
+    "kebap",
+    "kahvalti",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Künefe"
+   ]
+  },
+  "emir": {
+   "name": "Emir Turkish Restaurant",
+   "cat": "restoran",
+   "area": "The Market Mall, Green Community, DIP",
+   "phone": "+971 4 886 5666",
+   "desc": "Lahmacun, karışık ızgara ve meze. Green Community ve DIP tarafında oturanlara yakın.",
+   "ig": "emirturkishrestaurant",
+   "tags": [
+    "kebap",
+    "pide",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 08:00-22:00",
+   "pr": 2,
+   "eat": [
+    "Lahmacun",
+    "Karışık ızgara"
+   ]
+  },
+  "divan": {
+   "name": "Divan Turkish Restaurant",
+   "cat": "restoran",
+   "area": "Safeer Tower 1, Asayel Street, Business Bay",
+   "phone": "+971 50 505 1234",
+   "desc": "Menemenli, iki kişilik serpme kahvaltısıyla biliniyor. Sabah erken açılıyor.",
+   "hours": "Her gün 07:00-00:15",
+   "tags": [
+    "kahvalti",
+    "doner"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Menemen",
+    "Serpme kahvaltı"
+   ]
+  },
+  "urla": {
+   "name": "Urla",
+   "cat": "restoran",
+   "area": "Address Downtown, lobi katı, Downtown",
+   "phone": "+971 4 422 1709",
+   "desc": "Burj Khalifa manzaralı akşam restoranı. Özel gün için rezervasyonlu git.",
+   "tags": [
+    "et",
+    "balik",
+    "manzara",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://www.urlarestaurant.com",
+   "wa": "971525545997",
+   "hours": "Her gün 15:00-03:00",
+   "pr": 3,
+   "eat": [
+    "Ege mezeleri",
+    "Et"
+   ]
+  },
+  "gal": {
+   "name": "GÅL",
+   "cat": "restoran",
+   "area": "Address Downtown, zemin kat, Downtown",
+   "phone": "+971 4 589 7883",
+   "desc": "Burj Khalifa’ya bakan, müzikli akşam yemeği mekânı.",
+   "tags": [
+    "et",
+    "manzara",
+    "canli",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://galrestaurants.com/dubai/",
+   "pr": 3,
+   "eat": [
+    "Et"
+   ]
+  },
+  "hesapsiz": {
+   "name": "Hesapsız Meyhane",
+   "cat": "restoran",
+   "area": "Dubai Marine Beach Resort, Jumeirah 1",
+   "phone": "+971 4 343 7017",
+   "desc": "Deniz kenarında canlı müzikli meyhane gecesi.",
+   "tags": [
+    "meyhane",
+    "balik",
+    "canli",
+    "deniz",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 19:00-03:00",
+   "pr": 3,
+   "eat": [
+    "Meze",
+    "Balık"
+   ]
+  },
+  "istanbulflower": {
+   "name": "Istanbul Flower",
+   "cat": "restoran",
+   "area": "Safestway Shopping Centre, Sheikh Zayed Road, Al Wasl",
+   "phone": "+971 4 343 4585",
+   "desc": "Kahvaltı, kebap ve şarküteri çeşitleri.",
+   "ig": "istanbulflowerdubai",
+   "hours": "Her gün 09:00-01:00",
+   "tags": [
+    "kahvalti",
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Kahvaltı",
+    "Kebap"
+   ]
+  },
+  "turquisine": {
+   "name": "TurQuisine",
+   "cat": "restoran",
+   "area": "DIFC, Precinct Building 2",
+   "phone": "+971 4 370 0377",
+   "desc": "Öğle arasında tencere yemeği. DIFC’de çalışanların lokantası.",
+   "tags": [
+    "ev",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Tencere yemeği"
+   ]
+  },
+  "babasteak": {
+   "name": "BABA Turkish Steakhouse",
+   "cat": "restoran",
+   "area": "The Westin Mina Seyahi, Dubai Marina",
+   "phone": "+971 4 511 7373",
+   "desc": "Otel içinde Türk usulü et ve meze.",
+   "ig": "babasteakdxb",
+   "tags": [
+    "et",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Et",
+    "Meze"
+   ]
+  },
+  "doors": {
+   "name": "Doors Freestyle Grill",
+   "cat": "restoran",
+   "desc": "Türk ve Akdeniz mutfağı, et ve ızgara ağırlıklı.",
+   "ig": "doors.dubaimall",
+   "tags": [
+    "et"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://www.doorsdubai.com",
+   "branches": [
+    {
+     "n": "Dubai Mall",
+     "a": "Fashion Avenue, 4. kat, Dubai Mall",
+     "p": "+971 4 519 6000",
+     "h": "Pzt-Per 10:00-24:00, Cum-Paz 09:00-01:00"
+    },
+    {
+     "n": "Al Seef",
+     "a": "Al Seef, Bur Dubai",
+     "p": "+971 4 519 6000",
+     "h": "Her gün 13:00-24:00"
+    }
+   ],
+   "pr": 2,
+   "eat": [
+    "Et",
+    "Izgara"
+   ]
+  },
+  "askim": {
+   "name": "Aşkım Restaurant & Cafe",
+   "cat": "restoran",
+   "area": "Boulevard Heights, Al Tahani Street, Downtown",
+   "desc": "Türk ve Orta Doğu mutfağı, kahvaltı ve açık hava oturma.",
+   "tags": [
+    "kahvalti",
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-02:00",
+   "pr": 2,
+   "eat": [
+    "Serpme kahvaltı",
+    "Kebap"
+   ]
+  },
+  "kofteistanbul": {
+   "name": "Köfte İstanbul",
+   "cat": "restoran",
+   "area": "The Bay by Social, Dubai Festival City Mall",
+   "desc": "Ekmek arası köfte ve kavurma. Akşamüstü açılıyor.",
+   "tags": [
+    "doner",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 16:30-23:30",
+   "pr": 1,
+   "eat": [
+    "Ekmek arası köfte",
+    "Kavurma"
+   ]
+  },
+  "alaturca": {
+   "name": "A La Turca",
+   "cat": "restoran",
+   "area": "Rixos The Palm, East Crescent, Palm Jumeirah",
+   "phone": "+971 4 457 5454",
+   "desc": "Rixos’un açık büfesi, Türk yemekleri köşesi var.",
+   "tags": [
+    "ev",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Açık büfe"
+   ]
+  },
+  "turquoise": {
+   "name": "Turquoise",
+   "cat": "restoran",
+   "area": "Rixos Premium, JBR",
+   "phone": "+971 4 520 0000",
+   "desc": "Rixos Premium’un Türk restoranı, açık büfe.",
+   "tags": [
+    "ev",
+    "kahvalti",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Açık büfe"
+   ]
+  },
+  "sultansaray": {
+   "name": "Sultan Saray",
+   "cat": "restoran",
+   "area": "Metropolitan Hotel yanı, Al Thanya Street, Sheikh Zayed Road",
+   "phone": "+971 4 229 0600",
+   "desc": "Kalabalık sofralar için büyük salon, kebap ve meze.",
+   "ig": "sultansarayrestaurant",
+   "hours": "Her gün 08:00-01:00",
+   "tags": [
+    "kebap",
+    "kahvalti",
+    "aile"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://sultansaray.ae",
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Meze"
+   ]
+  },
+  "karaf": {
+   "name": "Karaf by Bahçe",
+   "cat": "restoran",
+   "area": "Club Vista Mare, Palm Jumeirah",
+   "desc": "Palm’de deniz kenarında meyhane havası.",
+   "ig": "karafthepalm",
+   "hours": "Her gün 11:00-01:00",
+   "tags": [
+    "meyhane",
+    "balik",
+    "deniz",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Meze",
+    "Balık"
+   ]
+  },
+  "defne": {
+   "name": "Defne Turkish Restaurant",
+   "cat": "restoran",
+   "area": "Regent Court, Five Hotel arkası, JVC",
+   "phone": "+971 4 583 8877",
+   "desc": "JVC’de mahalle lokantası: kahvaltı, pide, kebap.",
+   "ig": "defnedubai",
+   "hours": "Her gün 08:00-24:00",
+   "tags": [
+    "kahvalti",
+    "pide",
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Kahvaltı",
+    "Pide",
+    "Kebap"
+   ]
+  },
+  "turkcuisine": {
+   "name": "Turk Cuisine",
+   "cat": "restoran",
+   "area": "Olive Residence, JVC",
+   "phone": "+971 4 451 2707",
+   "desc": "JVC’de kebap ve ızgara.",
+   "tags": [
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Kebap",
+    "Izgara"
+   ]
+  },
+  "durum": {
+   "name": "Dürüm Restaurant",
+   "cat": "restoran",
+   "desc": "Dürüm, döner ve kebap.",
+   "tags": [
+    "doner",
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Motor City",
+     "a": "Motor City",
+     "p": "+971 50 463 4414",
+     "h": "Paz-Per 11:30-24:00, Cum-Cmt 11:30-01:00"
+    },
+    {
+     "n": "Nadd Al Hamar",
+     "a": "Nadd Al Hamar",
+     "p": "+971 56 668 2124"
+    }
+   ],
+   "pr": 1,
+   "eat": [
+    "Dürüm",
+    "Kebap"
+   ]
+  },
+  "midyeciahmet": {
+   "name": "Midyeci Ahmet",
+   "cat": "restoran",
+   "area": "Amwaj Walk, JBR",
+   "phone": "+971 4 375 4198",
+   "desc": "İstanbul’un midyecisi JBR’de. Midye dolma ve deniz ürünü.",
+   "tags": [
+    "balik"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-06:00",
+   "pr": 2,
+   "eat": [
+    "Midye dolma",
+    "Kokoreç"
+   ]
+  },
+  "ayla": {
+   "name": "Ayla Tantuni",
+   "cat": "restoran",
+   "desc": "Mersin usulü tantuni.",
+   "tags": [
+    "doner",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Jumeirah",
+     "a": "Jumeirah Street, Umm Suqeim 2",
+     "p": "+971 58 592 9052",
+     "h": "Her gün 09:00-04:00"
+    },
+    {
+     "n": "Azizi Riviera",
+     "a": "Azizi Riviera, Meydan",
+     "p": ""
+    }
+   ],
+   "pr": 1,
+   "eat": [
+    "Tantuni",
+    "Yoğurtlu tantuni"
+   ]
+  },
+  "bordomavi": {
+   "name": "BordoMavi Seafood",
+   "cat": "restoran",
+   "area": "Al Urouba Street, Jumeirah 1",
+   "phone": "+971 56 508 5002",
+   "desc": "Karadenizli balıkçı.",
+   "tags": [
+    "balik",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 12:00-23:30",
+   "pr": 3,
+   "eat": [
+    "Karadeniz balıkları"
+   ]
+  },
+  "cigkoftem": {
+   "name": "ÇiğköfteM",
+   "cat": "restoran",
+   "area": "Jumeirah Street, Umm Suqeim 2",
+   "desc": "Çiğ köfte dürüm.",
+   "tags": [
+    "doner",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Paz-Per 11:00-02:00, Cum-Cmt 11:00-04:00",
+   "pr": 1,
+   "eat": [
+    "Çiğ köfte dürüm"
+   ]
+  },
+  "huqqabaz": {
+   "name": "HuQQabaz",
+   "cat": "restoran",
+   "desc": "Simit kahvaltısı ve bahçesiyle bilinen kafe restoran. Downtown şubesi Burj Khalifa’yı görür.",
+   "ig": "huqqabazdubai",
+   "tags": [
+    "kahvalti",
+    "manzara",
+    "aile",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "web": "https://huqqabaz.com/en/",
+   "branches": [
+    {
+     "n": "Jumeirah 2",
+     "a": "Jumeirah Street, Jumeirah 2",
+     "p": "+971 800 47229",
+     "h": "7/24 açık"
+    },
+    {
+     "n": "Downtown",
+     "a": "Sheikh Mohammed bin Rashid Boulevard, Downtown",
+     "p": "+971 800 47229",
+     "h": "Her gün 08:00-02:00"
+    },
+    {
+     "n": "Mall of the Emirates",
+     "a": "Mall of the Emirates vale girişi, Al Barsha 1",
+     "p": "+971 800 47229",
+     "h": "7/24 açık"
+    }
+   ],
+   "pr": 3,
+   "eat": [
+    "Simit kahvaltısı"
+   ]
+  },
+  "kebabstation": {
+   "name": "Kebab Station",
+   "cat": "restoran",
+   "area": "JVC",
+   "desc": "JVC’de Türk usulü kebap.",
+   "tags": [
+    "kebap",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-24:00",
+   "pr": 1,
+   "eat": [
+    "Adana",
+    "Döner"
+   ]
+  },
+  "turistanbul": {
+   "name": "Tur İstanbul Döner",
+   "cat": "restoran",
+   "area": "Azizi Riviera, Meydan",
+   "desc": "Küçük, esnaf işi döner dükkânı.",
+   "tags": [
+    "doner",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "hours": "Her gün 09:00-02:00",
+   "pr": 1,
+   "eat": [
+    "Döner"
+   ]
+  },
+  "butcha": {
+   "name": "Butcha Steakhouse",
+   "cat": "restoran",
+   "area": "City Walk, Al Wasl",
+   "desc": "Türkiye çıkışlı kasap ve steakhouse.",
+   "tags": [
+    "et",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "phone": "+971 4 266 6238",
+   "hours": "Paz-Per 10:00-24:00, Cum-Cmt 10:00-01:00",
+   "pr": 3,
+   "eat": [
+    "Steak",
+    "Kebap"
+   ]
+  },
+  "patio": {
+   "name": "Patio Gourmet",
+   "cat": "restoran",
+   "area": "Rimal, JBR",
+   "desc": "Lübnan ve Türk mutfağı bir arada.",
+   "ig": "patio.gourmet.dubai",
+   "hours": "Her gün 12:00-04:00",
+   "tags": [
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Meze"
+   ]
+  },
+  "zira": {
+   "name": "Zira Restaurant",
+   "cat": "restoran",
+   "area": "Office Park Block B, Dubai Internet City",
+   "desc": "Ofis bölgesinde öğle ve akşam yemeği.",
+   "ig": "zira.dubai",
+   "hours": "Her gün 10:00-23:00",
+   "tags": [
+    "kebap"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Kebap",
+    "Özbek pilavı"
+   ]
+  },
+  "apricot": {
+   "name": "Apricot",
+   "cat": "kafe",
+   "area": "Al Manzil, Old Town, Downtown",
+   "desc": "Burj Khalifa manzaralı kafe, Türk usulü kahvaltısı var.",
+   "ig": "apricotdubai",
+   "hours": "Her gün 07:30-22:00",
+   "tags": [
+    "kahvalti",
+    "manzara"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Türk kahvaltısı"
+   ]
+  },
+  "kadayifzade": {
+   "name": "Kadayıfzade",
+   "cat": "kafe",
+   "area": "Dubai Mall, alt zemin kat, Downtown",
+   "phone": "+971 4 887 8589",
+   "desc": "Kadayıf ve şerbetli tatlılar.",
+   "tags": [
+    "tatli"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 2,
+   "eat": [
+    "Kadayıf"
+   ]
+  },
+  "helvaciali": {
+   "name": "Helvacı Ali",
+   "cat": "kafe",
+   "desc": "Fırında irmik helvası ve dondurma.",
+   "tags": [
+    "tatli",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Umm Suqeim",
+     "a": "Jumeirah Street, Umm Suqeim 2",
+     "p": "+971 4 345 6161"
+    },
+    {
+     "n": "JBR",
+     "a": "The Beach, JBR",
+     "p": "+971 4 345 6161"
+    }
+   ],
+   "pr": 1,
+   "eat": [
+    "Fırında irmik helvası"
+   ]
+  },
+  "kahvedunyasi": {
+   "name": "Kahve Dünyası",
+   "cat": "kafe",
+   "desc": "Türk kahvesi, çikolata ve tatlı.",
+   "tags": [
+    "tatli",
+    "kahve",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Ibn Battuta",
+     "a": "Ibn Battuta Mall, Jebel Ali",
+     "p": "+971 4 572 7738"
+    },
+    {
+     "n": "Mirdif",
+     "a": "City Centre Mirdif",
+     "p": "+971 4 337 4874"
+    }
+   ],
+   "pr": 1,
+   "eat": [
+    "Türk kahvesi",
+    "Çikolata"
+   ]
+  },
+  "marasturka": {
+   "name": "Maraş Turka",
+   "cat": "kafe",
+   "area": "Dubai Festival City Mall, zemin kat",
+   "phone": "+971 58 557 8838",
+   "desc": "Maraş dondurması, künefe ve tatlı.",
+   "tags": [
+    "tatli",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Maraş dondurması",
+    "Künefe"
+   ]
+  },
+  "hakiki": {
+   "name": "Hakiki Baklava",
+   "cat": "kafe",
+   "area": "Al Seef, Bur Dubai",
+   "phone": "+971 56 780 6667",
+   "desc": "Baklava, dondurma ve Türk kahvaltısı.",
+   "tags": [
+    "tatli",
+    "kahvalti",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Baklava",
+    "Türk kahvesi"
+   ]
+  },
+  "cukur": {
+   "name": "Çukur Gents Salon",
+   "cat": "berber",
+   "area": "Palm Strip Mall, Jumeirah 1",
+   "phone": "+971 4 548 5332",
+   "desc": "Türk berber. Telefon numarasından WhatsApp’la da yazılıyor.",
+   "ig": "cukurgentssalon",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "erkek"
+   ],
+   "hours": "Her gün 10:00-23:00"
+  },
+  "scandinavian": {
+   "name": "Scandinavian Dental Clinic",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Tamer Büyükyılmaz, ortodonti",
+    "Dr. Murat Güzel, diş hekimi"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzmanlar var.",
+   "area": "280 Al Wasl Road, Jumeirah 1",
+   "phone": "+971 4 349 3202",
+   "web": "https://sdc.ae"
+  },
+  "binarab": {
+   "name": "Bin Arab Dental Centre",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Seda Özyöney",
+    "Dr. Şerife Tuba Büyüközer",
+    "Dr. Hediye Soydemir",
+    "Dr. Esra Güzeldemir Akçakanat, diş eti"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzmanlar var.",
+   "area": "Al Ferdous 4, ofis 109, Al Wasl Road, Al Safa 1",
+   "phone": "+971 4 320 2008",
+   "web": "https://binarabdentalcentre.com"
+  },
+  "gia": {
+   "name": "GIA Clinics",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Cansu Gürsoy",
+    "Dr. Ömer Faruk Ekiz"
+   ],
+   "desc": "Diş, kadın doğum ve cilt kliniği, kadrosunda Türk uzmanlar var.",
+   "area": "Villa 4, 921 Al Wasl Road, Al Manara",
+   "phone": "+971 4 591 9006"
+  },
+  "parkavenue": {
+   "name": "Park Avenue Dental Clinic",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Çiğdem Karahan Genç"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "Daytona House G05, Motor City",
+   "phone": "+971 4 553 0931"
+  },
+  "legacy": {
+   "name": "Legacy Care",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Bora Güneri"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "Clover Bay Tower 104, Marasi Drive, Business Bay",
+   "phone": "+971 52 707 3394"
+  },
+  "dentalstudio": {
+   "name": "The Dental Studio",
+   "cat": "saglik",
+   "tags": [
+    "dis",
+    "cocuk"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Nihan Jebrin, çocuk diş hekimi"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "Dubai Science Park, South Tower, 4. kat, Al Barsha South",
+   "phone": "+971 4 558 3696",
+   "web": "https://www.thedentalstudio.ae"
+  },
+  "toptent": {
+   "name": "The TopDent",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Alper Kaya, çene cerrahisi"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "Matloob Building, ofis 233, Sheikh Zayed Road, Al Safa 1"
+  },
+  "lakes": {
+   "name": "The Lakes Clinic",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Yener Oğuz, çene cerrahisi"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "HDS Tower, ofis 1807, Cluster F, JLT"
+  },
+  "roze": {
+   "name": "ROZE BioDental Clinic",
+   "cat": "saglik",
+   "tags": [
+    "dis"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Müge Kasım Dilmen, ortodonti"
+   ],
+   "desc": "Diş kliniği, kadrosunda Türk uzman var.",
+   "area": "Villa 747, Jumeirah Street, Umm Suqeim 2",
+   "phone": "+971 4 388 1313"
+  },
+  "fakeeh": {
+   "name": "Fakeeh University Hospital",
+   "cat": "saglik",
+   "area": "Dubai Silicon Oasis",
+   "tags": [
+    "hastane",
+    "kadin"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Elif Başol, kadın doğum",
+    "Dr. Duygu Ceman, beyin cerrahisi",
+    "Dr. Volkan Çakır, girişimsel radyoloji"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var.",
+   "phone": "+971 4 414 4444"
+  },
+  "kings": {
+   "name": "King’s College Hospital London",
+   "cat": "saglik",
+   "area": "Dubai Hills",
+   "tags": [
+    "hastane",
+    "kadin",
+    "fizik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Kübra Zengin Altıntaş, kadın doğum",
+    "Goncagül Ulukaya, fizyoterapi",
+    "Muhammed Taha Tüfek, fizyoterapi"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var.",
+   "phone": "800 7777",
+   "hours": "7/24 açık",
+   "web": "https://kingscollegehospitaldubai.com"
+  },
+  "healthbay": {
+   "name": "HealthBay",
+   "cat": "saglik",
+   "tags": [
+    "hastane",
+    "kadin",
+    "cocuk"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Mukaddes Öksüz, kadın doğum",
+    "Dr. Ayşe Ekin Clemente, kadın doğum",
+    "Dr. Fikri Soner Akdemir, çocuk",
+    "Dr. Murat Binar, KBB (Motor City)"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var.",
+   "web": "https://healthbayclinic.com",
+   "branches": [
+    {
+     "n": "Al Wasl Road",
+     "a": "Al Wasl Road, Umm Suqeim",
+     "p": "+971 4 348 7150"
+    },
+    {
+     "n": "Motor City",
+     "a": "Detroit House, Motor City",
+     "p": ""
+    }
+   ]
+  },
+  "jalila": {
+   "name": "Al Jalila Children’s Hospital",
+   "cat": "saglik",
+   "area": "Al Jaddaf",
+   "tags": [
+    "hastane",
+    "cocuk"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Gözde Ercan, çocuk",
+    "Dr. Lemiş Yavuz, çocuk",
+    "Dr. Yakup Ergül, çocuk kardiyoloji"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var."
+  },
+  "gargash": {
+   "name": "Gargash Hospital",
+   "cat": "saglik",
+   "area": "Umm Suqeim Street, Umm Al Sheif, Umm Suqeim",
+   "tags": [
+    "hastane"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Kübra Kalaycı, dahiliye",
+    "Dr. Kadir Koray Baş, genel cerrahi",
+    "Dr. Emine Nihan Çeldirme, radyoloji"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var. Sitesi artık Trellis Hospital adıyla açılıyor.",
+   "web": "https://trellishospital.com"
+  },
+  "nmcdip": {
+   "name": "NMC Royal Hospital",
+   "cat": "saglik",
+   "area": "DIP",
+   "tags": [
+    "hastane",
+    "cocuk"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Mehmet Urumdaş, kardiyoloji",
+    "Dr. Gülben Efes, çocuk"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var."
+  },
+  "healthhub": {
+   "name": "HealthHub Clinic",
+   "cat": "saglik",
+   "area": "JVC",
+   "tags": [
+    "hastane"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Nevra Batur, aile hekimi"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzman var."
+  },
+  "emirateshospital": {
+   "name": "Emirates Hospital",
+   "cat": "saglik",
+   "area": "Jumeirah Beach Road, Jumeirah",
+   "tags": [
+    "hastane",
+    "kadin"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Serkan Doğan, gastroenteroloji",
+    "Dr. İrem Eda Gökdemir, kadın doğum"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var.",
+   "phone": "+971 4 349 6666",
+   "web": "https://emirateshospitals.ae"
+  },
+  "zahra": {
+   "name": "Al Zahra Hospital",
+   "cat": "saglik",
+   "area": "Al Barsha 1",
+   "tags": [
+    "hastane"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Gökhan Çipe, genel cerrahi",
+    "Dr. Muharrem Öner, genel cerrahi"
+   ],
+   "desc": "Hastane, kadrosunda Türk uzmanlar var."
+  },
+  "germanneuro": {
+   "name": "German Neuroscience Center",
+   "cat": "saglik",
+   "tags": [
+    "ruh",
+    "hastane"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Ali Umut Dalanay, psikiyatri",
+    "Dr. Övgü Anıl Öztürkeri, nöroloji"
+   ],
+   "desc": "Ruh sağlığı merkezi, kadrosunda Türk uzmanlar var.",
+   "area": "Al Razi Building 64, Blok A, 2006, Dubai Healthcare City",
+   "phone": "+971 4 429 8578",
+   "web": "https://www.gncdubai.com"
+  },
+  "lighthouse": {
+   "name": "The LightHouse Arabia",
+   "cat": "saglik",
+   "tags": [
+    "ruh"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Dilara Çağıl, psikiyatri"
+   ],
+   "desc": "Ruh sağlığı merkezi, kadrosunda Türk uzman var.",
+   "area": "821 Al Wasl Road, Al Safa 2",
+   "phone": "+971 4 380 2088",
+   "web": "https://www.lighthousearabia.com"
+  },
+  "americanwellness": {
+   "name": "American Wellness Center",
+   "cat": "saglik",
+   "tags": [
+    "ruh"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Ece Tansu, psikolog",
+    "Tuna Bereket, psikolog"
+   ],
+   "desc": "Ruh sağlığı merkezi, kadrosunda Türk uzmanlar var.",
+   "area": "Ibn Sina Building 27, Blok C, Dubai Healthcare City",
+   "phone": "+971 4 818 4900",
+   "web": "https://americanwellnesscenter.ae"
+  },
+  "clearminds": {
+   "name": "ClearMinds",
+   "cat": "saglik",
+   "tags": [
+    "ruh"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Hacer Subaşı, psikolog"
+   ],
+   "desc": "Ruh sağlığı merkezi, kadrosunda Türk uzman var.",
+   "area": "HDS Business Centre, ofis 2904, Cluster M, JLT",
+   "phone": "+971 58 557 6220",
+   "web": "https://www.clearmindscenter.com"
+  },
+  "thrive": {
+   "name": "Thrive Wellbeing Centre",
+   "cat": "saglik",
+   "tags": [
+    "ruh"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Elif Çelebi, psikolog"
+   ],
+   "desc": "Ruh sağlığı merkezi, kadrosunda Türk uzman var.",
+   "area": "HDS Tower, 706-710, Cluster F, JLT",
+   "phone": "+971 56 895 2347",
+   "web": "https://www.thrive.ae"
+  },
+  "disc": {
+   "name": "Diversified Integrated Sports Clinic",
+   "cat": "saglik",
+   "tags": [
+    "fizik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Sena Uyanık",
+    "Doruk Turhan",
+    "Ali Deniz Baykara"
+   ],
+   "desc": "Fizik tedavi merkezi, kadrosunda Türk uzmanlar var.",
+   "web": "https://dubai.disc-me.com",
+   "branches": [
+    {
+     "n": "Healthcare City",
+     "a": "Ibn Sina 27, Blok B, 304, Dubai Healthcare City",
+     "p": "+971 4 561 6870",
+     "h": "Pzt-Cmt 07:00-19:00, Paz 09:00-18:00"
+    },
+    {
+     "n": "JLT",
+     "a": "Swiss Tower, 1304, Cluster Y, JLT",
+     "p": "+971 4 561 6870",
+     "h": "Pzt-Cmt 07:00-19:00, Paz 09:00-18:00"
+    }
+   ]
+  },
+  "noralign": {
+   "name": "Noralign Functional Rehabilitation",
+   "cat": "saglik",
+   "tags": [
+    "fizik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "İrem Akıncı",
+    "Ayşe Türker"
+   ],
+   "desc": "Fizik tedavi merkezi, kadrosunda Türk uzmanlar var.",
+   "area": "Al Shafar Building 7, ofis 212, Al Wasl Road"
+  },
+  "mirdifphysio": {
+   "name": "Mirdif Physiotherapy and Rehabilitation",
+   "cat": "saglik",
+   "area": "Mirdif",
+   "tags": [
+    "fizik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "İrem Emir Er",
+    "Larisa Okke"
+   ],
+   "desc": "Fizik tedavi merkezi, kadrosunda Türk uzmanlar var."
+  },
+  "reuter": {
+   "name": "Dr. Reuter Medical Center",
+   "cat": "saglik",
+   "tags": [
+    "fizik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Hava Demirel Loss, fizyoterapi"
+   ],
+   "desc": "Fizik tedavi merkezi, kadrosunda Türk uzman var.",
+   "branches": [
+    {
+     "n": "Al Wasl",
+     "a": "1162 Al Wasl Road, Umm Suqeim 2",
+     "p": ""
+    },
+    {
+     "n": "Jumeirah",
+     "a": "585b Jumeirah Street, Umm Suqeim 1",
+     "p": "+971 4 222 8811"
+    }
+   ]
+  },
+  "artfertility": {
+   "name": "ART Fertility Clinics",
+   "cat": "saglik",
+   "tags": [
+    "kadin"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Mustafa Barış Ata, tüp bebek"
+   ],
+   "desc": "Kadın sağlığı merkezi, kadrosunda Türk uzman var.",
+   "web": "https://www.artfertilityclinics.com",
+   "branches": [
+    {
+     "n": "Umm Suqeim 3",
+     "a": "Jumeirah Street, Umm Suqeim 3",
+     "p": "+971 800 337845489"
+    },
+    {
+     "n": "Healthcare City",
+     "a": "Al Razi 64, Blok C, Dubai Healthcare City",
+     "p": "+971 800 337845489"
+    }
+   ]
+  },
+  "glucare": {
+   "name": "Metabolic (eski adı GluCare)",
+   "cat": "saglik",
+   "desc": "Diyabet, kilo ve hormon kliniği. 2026’da adını değiştirdi.",
+   "tags": [
+    "hastane"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Çiğdem Baş, endokrinoloji",
+    "Dr. İsmail Arslan, endokrinoloji"
+   ],
+   "area": "268 Al Wasl Road, Jumeirah 1",
+   "web": "https://metabolic.health"
+  },
+  "kidsheart": {
+   "name": "KidsHeart Medical Center",
+   "cat": "saglik",
+   "tags": [
+    "cocuk"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Cem Karadeniz, çocuk kardiyoloji"
+   ],
+   "desc": "Çocuk sağlığı merkezi, kadrosunda Türk uzman var.",
+   "area": "Al Razi 64, Blok C, 3017, Dubai Healthcare City",
+   "phone": "+971 50 218 2500",
+   "web": "https://kidsheart.ae"
+  },
+  "lyv": {
+   "name": "LYV Aesthetic Clinic",
+   "cat": "saglik",
+   "tags": [
+    "estetik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Hasan Çelik, plastik cerrahi"
+   ],
+   "desc": "Estetik kliniği, kadrosunda Türk uzman var.",
+   "area": "Dubai Real Estate Center, ofis 402, Al Mina Road, Bur Dubai"
+  },
+  "hortman": {
+   "name": "Hortman Clinics",
+   "cat": "saglik",
+   "tags": [
+    "estetik"
+   ],
+   "src": "web",
+   "at": 1,
+   "team": [
+    "Dr. Çağatay Sezgin, saç ekimi ve genel cerrahi"
+   ],
+   "desc": "Estetik kliniği, kadrosunda Türk uzman var.",
+   "area": "450 Jumeirah Street, Jumeirah 3",
+   "phone": "+971 52 200 5011",
+   "web": "https://hortmanclinics.com"
+  },
+  "guven": {
+   "name": "Güven Hukuk ve Ticaret Danışmanlık",
+   "cat": "hukuk",
+   "area": "Business Bay",
+   "phone": "+971 4 566 5736",
+   "desc": "Av. Nilgün Ergüven’in bürosu. Şirket, iş hukuku ve alacak takibi, Türkçe.",
+   "web": "http://www.dubaiturkavukat.com",
+   "src": "web",
+   "at": 1,
+   "svc": [
+    "Şirket kuruluşu",
+    "İş hukuku",
+    "Alacak takibi"
+   ],
+   "tags": [
+    "avukat",
+    "vizesirket"
+   ],
+   "team": [
+    "Av. Nilgün Ergüven, şirket ve ticaret hukuku"
+   ]
+  },
+  "gurcan": {
+   "name": "Gurcan Partners",
+   "cat": "hukuk",
+   "area": "BurJuman Business Tower, ofis 2106, Al Mankhool, Bur Dubai",
+   "phone": "+971 800 0120060",
+   "desc": "Türk kökenli uluslararası hukuk ve danışmanlık bürosu.",
+   "web": "https://gurcanpartners.com/tr/hizmet-noktalarimiz/bae/",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "avukat",
+    "vizesirket"
+   ],
+   "hours": "Pzt-Cum 10:00-17:00",
+   "team": [
+    "Av. Bedrettin Gürcan, şirketler ve gayrimenkul hukuku"
+   ]
+  },
+  "gks": {
+   "name": "GKS Legal",
+   "cat": "hukuk",
+   "area": "GV-00-04-03-BC-30, DIFC",
+   "desc": "İstanbul ve Dubai ofisli Türk hukuk bürosu.",
+   "web": "https://gkslegal.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "avukat"
+   ],
+   "team": [
+    "Av. Zeynep Tuğçe Gider, kurucu ortak",
+    "Av. Dilara Duygu Koşay, kurucu ortak",
+    "Av. Siray Köroğlu, şirketler ve iş hukuku"
+   ]
+  },
+  "dubaihukuk": {
+   "name": "Dubai Hukuk",
+   "cat": "hukuk",
+   "area": "Al Khabaisi, ofis 105, Deira",
+   "phone": "+971 56 876 6747",
+   "desc": "Türk avukatlar: ticaret, iş, inşaat ve ceza hukuku.",
+   "web": "https://dubaihukuk.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "avukat"
+   ],
+   "team": [
+    "Av. Kamil Özdemir, ticaret ve iş hukuku"
+   ]
+  },
+  "thy": {
+   "name": "Türk Hava Yolları satış ofisi",
+   "cat": "seyahat",
+   "area": "Emaar Square Building 6, Downtown",
+   "desc": "Bilet, değişiklik ve bagaj işlemleri.",
+   "web": "https://www.turkishairlines.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "bilet"
+   ]
+  },
+  "bssa": {
+   "name": "BSSA Travel",
+   "cat": "seyahat",
+   "area": "R118 Building, ofis 204, Bur Dubai",
+   "phone": "+971 52 955 5201",
+   "desc": "Misafirin gelince: tur, vize, transfer ve yat. Türkçe destek.",
+   "web": "https://bssatravel.com/tr",
+   "src": "web",
+   "at": 1,
+   "svc": [
+    "Tur",
+    "Vize",
+    "Transfer",
+    "Yat"
+   ],
+   "tags": [
+    "tur",
+    "vize"
+   ]
+  },
+  "dubaihayalim": {
+   "name": "Dubai Hayalim",
+   "cat": "seyahat",
+   "phone": "+971 50 528 6444",
+   "desc": "Vize, şehir turu, çöl safarisi ve tekne turu, Türkçe.",
+   "web": "https://dubaihayalim.com.tr",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tur",
+    "vize"
+   ]
+  },
+  "dubaihersey": {
+   "name": "Dubai’ye Dair Her Şey",
+   "cat": "seyahat",
+   "area": "132 Abu Baker Al Siddique Street, Deira",
+   "desc": "Dubai’de yaşayan Türk çiftin kurduğu, çocuklu ailelere tur ve vize.",
+   "web": "https://dubaihersey.com",
+   "src": "web",
+   "at": 1,
+   "phone": "+971 55 698 8830",
+   "ig": "dubaiyedairhersey",
+   "svc": [
+    "Tur",
+    "Vize"
+   ],
+   "tags": [
+    "tur",
+    "vize"
+   ]
+  },
+  "turlardubai": {
+   "name": "Turlar Dubai",
+   "cat": "seyahat",
+   "desc": "Türkçe rehberli çöl safarisi, şehir ve helikopter turu.",
+   "web": "https://turlardubai.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tur"
+   ]
+  },
+  "rotadubai": {
+   "name": "Rota Dubai Travel",
+   "cat": "seyahat",
+   "desc": "Türkçe rehberli tur paketleri, vize, otel ve transfer.",
+   "web": "https://rotadubaitravel.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tur",
+    "vize"
+   ]
+  },
+  "saray": {
+   "name": "Saray Turkish Bath & Spa",
+   "cat": "hamam",
+   "area": "Iilya 3 Building, dükkân 4, Silicon Oasis",
+   "phone": "+971 52 559 1916",
+   "desc": "Sadece erkeklere Türk hamamı: kese, köpük ve masaj.",
+   "web": "https://saraybath.ae",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "erkek"
+   ]
+  },
+  "talise": {
+   "name": "Talise Ottoman Spa",
+   "cat": "hamam",
+   "area": "Jumeirah Zabeel Saray, Palm Jumeirah",
+   "desc": "Otel içinde Osmanlı tarzı büyük hamam ve spa.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "otel"
+   ],
+   "phone": "+971 4 453 0455"
+  },
+  "anjana": {
+   "name": "Anjana Spa",
+   "cat": "hamam",
+   "area": "Rixos The Palm, East Crescent, Palm Jumeirah",
+   "desc": "Rixos’un Türk hamamlı spası.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "otel"
+   ],
+   "phone": "+971 4 457 5415",
+   "hours": "Her gün 09:00-21:00"
+  },
+  "lcw": {
+   "name": "LC Waikiki",
+   "cat": "moda",
+   "desc": "Ailece uygun fiyatlı giyim. Dubai’de 9 mağazası var.",
+   "web": "https://www.apparelgroup.com/en/lc-waikiki/",
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Dubai Mall",
+     "a": "The Dubai Mall, Downtown",
+     "p": "+971 56 526 8770"
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall",
+     "p": "+971 55 213 6273"
+    },
+    {
+     "n": "Ibn Battuta",
+     "a": "Ibn Battuta Mall, Jebel Ali",
+     "p": "+971 56 404 2106"
+    },
+    {
+     "n": "BurJuman",
+     "a": "BurJuman Mall, Bur Dubai",
+     "p": "+971 56 509 0481"
+    },
+    {
+     "n": "Mirdif",
+     "a": "City Centre Mirdif",
+     "p": "+971 56 526 8791"
+    },
+    {
+     "n": "Festival City",
+     "a": "Dubai Festival City Mall",
+     "p": "+971 56 404 1796"
+    },
+    {
+     "n": "Deira",
+     "a": "City Centre Deira, Deira",
+     "p": "+971 54 793 2229"
+    },
+    {
+     "n": "Al Ghurair",
+     "a": "Al Ghurair Centre, Deira",
+     "p": "+971 54 793 2358"
+    },
+    {
+     "n": "Silicon Central",
+     "a": "Silicon Central Mall",
+     "p": "+971 54 233 6123"
+    }
+   ],
+   "tags": [
+    "giyim"
+   ]
+  },
+  "cinar": {
+   "name": "Çınar Fine Rugs & Carpets",
+   "cat": "usta",
+   "area": "Al Quoz Industrial 1",
+   "desc": "Halı ve kilim mağazası.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "hali"
+   ]
+  },
+  "sandalyeci": {
+   "name": "Sandalyeci ME",
+   "cat": "usta",
+   "desc": "Otel ve restoranlara sandalye, masa üreten Türk firması.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "mobilya"
+   ]
+  },
+  "detech": {
+   "name": "Detech Contracting",
+   "cat": "usta",
+   "desc": "Türk ortaklı inşaat ve taahhüt firması.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tadilat"
+   ]
+  },
+  "thykargo": {
+   "name": "Turkish Cargo",
+   "cat": "nakliye",
+   "area": "Dubai South",
+   "desc": "Türk Hava Yolları’nın kargo ofisi.",
+   "web": "https://www.turkishcargo.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "kargo"
+   ]
+  },
+  "bey": {
+   "name": "BEY",
+   "cat": "restoran",
+   "area": "Ribbon Mall, Motor City",
+   "phone": "+971 4 422 1470",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "luqa": {
+   "name": "Luqa",
+   "cat": "restoran",
+   "area": "Umm Suqeim 1",
+   "phone": "+971 55 321 8899",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "lezzet": {
+   "name": "Lezzet",
+   "cat": "restoran",
+   "area": "Al Khawaneej Walk, Last Exit",
+   "phone": "+971 4 339 9532",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "asil": {
+   "name": "Asil",
+   "cat": "restoran",
+   "area": "Rixos Premium, JBR",
+   "phone": "+971 4 520 0055",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "baskent": {
+   "name": "Başkent Turkish Kitchen",
+   "cat": "restoran",
+   "area": "Lake Shore Tower, Cluster Y, JLT",
+   "phone": "+971 54 475 8002",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada artık çıkmıyor."
+  },
+  "artukbey": {
+   "name": "Artukbey Kahve",
+   "cat": "kafe",
+   "area": "Dubai Hills Mall",
+   "phone": "+971 4 221 6461",
+   "desc": "Haritada çalışma saati görünmüyor, kapanmış olabilir. Arayıp teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "midyedolma": {
+   "name": "Midye Dolma Co.",
+   "cat": "restoran",
+   "phone": "+971 4 239 3388",
+   "desc": "Adresi bulunamadı, tamamlayıp onayla.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada çalışma saati yok, kapanmış görünüyor."
+  },
+  "iskenderdoner": {
+   "name": "İskender Döner",
+   "cat": "restoran",
+   "phone": "+971 4 554 3317",
+   "desc": "Adresi bulunamadı, tamamlayıp onayla.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "no",
+   "note": "Haritada bulunamadı."
+  },
+  "aroma": {
+   "name": "Aroma Turkish",
+   "cat": "kafe",
+   "phone": "+971 50 819 0051",
+   "desc": "Dragon Mart içinde simit, börek ve kahve molası.",
+   "src": "web",
+   "at": 1,
+   "area": "Dragon Mart, International City",
+   "hours": "Paz-Per 10:00-22:00, Cum-Cmt 10:00-23:00",
+   "tags": [
+    "kahvalti",
+    "kahve",
+    "uygun"
+   ],
+   "pr": 1,
+   "eat": [
+    "Simit",
+    "Ispanaklı börek"
+   ]
+  },
+  "defacto": {
+   "name": "DeFacto",
+   "cat": "moda",
+   "area": "Silicon Central Mall",
+   "desc": "Mağaza 2022’de duyuruldu, hâlâ açık mı teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "wait",
+   "tags": [
+    "giyim"
+   ]
+  },
+  "penti": {
+   "name": "Penti",
+   "cat": "moda",
+   "area": "Silicon Central Mall",
+   "desc": "Mağaza 2022’de duyuruldu, hâlâ açık mı teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "wait",
+   "tags": [
+    "giyim"
+   ]
+  },
+  "flo": {
+   "name": "FLO",
+   "cat": "moda",
+   "area": "Silicon Central Mall",
+   "desc": "Mağaza 2022’de duyuruldu, hâlâ açık mı teyit et.",
+   "src": "web",
+   "at": 1798790000000,
+   "st": "wait",
+   "tags": [
+    "ayakkabi"
+   ]
+  },
+  "pro8": {
+   "name": "Pro8 Real Estate",
+   "cat": "emlak",
+   "area": "Dubai",
+   "phone": "+971 50 842 8191",
+   "desc": "Dubai Land Department lisanslı olduğunu belirtiyor, Türkçe destek.",
+   "web": "https://www.pro8realestate.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "satis"
+   ]
+  },
+  "isimizemlak": {
+   "name": "İşimiz Emlak",
+   "cat": "emlak",
+   "area": "Diamond Business Center, Blok B, 212, Arjan",
+   "phone": "+971 58 581 1905",
+   "desc": "Türkçe emlak danışmanlığı.",
+   "web": "https://isimizdubai.com/emlak/",
+   "src": "web",
+   "at": 1,
+   "tags": []
+  },
+  "agato": {
+   "name": "Agato Translation",
+   "cat": "ceviri",
+   "area": "Latifa Tower, ofis 2101, Sheikh Zayed Road, Trade Centre",
+   "phone": "+971 4 269 9996",
+   "desc": "Türkçe hukuki ve resmî evrak tercümesi.",
+   "hours": "Pzt-Cmt 08:00-18:00",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tercume"
+   ]
+  },
+  "darmarjaan": {
+   "name": "Dar Al Marjaan",
+   "cat": "ceviri",
+   "area": "Latifa Tower, B2103, Sheikh Zayed Road, Trade Centre",
+   "desc": "Türkçe hukuki tercüme. Türk konsolosluğunca kabul edildiğini belirtiyor.",
+   "web": "https://www.dubaitranslationservice.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tercume"
+   ]
+  },
+  "alsyed": {
+   "name": "Al Syed Legal Translation",
+   "cat": "ceviri",
+   "area": "Almas Tower, 1. kat, dükkân 35, JLT",
+   "desc": "Türkçe hukuki ve resmî evrak tercümesi, sitesi Türkçe.",
+   "web": "https://translationindubai.com/tr",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tercume"
+   ]
+  },
+  "clt": {
+   "name": "CLT Translation",
+   "cat": "ceviri",
+   "area": "Al Yasmeen Building, ofis 108",
+   "phone": "+971 4 266 3517",
+   "desc": "Türkçe hukuki tercüme.",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tercume"
+   ]
+  },
+  "dubaifreezone": {
+   "name": "Dubai Freezone",
+   "cat": "finans",
+   "area": "Dubai Silicon Oasis",
+   "phone": "+971 58 547 1323",
+   "desc": "Türkçe şirket kuruluş danışmanlığı.",
+   "web": "https://dubaifreezone.com.tr",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "sirket"
+   ]
+  },
+  "dubaideiskur": {
+   "name": "Dubai’de İş Kur",
+   "cat": "finans",
+   "phone": "+971 50 342 1668",
+   "desc": "Türk girişimciye Dubai’de iş kurma danışmanlığı.",
+   "web": "https://www.dubaideiskur.com",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "sirket"
+   ]
+  },
+  "isimizdubai": {
+   "name": "İşimiz Dubai",
+   "cat": "seyahat",
+   "area": "Arjan",
+   "phone": "+971 58 581 1905",
+   "desc": "Türkçe Dubai tatil ve tur paketleri.",
+   "web": "https://isimizdubai.com/tatil/",
+   "src": "web",
+   "at": 1,
+   "tags": [
+    "tur"
+   ]
+  },
+  "koton": {
+   "name": "Koton",
+   "cat": "moda",
+   "desc": "Kadın, erkek ve çocuk giyim. Dubai Mall’daki mağazası yenilendi.",
+   "web": "https://www.apparelgroup.com/en/koton/",
+   "tags": [
+    "giyim"
+   ],
+   "src": "web",
+   "at": 1,
+   "branches": [
+    {
+     "n": "Dubai Mall",
+     "a": "The Dubai Mall, 1. kat, Downtown",
+     "p": ""
+    },
+    {
+     "n": "Marina Mall",
+     "a": "Dubai Marina Mall, Dubai Marina",
+     "p": ""
+    },
+    {
+     "n": "Nakheel Mall",
+     "a": "Nakheel Mall, Palm Jumeirah",
+     "p": ""
+    },
+    {
+     "n": "Dubai Hills",
+     "a": "Dubai Hills Mall",
+     "p": ""
+    },
+    {
+     "n": "Circle Mall",
+     "a": "Circle Mall, JVC",
+     "p": ""
+    },
+    {
+     "n": "Outlet Mall",
+     "a": "Dubai Outlet Mall",
+     "p": ""
+    }
+   ]
+  },
+  "suwen": {
+   "name": "Suwen",
+   "cat": "moda",
+   "area": "BurJuman Mall, Bur Dubai",
+   "desc": "İç giyim, pijama ve ev giyimi. Dubai mağazası Nisan 2026’da açıldı.",
+   "ig": "suwen.uae",
+   "tags": [
+    "giyim"
+   ],
+   "src": "web",
+   "at": 1
+  },
+  "justlife": {
+   "name": "Justlife",
+   "cat": "temizlik",
+   "area": "Dubai’nin her yerine geliyor",
+   "desc": "Uygulamadan temizlik, klima bakımı, tamirat ve evde bakım. Kurucuları Çağatay Özcan ve Kerem Kuyucu. Kalite gelen kişiye göre değişebiliyor, memnun kalırsan aynı kişiyi iste.",
+   "web": "https://www.justlife.com/en-AE",
+   "src": "web",
+   "at": 1,
+   "svc": [
+    "Ev temizliği",
+    "Klima bakımı",
+    "Tamirat",
+    "Çamaşır",
+    "Evde güzellik"
+   ]
+  },
+  "turkishart": {
+   "name": "Turkish Art Gents Salon",
+   "cat": "berber",
+   "area": "Ascana 2, dükkân 1, Al Barsha 1",
+   "desc": "Al Barsha’da Türk erkek kuaförü.",
+   "hours": "Pzt-Cum 10:00-23:00, Cmt-Paz 10:00-24:00",
+   "tags": [
+    "erkek"
+   ],
+   "src": "web",
+   "at": 1
+  },
+  "ege": {
+   "name": "Ege Restaurant",
+   "cat": "restoran",
+   "area": "Dubai Creek Harbour",
+   "phone": "+971 4 572 9915",
+   "desc": "Su kenarında Ege sofrası: meze, balık, akşamları canlı müzik.",
+   "hours": "Pzt-Cum 12:30-01:00, Cmt-Paz 09:00-01:00",
+   "tags": [
+    "balik,manzara,canli,deniz",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Meze",
+    "Balık"
+   ]
+  },
+  "bluedoor": {
+   "name": "Blue Door",
+   "cat": "restoran",
+   "area": "Delano Dubai, Bluewaters",
+   "phone": "+971 4 556 6255",
+   "desc": "Otel bahçesinde modern Türk mutfağı. Time Out Dubai 2026’da en iyi Türk restoranı seçti.",
+   "tags": [
+    "manzara",
+    "ozel"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 3,
+   "eat": [
+    "Mantı",
+    "Pide",
+    "Beyti"
+   ]
+  },
+  "littleistanbul": {
+   "name": "Little Istanbul",
+   "cat": "restoran",
+   "area": "Azizi Riviera, bina 19, Meydan",
+   "desc": "Mercimek çorbası, çiğ köfte dürüm ve ev yemeği. Küçük mahalle lokantası.",
+   "hours": "Pzt-Cmt 10:30-01:30, Paz 10:30-23:30",
+   "tags": [
+    "ev,doner",
+    "uygun"
+   ],
+   "src": "web",
+   "at": 1,
+   "pr": 1,
+   "eat": [
+    "Mercimek çorbası",
+    "Çiğ köfte dürüm"
+   ]
+  }
+ },
+ "posts": {
+  "ekip-kira": {
+   "title": "Ev kirasını kaç çekle ödüyorsunuz, pazarlık oluyor mu?",
+   "topic": "ev",
+   "text": "Yeni taşınanlara en çok hangi semti önerirsiniz?",
+   "team": true,
+   "at": 1798790000000
+  },
+  "ekip-ehliyet": {
+   "title": "Türk ehliyetini Dubai ehliyetine çevirmek nasıl oldu?",
+   "topic": "araba",
+   "text": "Hangi evraklar istendi, kaç günde bitti?",
+   "team": true,
+   "at": 1798786400000
+  },
+  "ekip-disci": {
+   "title": "Memnun kaldığınız Türk diş hekimi var mı?",
+   "topic": "saglik",
+   "text": "Dolgu ve kanal için fiyatı da yazarsanız çok kişiye faydası olur.",
+   "team": true,
+   "at": 1798782800000
+  },
+  "ekip-okul": {
+   "title": "Çocuğu hangi okula verdiniz, memnun musunuz?",
+   "topic": "okul",
+   "text": "Müfredatı ve servis durumunu da yazın.",
+   "team": true,
+   "at": 1798779200000
+  },
+  "ekip-para": {
+   "title": "Türkiye’ye para gönderirken hangi yolu kullanıyorsunuz?",
+   "topic": "banka",
+   "text": "Kesinti ve hız nasıl?",
+   "team": true,
+   "at": 1798775600000
+  },
+  "ekip-ilkay": {
+   "title": "Dubai’ye yeni gelene tek bir tavsiye verseniz?",
+   "topic": "genel",
+   "text": "İlk ayında keşke bilseydim dediğiniz şey ne?",
+   "team": true,
+   "at": 1798772000000
+  },
+  "ekip-usta": {
+   "title": "Klima ve tadilat için güvendiğiniz usta kim?",
+   "topic": "ev",
+   "text": "",
+   "team": true,
+   "at": 1798768400000
+  },
+  "ekip-kahvalti": {
+   "title": "Hafta sonu kahvaltısı için ilk tercihiniz neresi?",
+   "topic": "genel",
+   "text": "Çocukla rahat edilen yerler ayrıca makbule geçer.",
+   "team": true,
+   "at": 1798764800000
+  },
+  "ekip-is": {
+   "title": "İş ararken en çok hangi yoldan dönüş aldınız?",
+   "topic": "is",
+   "text": "Site, tanıdık, doğrudan başvuru?",
+   "team": true,
+   "at": 1798761200000
+  },
+  "ekip-zam": {
+   "title": "Ev sahibi kirayı artırmak isteyince ne yaptınız?",
+   "topic": "ev",
+   "text": "90 gün kuralını ve endeksi kullanan oldu mu, sonuç ne oldu?",
+   "team": true,
+   "at": 1798757600000
+  },
+  "ekip-depozito": {
+   "title": "Depozitonuzu geri alabildiniz mi?",
+   "topic": "ev",
+   "text": "Çıkarken neye dikkat etmeli, kaç günde geri geldi?",
+   "team": true,
+   "at": 1798754000000
+  },
+  "ekip-indirim": {
+   "title": "Bu hafta gördüğünüz en iyi indirim ne?",
+   "topic": "genel",
+   "text": "Market, mobilya, çocuk kıyafeti. Yerini ve son gününü yazın.",
+   "team": true,
+   "at": 1798750400000
+  },
+  "ekip-kurs": {
+   "title": "Yetişkinler için Türkçe dersi veren var mı?",
+   "topic": "okul",
+   "text": "Eşi veya arkadaşı Türkçe öğrenmek isteyenler çok soruyor.",
+   "team": true,
+   "at": 1798746800000
+  },
+  "ekip-kedi": {
+   "title": "Türkiye’den kedi, köpek getiren var mı?",
+   "topic": "genel",
+   "text": "Hangi belgeler istendi, ne kadar sürdü, kaça mal oldu?",
+   "team": true,
+   "at": 1798743200000
+  },
+  "ekip-doktor": {
+   "title": "Aile hekiminizden memnun musunuz?",
+   "topic": "saglik",
+   "text": "Sigortanızın kabul edildiği yeri de yazarsanız iyi olur.",
+   "team": true,
+   "at": 1798739600000
+  }
+ },
+ "groups": {
+  "yeni": {
+   "name": "Dubai'ye yeni gelenler",
+   "desc": "Ev, banka, okul ve ilk haftanın soruları."
+  },
+  "is": {
+   "name": "İş ve kariyer",
+   "desc": "İlanlar, mülakatlar, sektör sohbetleri."
+  },
+  "aile": {
+   "name": "Aileler ve çocuklar",
+   "desc": "Okul, kreş, oyun buluşmaları."
+  },
+  "spor": {
+   "name": "Halı saha ve spor",
+   "desc": "Eksik oyuncu, maç ve koşu buluşmaları."
+  },
+  "ev": {
+   "name": "Ev ve oda arayanlar",
+   "desc": "Semt tavsiyeleri, oda arkadaşı, kiralama deneyimleri."
+  },
+  "gezi": {
+   "name": "Hafta sonu ve gezi",
+   "desc": "Plaj, kamp, kahvaltı, günübirlik turlar."
+  },
+  "girisim": {
+   "name": "Girişimciler",
+   "desc": "İş kuranlar ve kurmak isteyenler."
+  },
+  "ikinciel": {
+   "name": "İkinci el",
+   "desc": "Alım satım sohbeti. İlan vermek için İlanlar sekmesine bak."
+  },
+  "kadin": {
+   "name": "Dubai’de Türk kadınlar",
+   "desc": "Dayanışma, tavsiye ve çay buluşmaları. Katılmak yönetici onayıyla.",
+   "closed": true
+  },
+  "firsat": {
+   "name": "Fırsat ve indirimler",
+   "desc": "Gördüğün indirimi yaz, nerede ve ne zamana kadar olduğunu ekle."
+  },
+  "pati": {
+   "name": "Evcil hayvanlar",
+   "desc": "Veteriner, bakıcı, kayıp ve sahiplendirme."
+  },
+  "hobi": {
+   "name": "Hobi kulüpleri",
+   "desc": "Dalış, müzik, kitap, fotoğraf. Aynı şeyi seven birini bul."
+  },
+  "turkce": {
+   "name": "Türkçe öğrenenler",
+   "desc": "Türkçe öğrenmek veya pratik yapmak isteyenlerle tanış."
+  }
+ }
+}

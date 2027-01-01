@@ -1,0 +1,28 @@
+Mekanlar|Places|الأماكن
+Gez|Sights|معالم وجولات
+Araçlar|Tools|أدوات
+Diğer hizmetler (#)|Other services (#)|خدمات أخرى (#)
+Çoğunda henüz Türk işletmesi yok. Dokun, teklif iste veya bu işi yapan birini bul.|Most have no Turkish business yet. Tap to ask for quotes or find someone who does the job.|معظمها بلا منشآت تركية بعد. اضغط لطلب عروض أو إيجاد من يقوم بالعمل.
+Karar veremedim, siz seçin|Can't decide, choose for me|احترت، اختاروا لي
+En iyisi hangisi?|Which is the best?|أيها الأفضل؟
+Listeye bak, oyunu ver.|See the list and vote.|اطّلع على القائمة وصوّت.
+Tüm yerler (#)|All places (#)|كل الأماكن (#)
+Kahvaltıdan akşama beş durak, rotası hazır|Five stops from breakfast to evening, route included|خمس محطات من الفطور إلى المساء مع المسار
+Öne çıkan|Highlights|الأبرز
+Hepsini gör (#)|See all (#)|عرض الكل (#)
+Para|Money|المال
+Ev|Home|السكن
+Evrak|Documents|الوثائق
+Günlük|Everyday|يوميات
+Döviz çevir|Convert currency|تحويل العملات
+Dirhem ve lira|Dirham and lira|الدرهم والليرة
+Hesabı böl|Split the bill|قسّم الفاتورة
+Bahşişle kişi başı|Per person, with tip|للشخص مع البقشيش
+Kıdem tazminatı|End-of-service pay|مكافأة نهاية الخدمة
+İşten ayrılınca ne alırsın?|What do you get when you leave a job?|ماذا تستحق عند ترك العمل؟
+Ev açma masrafı|Cost of setting up home|تكلفة تجهيز البيت
+Anahtarı almadan ne lazım?|What you need before getting the keys|ما يلزم قبل استلام المفتاح
+Konsolosluk, e-Devlet, Salik|Consulate, e-Devlet, Salik|القنصلية، e-Devlet، سالك
+talabat, Careem, noon, Deliveroo|talabat, Careem, noon, Deliveroo|talabat، Careem، noon، Deliveroo
+Namaz ve iftar vakti|Prayer and iftar times|مواقيت الصلاة والإفطار
+Dubai için|For Dubai|لمدينة دبي

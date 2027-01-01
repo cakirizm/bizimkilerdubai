@@ -1,0 +1,28 @@
+#. kat|floor #|الطابق #
+Al Raha binası|Al Raha building|مبنى الراحة
+Dubai ofisi var|Has a Dubai office|له مكتب في دبي
+Dubai’nin her yerine geliyor|Comes to all of Dubai|يخدم كل دبي
+Five Hotel arkası|behind Five Hotel|خلف فندق Five
+Metropolitan Hotel yanı|next to Metropolitan Hotel|بجوار فندق Metropolitan
+Spinneys yanı|next to Spinneys|بجوار Spinneys
+Starbucks üstü|above Starbucks|فوق Starbucks
+Turkish Village zemin katı|Turkish Village, ground floor|Turkish Village، الطابق الأرضي
+Türkiye Dubai Başkonsolosluğu|Turkish Consulate General in Dubai|القنصلية التركية العامة في دبي
+Türkiye-Dubai|Türkiye-Dubai|تركيا-دبي
+Türk Hava Yolları satış ofisi|Turkish Airlines sales office|مكتب مبيعات الخطوط التركية
+alt zemin kat|lower ground floor|الطابق السفلي
+dükkân #|shop #|محل #
+fıskiye tarafı|fountain side|جهة النافورة
+lobi katı|lobby level|طابق البهو
+ofis #|office #|مكتب #
+villa #|villa #|فيلا #
+yemek katı|food court|ساحة المطاعم
+zemin kat|ground floor|الطابق الأرضي
+Çar #-#|Wed #-#|الأربعاء #-#
+Çevrim içi|Online|عبر الإنترنت
+İtalya'dan yönetiliyor|Run from Italy|تُدار من إيطاليا
+şelale yanı|by the waterfall|بجوار الشلال
+#/# açık|open #/#|مفتوح #/#
+Temizle|Clear|مسح
+Depozito, %#|Deposit, #%|التأمين، #%
+Emlakçı, %# ve KDV|Agent, #% plus VAT|الوسيط، #% مع الضريبة

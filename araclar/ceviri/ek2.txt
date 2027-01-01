@@ -1,0 +1,262 @@
+* cevabına teşekkür etti|* thanked you for your answer|شكرك * على إجابتك
+* etkinliğine yazdı|* wrote on your event|كتب * في فعاليتك
+* ilanına yazdı|* wrote on your ad|كتب * على إعلانك
+* paylaşımına yorum yaptı|* commented on your post|علّق * على مشاركتك
+* sana mesaj gönderdi|* sent you a message|أرسل لك * رسالة
+*, * için # yıldız verdi|* gave * # stars|أعطى * لـ * # نجوم
+* önde, # oy|* leads, # votes|* في الصدارة، # أصوات
+* tarihinden beri üye|Member since *|عضو منذ *
+*, Bizimkiler Dubai üyesi|*, Bizimkiler Dubai member|*، عضو Bizimkiler Dubai
+Doğrudan *’dan söyle|Order directly from *|اطلب مباشرة من *
+Telefonla söyle|Order by phone|اطلب بالهاتف
+Hoş geldin, *.|Welcome, *.|أهلًا، *.
+İyi günler, *|Good day, *|يومك سعيد، *
+Sabah selamı, *|Good morning, *|صباح الخير، *
+İyi akşamlar, *|Good evening, *|مساء الخير، *
+İyi geceler, *|Good night, *|ليلة سعيدة، *
+Sabah selamı|Good morning|صباح الخير
+İyi akşamlar|Good evening|مساء الخير
+İyi geceler|Good night|ليلة سعيدة
+# belgenin daha süresi yaklaşıyor.|# more documents are close to expiry.|# وثائق أخرى تقترب من الانتهاء.
+Ramazan|Ramadan|رمضان
+Ramazan Bayramı|Eid al-Fitr|عيد الفطر
+Kurban Bayramı|Eid al-Adha|عيد الأضحى
+# Nisan|# April|# أبريل
+# Mayıs|# May|# مايو
+# Ağustos|# August|# أغسطس
+# Ekim|# October|# أكتوبر
+BAE Millî Günü|UAE National Day|اليوم الوطني للإمارات
+Bugün *|Today is *|اليوم *
+İftara # dakika|# min to iftar|بقي على الإفطار # دقيقة
+İftara # saat|# h to iftar|بقي على الإفطار # ساعة
+İftara # saat # dakika|# h # min to iftar|بقي على الإفطار # ساعة و# دقيقة
+İftara kalan|Time left until iftar|الوقت المتبقي للإفطار
+* vaktine kalan|Time left until *|الوقت المتبقي حتى *
+İmsak #|Fajr #|الإمساك #
+Bugün iftar #.|Iftar today #.|الإفطار اليوم #.
+Hayırlı Ramazanlar.|Ramadan Mubarak.|رمضان مبارك.
+Ezanı esas al.|Follow the call to prayer.|اعتمد الأذان.
+(satıldı)|(sold)|(مباع)
+Piyasa kuru, *. Banka farklı verebilir, değiştirebilirsin.|Market rate, *. Banks may differ; you can change it.|سعر السوق، *. قد يختلف البنك ويمكنك تغييره.
+Piyasa kuru, *. Banka ve uygulamalar biraz farklı verir.|Market rate, *. Banks and apps differ slightly.|سعر السوق، *. تختلف البنوك والتطبيقات قليلًا.
+# dirhem, bugün|# dirham today|# درهم اليوم
+# dolar # TL|# US dollar = # TL|# دولار = # ليرة
+# euro # TL|# euro = # TL|# يورو = # ليرة
+Son yazdığın kur, *. Değiştiyse güncelle.|The rate you last entered, *. Update it if it changed.|آخر سعر كتبته، *. حدّثه إن تغيّر.
+# dirhem kaç TL olunca?|When # dirham reaches how many TL?|عندما يساوي # درهم كم ليرة؟
+# dirhem # TL olunca ana sayfada ve zilde göreceksin.|You'll see it on the home page and in notifications when # dirham reaches # TL.|ستراه في الصفحة الرئيسية والإشعارات عندما يصل # درهم إلى # ليرة.
+# dirhem # TL oldu. Göndermek istersen dokun.|# dirham is now # TL. Tap if you want to send.|أصبح # درهم يساوي # ليرة. اضغط للإرسال.
+Kur alarmı|Rate alert|تنبيه السعر
+Kur alarmı: # dirhem # TL oldu|Rate alert: # dirham is now # TL|تنبيه السعر: # درهم = # ليرة
+Kur alarmın çaldı|Your rate alert went off|انطلق تنبيه السعر
+Alarmı kaldır|Remove alert|أزل التنبيه
+Alarm kur|Set alert|اضبط التنبيه
+Uygulamayı açtığında haber verir.|You'll be told when you open the app.|يخبرك عند فتح التطبيق.
+Çevireceğin tutarı yaz.|Enter the amount to convert.|اكتب المبلغ المراد تحويله.
+Ayrıca her ay DEWA faturana # AED belediye konut ücreti eklenir.|A municipality housing fee of # AED is also added to your DEWA bill each month.|ويُضاف شهريًا إلى فاتورة ديوا رسم سكن للبلدية # درهم.
+Bir yıl dolmadan kıdem hakkı doğmuyor.|You have no end-of-service pay before completing one year.|لا تستحق مكافأة قبل إتمام سنة.
+Bir yıllık kira|One year's rent|إيجار سنة
+anahtarı almak için hazır bulundur, # AED’si depozito|to have ready to get the keys; # AED of it is deposits|جهّزها لاستلام المفتاح، منها # درهم تأمين
+yaklaşık kıdem tazminatın|your approximate end-of-service pay|مكافأتك التقريبية
+kişi başı|per person|للشخص
+kişi başı, bahşişle toplam # AED|per person, # AED in total with tip|للشخص، والمجموع مع البقشيش # درهم
+ücret dahil gerçek kurun|your real rate, fees included|سعرك الحقيقي شاملًا الرسوم
+ücret dahil gerçek kurun, piyasa kurundan %# düşük|your real rate with fees, #% below the market|سعرك الحقيقي مع الرسوم، أقل من السوق بـ #%
+ücret dahil gerçek kurun, piyasa kurundan %# yüksek|your real rate with fees, #% above the market|سعرك الحقيقي مع الرسوم، أعلى من السوق بـ #%
+ücret dahil gerçek kurun, yazdığın kurdan %# düşük|your real rate with fees, #% below the rate you entered|سعرك الحقيقي مع الرسوم، أقل من السعر الذي كتبته بـ #%
+ücret dahil gerçek kurun, yazdığın kurdan %# yüksek|your real rate with fees, #% above the rate you entered|سعرك الحقيقي مع الرسوم، أعلى من السعر الذي كتبته بـ #%
+İlk kira çeki (# çekin ilki)|First rent cheque (# in total)|أول شيك إيجار (من # شيكات)
+Depozito, eşyasız evde %#|Deposit, #% unfurnished|التأمين، #% لغير المفروش
+Depozito, eşyalı evde %#|Deposit, #% furnished|التأمين، #% للمفروش
+DEWA açılış, yaklaşık|DEWA activation, approx.|تفعيل ديوا تقريبًا
+DEWA depozitosu|DEWA deposit|تأمين ديوا
+Ejari kaydı, yaklaşık|Ejari registration, approx.|تسجيل إيجاري تقريبًا
+DEWA açılış|DEWA activation|تفعيل ديوا
+Depozito|Deposit|التأمين
+Emlakçı komisyonu|Agent's commission|عمولة الوسيط
+# gün daha yayınla|Keep live for # more days|مدّد النشر # يومًا
+Sen #. sıradasın.|You're number #.|أنت في المركز #.
+Sen #. sıradasın, ilk # için # mekan daha.|You're number #. For the top #, review # more places.|أنت في المركز #. لدخول أفضل # قيّم # أماكن أخرى.
+“Gurme” rozeti için # yorum daha.|# more reviews for the “Gourmet” badge.|بقي # تقييمات لشارة «ذوّاق».
+“Yardımsever” rozeti için # cevap daha.|# more answers for the “Helpful” badge.|بقي # إجابات لشارة «متعاون».
+“Mahallenin muhtarı” için # teşekkür daha.|# more thanks for the “Mayor” badge.|بقي # شكر لشارة «عمدة الحي».
+Gurme|Gourmet|ذوّاق
+Yardımsever|Helpful|متعاون
+Semt rehberi|Area guide|دليل المنطقة
+Mahallenin muhtarı|Mayor of the neighbourhood|عمدة الحي
+Adres yanlış|Wrong address|عنوان خاطئ
+Telefon yanlış|Wrong phone|هاتف خاطئ
+Saatler yanlış|Wrong hours|أوقات خاطئة
+Burası kapanmış|It has closed|المكان مغلق
+Türk işletmesi değil|Not a Turkish business|ليس منشأة تركية
+Başka bir şey|Something else|شيء آخر
+Ne yanlış?|What's wrong?|ما الخطأ؟
+Adresi yok|No address|بلا عنوان
+Telefonu yok|No phone|بلا هاتف
+Instagram adı yok|No Instagram name|بلا حساب إنستغرام
+Gerçek fotoğrafı yok|No real photo|بلا صورة حقيقية
+Apple Haritalar ile git|Go with Apple Maps|بخرائط Apple
+Google Haritalar ile git|Go with Google Maps|بخرائط Google
+Waze ile git|Go with Waze|عبر Waze
+Google Haritalar yorumları|Google Maps reviews|تقييمات خرائط Google
+Google Haritalar’da aç|Open in Google Maps|افتح في خرائط Google
+Google Takvim’e ekle|Add to Google Calendar|أضف إلى تقويم Google
+Google yorumları yükleniyor…|Loading Google reviews…|جارٍ تحميل تقييمات Google…
+Google’da kapanmış görünen|Shown as closed on Google|تظهر مغلقة على Google
+Google’da kapanmış görünüyor.|Shown as closed on Google.|يظهر مغلقًا على Google.
+Gitmeden ara.|Call before you go.|اتصل قبل الذهاب.
+# değerlendirme, en alakalı olanlar|# reviews, most relevant|# تقييم، الأكثر صلة
+Takvime ekle|Add to calendar|أضف إلى التقويم
+Araçlar|Tools|أدوات
+Açan|Started by|أنشأه
+Gönderen|Sent by|المرسل
+Bekleyen bir şey yok.|Nothing is waiting.|لا شيء بالانتظار.
+Bilgileri, fotoğrafı ve indirimi buradan yönet|Manage details, photos and discounts here|أدر المعلومات والصور والخصومات من هنا
+Bir üye|A member|عضو
+Birlikte bir şey planlayalım, buluşma aç.|Let's plan something together; start a meetup.|لنخطط معًا، أنشئ لقاء.
+Bu akşam nereye?|Where tonight?|إلى أين الليلة؟
+Kahvaltıya nereye?|Where for breakfast?|أين نفطر؟
+Geç saatte açık yerler|Places open late|أماكن تفتح لوقت متأخر
+Bu aramada kimse yok.|Nobody matches this search.|لا أحد يطابق البحث.
+Bu işi yapan üyeler|Members who do this work|أعضاء يقدمون هذه الخدمة
+Bu işletme benim veya burada çalışıyorum|This is my business or I work here|هذا نشاطي أو أعمل هنا
+Burası benim işletmem|This is my business|هذا نشاطي
+Bu kişiyi engelledin. Profil, Ayarlar’dan kaldırabilirsin.|You blocked this person. You can undo it in Profile, Settings.|حظرت هذا الشخص. يمكنك التراجع من الملف الشخصي، الإعدادات.
+Bu türde adresi bilinen yer yok.|No places of this type with a known address.|لا أماكن من هذا النوع بعنوان معروف.
+Bugünkü önerimiz|Today's suggestion|اقتراح اليوم
+Dubai’de en iyi Türk kahvaltısı nerede?|Where is the best Turkish breakfast in Dubai?|أين أفضل فطور تركي في دبي؟
+Bu hafta sonu çocuklarla nereye gidilir?|Where to go with children this weekend?|إلى أين مع الأطفال في نهاية هذا الأسبوع؟
+Buraya gelirken keşke bilseydim dediğin şey ne?|What do you wish you'd known before coming here?|ما الذي تمنيت معرفته قبل المجيء؟
+Hangi semtte oturuyorsun, memnun musun?|Which area do you live in, and are you happy there?|في أي منطقة تسكن، وهل أنت راضٍ؟
+En özlediğin yemeği burada nerede buldun?|Where here did you find the dish you miss most?|أين وجدت هنا الطبق الذي تشتاق إليه؟
+Güvendiğin bir usta var mı, ne işi yapıyor?|Is there a tradesperson you trust, and what do they do?|هل لديك حرفي تثق به، وماذا يعمل؟
+Bu ay gördüğün en iyi indirim neydi?|What was the best discount you saw this month?|ما أفضل خصم رأيته هذا الشهر؟
+Çocuğun hangi okulda, tavsiye eder misin?|Which school is your child in, and do you recommend it?|في أي مدرسة طفلك، وهل تنصح بها؟
+Türkiye’ye en uygun bileti nasıl buluyorsun?|How do you find the cheapest ticket to Türkiye?|كيف تجد أرخص تذكرة إلى تركيا؟
+Depolama alanı dolu, kaydedilemedi.|Storage is full, couldn't save.|الذاكرة ممتلئة، تعذر الحفظ.
+Düzenle|Edit|تعديل
+Emin misin? Silmek için tekrar dokun|Are you sure? Tap again to delete|هل أنت متأكد؟ اضغط مجددًا للحذف
+Her şeyin silinecek, tekrar dokun|Everything will be deleted, tap again|سيُحذف كل شيء، اضغط مجددًا
+En az # karakter. Şifreni sakla, şimdilik e-postayla yenilenemiyor.|At least # characters. Keep your password safe; it can't be reset by email yet.|# أحرف على الأقل. احفظ كلمة المرور، لا يمكن استعادتها بالبريد حاليًا.
+En fazla # fotoğraf.|Up to # photos.|حتى # صور.
+Engelleri kaldır (#)|Unblock (#)|إلغاء الحظر (#)
+Fiyat sor|Ask for price|اسأل عن السعر
+Fotoğraf çek|Take a photo|التقط صورة
+Galeriden seç|Choose from gallery|اختر من المعرض
+Grup sessiz. İlk mesajı sen yaz.|The group is quiet. Write the first message.|المجموعة هادئة. اكتب أول رسالة.
+Grup yönetici onayından sonra açılır, grubun yöneticisi sen olursun.|The group opens after approval and you'll be its manager.|تُفتح المجموعة بعد الموافقة وتكون أنت مشرفها.
+Gönderdiklerin|What you've sent|ما أرسلته
+Gönderene görünecek kısa not|A short note the sender will see|ملاحظة قصيرة يراها المرسل
+Görmek ve yazmak için Claude hesabınla giriş yapıp sayfayı yeniden aç.|Log in with your Claude account and reopen the page to view and post.|سجّل الدخول بحساب Claude وأعد فتح الصفحة.
+Halı saha, kahvaltı, maç izleme: gün ve yer seç, gelen katılsın.|Football, breakfast, watching a match: choose a day and place and people will join.|كرة قدم أو فطور أو مباراة: اختر اليوم والمكان وسينضم الناس.
+Hepsini doldur, gönder. Yöneticiler kontrol edip yayınlar, sonucu Profil’de görürsün.|Fill it in and send. Managers check and publish it; see the result in Profile.|املأ الكل وأرسل. يراجعه المشرفون وينشرونه، وترى النتيجة في الملف الشخصي.
+Herkese açık sorular|Questions open to everyone|أسئلة عامة
+Kapandı|Closed|أُغلق
+Katılarak kuralları kabul edersin: hakaret, taciz, dolandırıcılık ve sahte yoruma yer yok. Uygunsuz içerik kaldırılır, tekrarlayan hesap kapatılır.|By joining you accept the rules: no insults, harassment, fraud or fake reviews. Unsuitable content is removed and repeat accounts are closed.|بانضمامك تقبل القواعد: لا إهانة ولا تحرش ولا احتيال ولا تقييمات مزيفة. يُحذف المحتوى المخالف ويُغلق الحساب المتكرر.
+Katılmak isteyenler|Requests to join|طلبات الانضمام
+Kaydettiğin ilanlar|Saved ads|الإعلانات المحفوظة
+Kaydettiğin yerler|Saved places|الأماكن المحفوظة
+Kendini tanıt|Introduce yourself|عرّف بنفسك
+Kişiyi engelle|Block person|حظر الشخص
+Engelle|Block|حظر
+Bildir|Report|إبلاغ
+Yanıtla|Reply|رد
+Mekan sayfası|Place page|صفحة المكان
+Mesafe semte göre yaklaşıktır.|Distance is approximate, by area.|المسافة تقريبية حسب المنطقة.
+yaklaşık # km|about # km|نحو # كم
+Mesaj yaz|Write a message|اكتب رسالة
+Mesaj gönder|Send message|إرسال رسالة
+Mesaj, fotoğraf veya silinmiş içerik|Message, photo or deleted content|رسالة أو صورة أو محتوى محذوف
+Nasıl gidelim?|How shall we go?|كيف نذهب؟
+Nasıl girerim?|How do I get on it?|كيف أدخل القائمة؟
+Ne getirelim, nasıl gidelim? İlk yorumu yaz.|What to bring, how to get there? Write the first comment.|ماذا نحضر وكيف نصل؟ اكتب أول تعليق.
+Neden yayınlanmıyor?|Why isn't it published?|لماذا لا يُنشر؟
+Ocak #’de kontrol edildi. Kurallar ve ücretler değişebilir, başvurmadan önce resmî siteye bak.|Checked in January #. Rules and fees can change; check the official site before applying.|تمت المراجعة في يناير #. قد تتغير القواعد والرسوم، راجع الموقع الرسمي قبل التقديم.
+Onaylamadan önce işletmeyi kayıtlı telefonundan arayıp teyit et. Onaylarsan bu kişi sayfayı düzenler ve indirim önerir.|Call the business on its listed number before approving. Once approved, this person can edit the page and offer discounts.|اتصل بالمنشأة على رقمها المسجل قبل الموافقة. بعدها يستطيع هذا الشخص تعديل الصفحة واقتراح خصومات.
+Paylaşım|Post|مشاركة
+Paylaşımları|Posts|مشاركاته
+Yorumları|Reviews|تقييماته
+Profil|Profile|الملف
+Profil fotoğrafın|Your profile photo|صورتك الشخصية
+Profili düzenle|Edit profile|تعديل الملف
+Profilimi düzenle|Edit my profile|تعديل ملفي
+Profilin güncellendi.|Your profile is updated.|تم تحديث ملفك.
+Saati bilinen yerler listelenir. Ramazan ve tatilde saatler değişebilir.|Only places with known hours are listed. Hours may change in Ramadan and holidays.|تظهر الأماكن معروفة الأوقات فقط. قد تتغير في رمضان والعطل.
+Sana gelenler|For you|ما وصلك
+Satıldı|Sold|مباع
+satıldı|sold|مباع
+Siparişten önce bu ekranı kasada göster. Saat canlı ilerler, ekran görüntüsü geçmez.|Show this screen at the till before ordering. The clock runs live; screenshots don't count.|أظهر هذه الشاشة عند الدفع قبل الطلب. الساعة حية ولا تُقبل لقطة الشاشة.
+Son gün|Last day|آخر يوم
+Son gün (istersen)|Last day (optional)|آخر يوم (اختياري)
+Sorunu buraya yaz, ilan sahibi cevaplasın.|Write your question here and the advertiser will answer.|اكتب سؤالك هنا ليجيب صاحب الإعلان.
+İlan hakkında sor|Ask about the ad|اسأل عن الإعلان
+Sunucuya bağlanılamadı. İnterneti kontrol edip uygulamayı yeniden aç.|Couldn't reach the server. Check your internet and reopen the app.|تعذر الاتصال بالخادم. تحقق من الإنترنت وأعد فتح التطبيق.
+Veri bağlantısı koptu. Sayfayı yeniden aç.|The connection was lost. Reopen the page.|انقطع الاتصال. أعد فتح الصفحة.
+Verilere henüz ulaşılamıyor. Bağlantını kontrol et.|Can't reach the data yet. Check your connection.|لا يمكن الوصول إلى البيانات بعد. تحقق من الاتصال.
+Sık arananlar|Popular searches|الأكثر بحثًا
+Diş hekimi|Dentist|طبيب أسنان
+Tüm yerler|All places|كل الأماكن
+Uygulamaya dokun, “*” adı kopyalanır. Açılınca arama kutusuna yapıştır.|Tap an app and “*” is copied. Paste it in the app's search box.|اضغط على التطبيق فيُنسخ اسم «*». الصقه في خانة البحث.
+Vazgeç|Cancel|إلغاء
+Vize işverenden|Visa by employer|التأشيرة على صاحب العمل
+WhatsApp’tan yaz|Message on WhatsApp|راسل عبر واتساب
+İşletmeye yaz|Message the business|راسل المنشأة
+Yenilemeyi son güne bırakma.|Don't leave renewal to the last day.|لا تؤجل التجديد إلى آخر يوم.
+Yeri düzenle|Edit place|تعديل المكان
+İlanı düzenle|Edit ad|تعديل الإعلان
+İlanı kapat|Close the ad|أغلق الإعلان
+Yöneticiler bakınca yayına girecek.|It goes live once managers check it.|يُنشر بعد مراجعة المشرفين.
+Önce yıldız seç|Choose stars first|اختر النجوم أولًا
+yayında|live|منشور
+yayınlanmadı|not published|لم يُنشر
+onay bekliyor|waiting for approval|بانتظار الموافقة
+onaylandı|approved|تمت الموافقة
+Çıkar|Remove|إزالة
+Çıkış yap|Log out|تسجيل الخروج
+Gruptan ayrıl|Leave group|غادر المجموعة
+Özel mesaj. Yazan|Private message from|رسالة خاصة من
+Üye|Member|عضو
+Üyelere özel|Members only|للأعضاء فقط
+İlk mesajı sen yaz. Bunu sadece ikiniz görürsünüz.|Write the first message. Only the two of you can see this.|اكتب أول رسالة. لا يراها سواكما.
+İlk yorumu sen yaz.|Write the first comment.|اكتب أول تعليق.
+İndirim|Discount|خصم
+İçeriği sil|Delete content|احذف المحتوى
+İş ilanlarında|In job ads|في إعلانات الوظائف
+Forumda|On the forum|في المنتدى
+Gruplarda|In groups|في المجموعات
+Buluşmalarda|In meetups|في اللقاءات
+İlanlarda|In ads|في الإعلانات
+Sonuçlar (#)|Results (#)|النتائج (#)
+Yakınındakiler (#)|Near you (#)|القريبة منك (#)
+Şu an açık (#)|Open now (#)|مفتوح الآن (#)
+İndirimli yerler (#)|Places with discounts (#)|أماكن فيها خصم (#)
+İşletme sahipliği|Business ownership|ملكية المنشأة
+İşletmelerin|Your businesses|منشآتك
+İşletmen|Your business|منشأتك
+Şartları|Conditions|الشروط
+Şifre|Password|كلمة المرور
+Şifreyle gir|Log in with password|الدخول بكلمة المرور
+Aday: Türkiye’den|Candidate: from Türkiye|المرشح: من تركيا
+Aday: BAE’de yaşayan|Candidate: living in the UAE|المرشح: مقيم في الإمارات
+Aday: Türkiye’den veya buradan|Candidate: from Türkiye or here|المرشح: من تركيا أو من هنا
+Şu an Türkiye’de, gelmek istiyor|Now in Türkiye, wants to come|حاليًا في تركيا ويريد القدوم
+Şu an BAE’de|Now in the UAE|حاليًا في الإمارات
+Şubenin saatleri (istersen)|Branch hours (optional)|أوقات الفرع (اختياري)
+Şubeyi çıkar|Remove branch|أزل الفرع
+# adresine gelen kodu yaz.|Enter the code sent to #.|اكتب الرمز المرسل إلى #.
+* adresine gelen kodu yaz.|Enter the code sent to *.|اكتب الرمز المرسل إلى *.
+Ben de geliyorum|I'm coming too|سأحضر أيضًا
+Gelenler (#)|Coming (#)|القادمون (#)
+henüz kimse yok|nobody yet|لا أحد بعد
+henüz kimse yok.|nobody yet.|لا أحد بعد.
+# fotoğraf, yana kaydır|# photos, swipe|# صور، اسحب جانبًا
+# mekan, # fotoğraf|# places, # photos|# أماكن، # صور
+Gidenler ne dedi?|What visitors said|ماذا قال الزوار؟
+Yorumlar|Comments|التعليقات
+Kişiler|People|أشخاص
+Henüz üye indirimi yok|No member discounts yet|لا خصومات للأعضاء بعد
+Alım satım|Buying and selling|بيع وشراء
+Yönetime dön|Back to management|عودة إلى الإدارة
+Çok iyi|Very good|جيد جدًا
+Yardım|Help|مساعدة
+Mehmet, Marina|Mehmet, Marina|Mehmet, Marina

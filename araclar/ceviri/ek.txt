@@ -1,0 +1,62 @@
+# dk önce|# min ago|قبل # دقيقة
+# sa önce|# h ago|قبل # ساعة
+az önce|just now|الآن
+# gün kaldı|# days left|بقي # يومًا
+# gün önce bitti|expired # days ago|انتهى قبل # يومًا
+bugün bitiyor|expires today|ينتهي اليوم
+# saat|# h|# ساعة
+# dakika|# min|# دقيقة
+# AED / ay|# AED / month|# درهم / شهر
+Dinle|Listen|استمع
+Bu kutuyu sadece yöneticiler görür.|Only managers see this box.|يرى المشرفون فقط هذا المربع.
+Eksik|Missing|ناقص
+fotoğraf|photo|صورة
+adres|address|العنوان
+saatler|hours|الأوقات
+menü|menu|القائمة
+telefon|phone|الهاتف
+Dil|Language|اللغة
+İngilizce|English|الإنجليزية
+psikiyatri|psychiatry|طب نفسي
+çene cerrahisi|jaw surgery|جراحة الفكين
+kadın doğum|gynaecology|نسائية وتوليد
+çocuk kardiyoloji|paediatric cardiology|قلب الأطفال
+beyin cerrahisi|neurosurgery|جراحة الأعصاب
+radyoloji|radiology|أشعة
+diş eti|gums|اللثة
+çocuk|children|أطفال
+genel cerrahi|general surgery|جراحة عامة
+plastik cerrahi|plastic surgery|جراحة تجميلية
+dahiliye|internal medicine|باطنية
+kardiyoloji|cardiology|قلب
+KBB (Motor City)|ENT (Motor City)|أنف وأذن وحنجرة (Motor City)
+KBB|ENT|أنف وأذن وحنجرة
+diş hekimi|dentist|طبيب أسنان
+tüp bebek|IVF|أطفال الأنابيب
+ortodonti|orthodontics|تقويم
+aile hekimi|family doctor|طب الأسرة
+çocuk diş hekimi|children's dentist|أسنان أطفال
+genel|general|عام
+gastroenteroloji|gastroenterology|جهاز هضمي
+girişimsel radyoloji|interventional radiology|أشعة تداخلية
+saç ekimi ve genel cerrahi|hair transplant and general surgery|زراعة شعر وجراحة عامة
+endokrinoloji|endocrinology|غدد صماء
+nöroloji|neurology|أعصاب
+fizyoterapi|physiotherapy|علاج طبيعي
+psikolog|psychologist|أخصائي نفسي
+Yer|Place|مكان
+Grup|Group|مجموعة
+İlan|Ad|إعلان
+sahibi|owner|المالك
+Hoş geldin|Welcome|أهلًا
+# kişi geliyor|# people coming|# قادمون
+# yorum|# reviews|# تقييم
+# cevap|# answers|# إجابات
+# üye|# members|# أعضاء
+# oy|# votes|# أصوات
+# mekan|# places|# أماكن
+mekan yorumu|place review|تقييم مكان
+Oyun|Your vote|صوتك
+Kaldır|Remove|إزالة
+Katıldın|Joined|انضممت
+Konum|Location|الموقع

@@ -1,0 +1,99 @@
+İmsak, yarın|Fajr, tomorrow|الفجر، غدًا
+Pzt #-#|Mon #-#|الاثنين #-#
+Pzt kapalı|Mon closed|الاثنين مغلق
+Pzt-Sal #-#|Mon-Tue #-#|الاثنين - الثلاثاء #-#
+Pzt-Sal kapalı|Mon-Tue closed|الاثنين - الثلاثاء مغلق
+Pzt-Çar #-#|Mon-Wed #-#|الاثنين - الأربعاء #-#
+Pzt-Çar kapalı|Mon-Wed closed|الاثنين - الأربعاء مغلق
+Pzt-Per #-#|Mon-Thu #-#|الاثنين - الخميس #-#
+Pzt-Per kapalı|Mon-Thu closed|الاثنين - الخميس مغلق
+Pzt-Cum #-#|Mon-Fri #-#|الاثنين - الجمعة #-#
+Pzt-Cum kapalı|Mon-Fri closed|الاثنين - الجمعة مغلق
+Pzt-Cmt #-#|Mon-Sat #-#|الاثنين - السبت #-#
+Pzt-Cmt kapalı|Mon-Sat closed|الاثنين - السبت مغلق
+Pzt-Paz #-#|Mon-Sun #-#|الاثنين - الأحد #-#
+Pzt-Paz kapalı|Mon-Sun closed|الاثنين - الأحد مغلق
+Sal #-#|Tue #-#|الثلاثاء #-#
+Sal kapalı|Tue closed|الثلاثاء مغلق
+Sal-Pzt #-#|Tue-Mon #-#|الثلاثاء - الاثنين #-#
+Sal-Pzt kapalı|Tue-Mon closed|الثلاثاء - الاثنين مغلق
+Sal-Çar #-#|Tue-Wed #-#|الثلاثاء - الأربعاء #-#
+Sal-Çar kapalı|Tue-Wed closed|الثلاثاء - الأربعاء مغلق
+Sal-Per #-#|Tue-Thu #-#|الثلاثاء - الخميس #-#
+Sal-Per kapalı|Tue-Thu closed|الثلاثاء - الخميس مغلق
+Sal-Cum #-#|Tue-Fri #-#|الثلاثاء - الجمعة #-#
+Sal-Cum kapalı|Tue-Fri closed|الثلاثاء - الجمعة مغلق
+Sal-Cmt #-#|Tue-Sat #-#|الثلاثاء - السبت #-#
+Sal-Cmt kapalı|Tue-Sat closed|الثلاثاء - السبت مغلق
+Sal-Paz #-#|Tue-Sun #-#|الثلاثاء - الأحد #-#
+Sal-Paz kapalı|Tue-Sun closed|الثلاثاء - الأحد مغلق
+Çar #-#|Wed #-#|الأربعاء #-#
+Çar kapalı|Wed closed|الأربعاء مغلق
+Çar-Pzt #-#|Wed-Mon #-#|الأربعاء - الاثنين #-#
+Çar-Pzt kapalı|Wed-Mon closed|الأربعاء - الاثنين مغلق
+Çar-Sal #-#|Wed-Tue #-#|الأربعاء - الثلاثاء #-#
+Çar-Sal kapalı|Wed-Tue closed|الأربعاء - الثلاثاء مغلق
+Çar-Per #-#|Wed-Thu #-#|الأربعاء - الخميس #-#
+Çar-Per kapalı|Wed-Thu closed|الأربعاء - الخميس مغلق
+Çar-Cum #-#|Wed-Fri #-#|الأربعاء - الجمعة #-#
+Çar-Cum kapalı|Wed-Fri closed|الأربعاء - الجمعة مغلق
+Çar-Cmt #-#|Wed-Sat #-#|الأربعاء - السبت #-#
+Çar-Cmt kapalı|Wed-Sat closed|الأربعاء - السبت مغلق
+Çar-Paz #-#|Wed-Sun #-#|الأربعاء - الأحد #-#
+Çar-Paz kapalı|Wed-Sun closed|الأربعاء - الأحد مغلق
+Per #-#|Thu #-#|الخميس #-#
+Per kapalı|Thu closed|الخميس مغلق
+Per-Pzt #-#|Thu-Mon #-#|الخميس - الاثنين #-#
+Per-Pzt kapalı|Thu-Mon closed|الخميس - الاثنين مغلق
+Per-Sal #-#|Thu-Tue #-#|الخميس - الثلاثاء #-#
+Per-Sal kapalı|Thu-Tue closed|الخميس - الثلاثاء مغلق
+Per-Çar #-#|Thu-Wed #-#|الخميس - الأربعاء #-#
+Per-Çar kapalı|Thu-Wed closed|الخميس - الأربعاء مغلق
+Per-Cum #-#|Thu-Fri #-#|الخميس - الجمعة #-#
+Per-Cum kapalı|Thu-Fri closed|الخميس - الجمعة مغلق
+Per-Cmt #-#|Thu-Sat #-#|الخميس - السبت #-#
+Per-Cmt kapalı|Thu-Sat closed|الخميس - السبت مغلق
+Per-Paz #-#|Thu-Sun #-#|الخميس - الأحد #-#
+Per-Paz kapalı|Thu-Sun closed|الخميس - الأحد مغلق
+Cum #-#|Fri #-#|الجمعة #-#
+Cum kapalı|Fri closed|الجمعة مغلق
+Cum-Pzt #-#|Fri-Mon #-#|الجمعة - الاثنين #-#
+Cum-Pzt kapalı|Fri-Mon closed|الجمعة - الاثنين مغلق
+Cum-Sal #-#|Fri-Tue #-#|الجمعة - الثلاثاء #-#
+Cum-Sal kapalı|Fri-Tue closed|الجمعة - الثلاثاء مغلق
+Cum-Çar #-#|Fri-Wed #-#|الجمعة - الأربعاء #-#
+Cum-Çar kapalı|Fri-Wed closed|الجمعة - الأربعاء مغلق
+Cum-Per #-#|Fri-Thu #-#|الجمعة - الخميس #-#
+Cum-Per kapalı|Fri-Thu closed|الجمعة - الخميس مغلق
+Cum-Cmt #-#|Fri-Sat #-#|الجمعة - السبت #-#
+Cum-Cmt kapalı|Fri-Sat closed|الجمعة - السبت مغلق
+Cum-Paz #-#|Fri-Sun #-#|الجمعة - الأحد #-#
+Cum-Paz kapalı|Fri-Sun closed|الجمعة - الأحد مغلق
+Cmt #-#|Sat #-#|السبت #-#
+Cmt kapalı|Sat closed|السبت مغلق
+Cmt-Pzt #-#|Sat-Mon #-#|السبت - الاثنين #-#
+Cmt-Pzt kapalı|Sat-Mon closed|السبت - الاثنين مغلق
+Cmt-Sal #-#|Sat-Tue #-#|السبت - الثلاثاء #-#
+Cmt-Sal kapalı|Sat-Tue closed|السبت - الثلاثاء مغلق
+Cmt-Çar #-#|Sat-Wed #-#|السبت - الأربعاء #-#
+Cmt-Çar kapalı|Sat-Wed closed|السبت - الأربعاء مغلق
+Cmt-Per #-#|Sat-Thu #-#|السبت - الخميس #-#
+Cmt-Per kapalı|Sat-Thu closed|السبت - الخميس مغلق
+Cmt-Cum #-#|Sat-Fri #-#|السبت - الجمعة #-#
+Cmt-Cum kapalı|Sat-Fri closed|السبت - الجمعة مغلق
+Cmt-Paz #-#|Sat-Sun #-#|السبت - الأحد #-#
+Cmt-Paz kapalı|Sat-Sun closed|السبت - الأحد مغلق
+Paz #-#|Sun #-#|الأحد #-#
+Paz kapalı|Sun closed|الأحد مغلق
+Paz-Pzt #-#|Sun-Mon #-#|الأحد - الاثنين #-#
+Paz-Pzt kapalı|Sun-Mon closed|الأحد - الاثنين مغلق
+Paz-Sal #-#|Sun-Tue #-#|الأحد - الثلاثاء #-#
+Paz-Sal kapalı|Sun-Tue closed|الأحد - الثلاثاء مغلق
+Paz-Çar #-#|Sun-Wed #-#|الأحد - الأربعاء #-#
+Paz-Çar kapalı|Sun-Wed closed|الأحد - الأربعاء مغلق
+Paz-Per #-#|Sun-Thu #-#|الأحد - الخميس #-#
+Paz-Per kapalı|Sun-Thu closed|الأحد - الخميس مغلق
+Paz-Cum #-#|Sun-Fri #-#|الأحد - الجمعة #-#
+Paz-Cum kapalı|Sun-Fri closed|الأحد - الجمعة مغلق
+Paz-Cmt #-#|Sun-Sat #-#|الأحد - السبت #-#
+Paz-Cmt kapalı|Sun-Sat closed|الأحد - السبت مغلق
