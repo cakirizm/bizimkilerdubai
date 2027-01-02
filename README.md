@@ -17,7 +17,7 @@ Uygulama üyelik ekranıyla açılır: e-posta, şifre, takma ad. App Store kura
 5. Uygulamaya giriş yap, sonra kendini yönetici yap:
    `insert into public.admins select id from auth.users where email='SENIN@EPOSTAN';`
 
-6. Yardımcı yöneticiler: uygulamada Profil > Yönetim > Yöneticiler. Atamayı sadece sahip yapar.
+6. Yardımcı yöneticiler: uygulamada Profil > Yönetim > Üyeler. Atamayı sadece sahip yapar.
 
 Onay kuralları veritabanında zorlanır: üyelerin gönderdiği yer, grup, fotoğraf ve ilanlar yönetici onaylamadan kimseye görünmez. Yorum, sohbet, soru ve etkinlik doğrudan yayınlanır.
 
@@ -56,7 +56,7 @@ Anahtar, sertifika ve profili depoya koyma. Mac varsa: Node 24 ile `npm ci && np
 - Apple incelemesi için şifreli bir deneme hesabı aç (Supabase > Authentication > Add user) ve bilgilerini inceleme notuna yaz. Uygulamada "Şifreyle gir" var.
 - `gizlilik.html` dosyasındaki boşlukları doldur, bir sitede yayınla, adresini App Store Connect'e yaz.
 - Bildirim, engelleme, 3 bildirimde gizleme ve hesap silme hazır. Bildirimleri 24 saat içinde sen incelemelisin.
-- Yerlerin bilgilerini tek tek teyit et. Eksik listesi: Profil > Yönetim > Bizim tamamlayacaklarımız.
+- Yerlerin bilgilerini tek tek teyit et. Eksik listesi: Profil > Yönetim > Mekanlar, "Tüm mekanlar" süzgeci.
 - Telefona anlık bildirim (push) henüz yok, okunmamış mesaj sayısı uygulama açıkken görünür.
 
 Fotoğraf kaynakları uygulamada Profil > Fotoğraf kaynakları altında.

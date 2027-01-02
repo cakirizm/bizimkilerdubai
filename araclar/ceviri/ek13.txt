@@ -1,0 +1,127 @@
+Özet|Overview|نظرة عامة
+Onaylar|Approvals|الموافقات
+Mekanlar|Places|الأماكن
+Fotoğraflar|Photos|الصور
+Şikayetler|Reports|البلاغات
+Şikayet ve mesajlar|Reports and messages|البلاغات والرسائل
+Üyeler|Members|الأعضاء
+İçerikler|Content|المحتوى
+Ayarlar|Settings|الإعدادات
+Uygulamaya dön|Back to the app|العودة إلى التطبيق
+Onay bekliyor|Waiting for approval|بانتظار الموافقة
+Bak ve karar ver|Review and decide|راجع وقرر
+Hepsi tamam|All done|تم كل شيء
+Şikayet ve mesaj|Reports and messages|البلاغات والرسائل
+Yeni bir şey yok|Nothing new|لا جديد
+Yayındaki mekan|Published places|الأماكن المنشورة
+Üye|Member|عضو
+Yorum|Review|تقييم
+Forum sorusu|Forum question|سؤال في المنتدى
+Mekan bilgileri ne kadar tam?|How complete is the place info?|ما مدى اكتمال معلومات الأماكن؟
+Satıra dokun, eksik mekanlar listelensin.|Tap a row to list the places missing it.|المس السطر لعرض الأماكن الناقصة.
+# eksik|# missing|# ناقص
+Tamam|Done|تم
+Son olanlar|Recent activity|آخر النشاطات
+Yeni üye|New member|عضو جديد
+Soru|Question|سؤال
+Cevap|Answer|إجابة
+Paylaşım|Post|منشور
+Üyeler yazmaya başlayınca burada görünür.|Shows up here once members start posting.|يظهر هنا عندما يبدأ الأعضاء بالنشر.
+Web sitesi|Website|الموقع الإلكتروني
+Telefon|Phone|الهاتف
+Adres|Address|العنوان
+Çalışma saati|Opening hours|ساعات العمل
+fotoğraf|photo|صورة
+web sitesi|website|الموقع
+telefon|phone|الهاتف
+adres|address|العنوان
+çalışma saati|opening hours|ساعات العمل
+Fotoğraf eksik|Missing photo|بدون صورة
+Web sitesi eksik|Missing website|بدون موقع
+Telefon eksik|Missing phone|بدون هاتف
+Instagram eksik|Missing Instagram|بدون إنستغرام
+Adres eksik|Missing address|بدون عنوان
+Çalışma saati eksik|Missing opening hours|بدون ساعات عمل
+Bilgileri tam|Info complete|المعلومات مكتملة
+Bekleyenler (#)|Waiting (#)|بانتظار الموافقة (#)
+Yayında olmayanlar (#)|Not published (#)|غير منشور (#)
+Yayında olmayanlar|Not published|غير منشور
+Yayında değil|Not published|غير منشور
+Silinmiş mekan|Deleted place|مكان محذوف
+Büyüt|Enlarge|تكبير
+işletme sahibi olduğunu söylüyor|says they own the business|يقول إنه صاحب النشاط
+Not|Note|ملاحظة
+Yayına al|Publish|نشر
+Yayından kaldır|Unpublish|إلغاء النشر
+Düzenle|Edit|تعديل
+Sayfasını aç|Open its page|فتح الصفحة
+Onay bekleyen yok. Yeni bir yer, ilan veya fotoğraf gönderilince burada çıkar.|Nothing is waiting. New places, listings and photos show up here.|لا شيء بانتظار الموافقة. تظهر هنا الأماكن والإعلانات والصور الجديدة.
+Reddedilen veya yayından kaldırılan bir şey yok.|Nothing has been rejected or unpublished.|لا يوجد شيء مرفوض أو غير منشور.
+Mekan adı, semt veya telefon ara|Search by name, area or phone|ابحث بالاسم أو المنطقة أو الهاتف
+Mekan adı ara|Search by place name|ابحث باسم المكان
+Tüm kategoriler|All categories|كل الفئات
+Tüm mekanlar|All places|كل الأماكن
+En bilinenler|Best known|الأشهر
+Ada göre|By name|حسب الاسم
+En yeni|Newest|الأحدث
+En çok eksiği olan|Most info missing|الأكثر نقصاً
+Kategori|Category|الفئة
+Süz|Filter|تصفية
+Sırala|Sort|ترتيب
+Bu seçimde mekan yok. Aramayı veya süzgeci değiştir.|No places match. Change the search or filter.|لا توجد أماكن مطابقة. غيّر البحث أو التصفية.
+Daha fazla göster (#)|Show more (#)|عرض المزيد (#)
+Yayındakiler (#)|Published (#)|المنشورة (#)
+Yönetim ekledi|Added by admins|أضافته الإدارة
+Fotoğraf yok. “Toplu resim bul” ile başlayabilir veya Mekanlar’dan tek tek ekleyebilirsin.|No photos. Start with “Bulk photo finder” or add them one by one from Places.|لا توجد صور. ابدأ بالبحث الجماعي أو أضفها واحدة واحدة من الأماكن.
+Yanlış bilgi bildirimi|Wrong info report|بلاغ عن معلومة خاطئة
+Özel mesaj şikayeti|Private message report|بلاغ عن رسالة خاصة
+Şikayet edilen içerik|Reported content|المحتوى المُبلَّغ عنه
+Yazan|Written by|الكاتب
+, bildiren|, reported by|، المُبلِّغ
+bildiren|reported by|المُبلِّغ
+Yeri düzelt|Fix the place|تصحيح المكان
+Tamam, kapat|Done, close|تم، إغلاق
+Yerinde gör|See it in place|عرض في مكانه
+İçeriği sil|Delete content|حذف المحتوى
+Bildirimi kapat|Close report|إغلاق البلاغ
+Şikayet veya mesaj yok.|No reports or messages.|لا توجد بلاغات أو رسائل.
+İsim, iş veya semt ara|Search by name, job or area|ابحث بالاسم أو العمل أو المنطقة
+Tüm üyeler|All members|كل الأعضاء
+Yönetici|Admin|مشرف
+Sahip|Owner|المالك
+Yönetici atamayı sadece uygulamanın sahibi yapar.|Only the app owner can appoint admins.|مالك التطبيق فقط يعيّن المشرفين.
+# yorum, # ilan|# reviews, # listings|# تقييم، # إعلان
+Katıldı|Joined|انضم
+Bu aramada üye yok.|No members match.|لا يوجد أعضاء مطابقون.
+Yorumlar (#)|Reviews (#)|التقييمات (#)
+Sorular (#)|Questions (#)|الأسئلة (#)
+Cevaplar (#)|Answers (#)|الإجابات (#)
+İlanlar (#)|Listings (#)|الإعلانات (#)
+Paylaşımlar (#)|Posts (#)|المنشورات (#)
+Gruplar (#)|Groups (#)|المجموعات (#)
+Etkinlikler (#)|Events (#)|الفعاليات (#)
+İndirimler (#)|Deals (#)|العروض (#)
+Yazı veya kişi ara|Search text or person|ابحث عن نص أو شخص
+Burada henüz bir şey yok.|Nothing here yet.|لا يوجد شيء هنا بعد.
+İlan onayı|Listing approval|الموافقة على الإعلانات
+İlanlar onaysız yayınlanıyor.|Listings go live without approval.|تُنشر الإعلانات بدون موافقة.
+İlanlar sen onaylayınca yayınlanıyor.|Listings go live after you approve them.|تُنشر الإعلانات بعد موافقتك.
+Onay iste|Require approval|طلب الموافقة
+Onaysız yayınla|Publish without approval|النشر بدون موافقة
+Haftanın mekanı|Place of the week|مكان الأسبوع
+Seçili|Selected|المختار
+Seçilmedi, uygulama kendisi seçiyor.|None chosen, the app picks one.|لم يُختر، التطبيق يختار.
+Uygulama seçsin|Let the app pick|دع التطبيق يختار
+Sponsorlu yazısı|Sponsored label|علامة إعلان ممول
+Haftanın mekanında “Sponsorlu” yazıyor.|The place of the week is labelled “Sponsored”.|مكان الأسبوع يحمل علامة "ممول".
+Ücretli tanıtımsa “Sponsorlu” yazdır.|Label it “Sponsored” if it is paid.|ضع علامة "ممول" إذا كان مدفوعاً.
+# yönetici var.|# admins.|# مشرف.
+Yöneticileri gör|See admins|عرض المشرفين
+Üye gözüyle bak|View as a member|العرض كعضو
+Yönetim düğmeleri gizlenir. Profil sayfasından geri dönersin.|Admin buttons are hidden. Return from the Profile page.|تُخفى أزرار الإدارة. تعود من صفحة الملف الشخصي.
+Üye gibi gör|View as member|عرض كعضو
+Yayından kaldırıldı. “Yayında olmayanlar” bölümünden geri alabilirsin.|Unpublished. You can restore it from “Not published”.|أُلغي النشر. يمكنك استعادته من "غير منشور".
+Yönetim yayından kaldırdı.|Unpublished by the admins.|ألغت الإدارة نشره.
+Emin misin? Sil|Are you sure? Delete|هل أنت متأكد؟ حذف
+Onayla, sayfayı ona ver|Approve and give them the page|الموافقة ومنحه الصفحة
+Mesaj|Message|رسالة

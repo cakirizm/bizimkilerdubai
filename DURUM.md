@@ -24,11 +24,11 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
 - [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
 
-- [~] Toplu resim (Sedat): `site-foto` fonksiyonunun son halini canlıya yükle, sonra Profil > Yönetim > "Hepsine resim bul": önce "Siteleri ekle" (49 site), sonra resim bul, kontrol et, yayınla. 39 mekanın sitesi bulunamadı, onlara elle fotoğraf koy. Telefonda görünmesi için yeni sürüm gerekir.
+- [~] Toplu resim (Sedat): `site-foto` fonksiyonunun son halini canlıya yükle, sonra Yönetim > Fotoğraflar > "Toplu resim bul": önce "Siteleri ekle" (49 site), sonra resim bul, kontrol et, yayınla. 39 mekanın sitesi bulunamadı, onlara elle fotoğraf koy. Telefonda görünmesi için yeni sürüm gerekir.
 - [ ] Galata Fine Foods'un sitesi hacklenmiş (kumar reklamı çıkıyor): mekana haber ver, uygulamadaki site bağlantısını kaldır.
 
 ### İçerik
-- [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim).
+- [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim > Onaylar).
 - [ ] Eksik bilgiler: 138 mekanda Instagram, 56 mekanda telefon yok.
 - [ ] Google puanı: 4 mekanda var. Google puanların kopyalanıp saklanmasına izin vermiyor; herkese açmadan önce kalsın mı karar ver.
 - [ ] İlk 10-20 üye, birkaç gerçek ilan ve yorum. Şu an hiç yorum ve ilan yok.
@@ -72,6 +72,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi
 - [x] 2 Ocak: "Hepsine resim bul": fotoğrafsız mekanlara siteden resim seçer, yönetici onaylayınca yayına girer. 91 siteyle yerelde denendi, 64'üne buldu
 - [x] 2 Ocak: sitesi yazılı olmayan 88 mekanın 49'unun sitesi bulundu (`www/siteler.json`), tek düğmeyle boş olanlara yazılır. Yerelde denendi
+- [x] 2 Ocak: yeni yönetim paneli: Özet, Onaylar, Mekanlar (arama, eksik süzgeci, yayından kaldırma), Fotoğraflar (silme), Şikayetler, Üyeler, İçerikler, Ayarlar. Bilgisayarda doğrudan adresin sonuna `#yonetim` yazılarak açılır. Uydurma veriyle yerelde denendi
 
 ## Hatalar ve çözümleri
 
@@ -91,6 +92,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | İş | Yer |
 |---|---|
 | Ekranlar ve mantık | `www/app.js`, görünüm `www/index.html` |
+| Yönetim paneli | `www/panel.js`, görünümü `www/index.html` içinde `#yon` |
 | Gezi ve rehber yazıları, araçlar | `www/rehber.js`, `www/araclar.js` |
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
