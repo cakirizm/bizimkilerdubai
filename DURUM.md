@@ -21,7 +21,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: `0005_gizlilik.sql` canlıda çalıştırıldı (özel mesaj kapatma ve engelleme sunucuda)
 - [x] 2 Ocak: `0006_profil_gizliligi.sql` canlıda çalıştırıldı (yazmayan üyenin profili gizli)
 - [ ] Yeni sürümü al, yönetici olmayan iki hesapla profil gizleme, mesaj kapatma ve engellemeyi dene
-- [ ] `supabase functions deploy site-foto`, sonra Yönetim > Fotoğraflar > "Menü fotoğrafı bul": kontrol et, yayınla. Mekanlardan izin al.
+- [x] 2 Ocak: `site-foto` fonksiyonunun yeni hali canlıya yüklendi
+- [ ] Yeni sürümde Yönetim > Fotoğraflar > "Menü fotoğrafı bul": kontrol et, yayınla. Mekanlardan izin al.
 - [ ] Herkes yeni sürüme geçince Supabase'deki "Confirm signup" şablonundan bağlantı satırını sil, sadece kod kalsın. Eski sürüm kod ekranını bilmiyor.
 - [ ] Kendi alan adını al, Brevo > Domains içinde doğrula ve gönderen adresi değiştir. Şu an kişisel bir Gmail adresinden gidiyor; spam'e düşebilir, herkese açmadan önce şart.
 - [ ] Menü kontrolü: "Ne yenir?" listesi menüde olmayan yemek göstermesin. Mercan'da "Kelle paça" duruyor, menüde yoksa sil.
@@ -100,8 +101,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Mekan sayfasında başlığın yanından fotoğraf görünüyordu | Başlık şeridi dardı | Şerit tam genişlik yapıldı |
 | Günaydın'ın adı Arapçaya "iyi sabahlar" diye çevrildi | Selamlama ile aynı kelime | Çeviri anahtarları ayrıldı |
 | "Siteden resim getir" HuQQabaz'da çalışmadı, Huqqa'da çalıştı | Kesinleşmedi; site bu bilgisayardan açılıyor, Supabase'den açılmıyor | Elle ekle; ayrıntı Supabase > Edge Functions > Logs |
-| Resim arama bazı sitelerde dakikalarca takılıyordu (CLT Translation) | Uzun gömülü veride yavaş arama kalıbı; 2 Ocak düzeltildi | `site-foto` yeniden yüklenmeli |
-| `0005_gizlilik.sql` çalışmıyordu: `syntax error at or near "usin"` | `using` kelimesi bölünmüş yazılmıştı; `791ceb2` ile `main`'e öyle gitti | 2 Ocak düzeltildi; dosyanın son hali çalıştırılmalı |
+| Resim arama bazı sitelerde dakikalarca takılıyordu (CLT Translation) | Uzun gömülü veride yavaş arama kalıbı; 2 Ocak düzeltildi | `site-foto` 2 Ocak'ta yeniden yüklendi |
+| `0005_gizlilik.sql` çalışmıyordu: `syntax error at or near "usin"` | `using` kelimesi bölünmüş yazılmıştı; `791ceb2` ile `main`'e öyle gitti | 2 Ocak düzeltildi, son hali canlıda çalıştırıldı |
 
 ## Ne nerede
 
