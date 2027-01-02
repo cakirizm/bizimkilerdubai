@@ -1,0 +1,10 @@
+# mekanın eksik bilgisi bulundu.|Missing info found for # places.|تم العثور على معلومات ناقصة لـ # مكان.
+Instagram: #|Instagram: #|إنستغرام: #
+Web sitesi: #|Website: #|الموقع: #
+Telefon: #|Phone: #|الهاتف: #
+Adres: #|Address: #|العنوان: #
+Çalışma saati: #|Opening hours: #|ساعات العمل: #
+Sadece boş alanlar dolar, yazılı bilgiler değişmez.|Only empty fields are filled. Existing info stays.|تُملأ الحقول الفارغة فقط ولا تتغير المعلومات الموجودة.
+Kaydediliyor, uygulamayı kapatma.|Saving, keep the app open.|جارٍ الحفظ، لا تغلق التطبيق.
+Hepsini ekle|Add all|إضافة الكل
+# mekana eklendi.|Added to # places.|تمت الإضافة إلى # مكان.

@@ -20,6 +20,20 @@ window.PANEL = X => {
   const UNLU = 'bosporus,gunaydin,nusret,cznburak,huqqa,huqqabaz,zouzou,turkish-village,kasibeyaz,mado,hafiz,doors,sultansaray,sirali,ruya,urla,gal,kapadokya,bebek,cesme,divan,midyeciahmet'.split(',');
   const TUR = { reviews: 'Yorumlar', posts: 'Sorular', replies: 'Cevaplar', ads: 'İlanlar', shares: 'Paylaşımlar', groups: 'Gruplar', events: 'Etkinlikler', deals: 'İndirimler' };
   const GIT = { reviews: x => ['venue', x.venue], posts: x => ['post', x.id], replies: x => ['post', x.post], ads: x => ['ad', x.id], shares: x => ['akis', x.id], groups: x => ['group', x.id], events: x => ['event', x.id], deals: x => ['venue', x.venue] };
+  // İnternetten bulunan bilgiler: siteler.json (web) ve eksikler.json (instagram, telefon, adres, saat). Sadece boş alana yazılır.
+  const ALAN = { ig: ['Instagram', 'ig'], web: ['Web sitesi', 'web'], phone: ['Telefon', 'tel'], area: ['Adres', 'adres'], hours: ['Çalışma saati', 'saat'] };
+  let BUL = null, yaziyor = 0;
+  const bulAc = () => { if (BUL) return; BUL = {}; Promise.all(['eksikler.json', 'siteler.json'].map(u => fetch(u).then(r => r.json()))).then(([x, w]) => { for (const i in w) (x[i] ||= {}).web = w[i]; BUL = x; ciz(); }).catch(() => { BUL = null; }); };
+  const yeniler = v => Object.fromEntries(Object.entries(BUL?.[v.id] || {}).filter(([k]) => ALAN[k] && EKSIK[ALAN[k][1]][1](v) && !(v.branches?.length && (k === 'phone' || k === 'area'))));
+  const bulunan = () => S.venues.map(v => [v, yeniler(v)]).filter(x => Object.keys(x[1]).length);
+  const bulBag = (k, t) => k === 'ig' ? `<a href="https://www.instagram.com/${e(t)}/" target="_blank" rel="noopener">@${e(t)}</a>` : k === 'web' ? `<a href="${e(t)}" target="_blank" rel="noopener">${e(t.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40))}</a>` : e(t);
+  const bulKutu = () => {
+    const l = bulunan(); if (!l.length) return '';
+    const n = k => l.filter(x => x[1][k]).length;
+    return `<div class="box y-bul"><p><b>${l.length} mekanın eksik bilgisi bulundu.</b></p><p class="mut">${Object.entries(ALAN).filter(([k]) => n(k)).map(([k, [t]]) => `<span>${t}: ${n(k)}</span>`).join(', ')}</p><p class="mut">Sadece boş alanlar dolar, yazılı bilgiler değişmez.</p>
+    ${yaziyor ? '<p aria-live="polite">Kaydediliyor, uygulamayı kapatma.</p>' : `<p style="margin:10px 0">${btn('y-bulhep', '', 'Hepsini ekle', 'sun')}</p>`}
+    <details><summary>Listeye bak</summary>${l.map(([v, y]) => `<div class="y-bs"><p><b class="tx">${e(v.name)}</b>${Object.entries(y).map(([k, t]) => `<small><span>${ALAN[k][0]}</span>: <span class="tx">${bulBag(k, t)}</span></small>`).join('')}</p>${yaziyor ? '' : dug('y-bulek', v.id, 'Ekle')}</div>`).join('')}</details></div>`;
+  };
   const D = { q: '', cat: '', ek: '', sira: 'ad', gizli: '', n: 40, onay: 'wait', foto: 'bul', tur: 'reviews', rol: '' };
   let bolum = '', acikti = false;
 
@@ -74,7 +88,7 @@ window.PANEL = X => {
       },
       ic() {
         const l = this.liste();
-        return `<p class="mut y-adet">${l.length} mekan</p>` + l.slice(0, D.n).map(v => {
+        return bulKutu() + `<p class="mut y-adet">${l.length} mekan</p>` + l.slice(0, D.n).map(v => {
           const yok = Object.entries(EKSIK).filter(y => y[1][1](v));
           return `<article class="y-sat"><button class="y-gor" data-a="venue" data-v="${e(v.id)}">${resim(vPics(v)[0])}<span><b>${e(v.name)}</b><small>${e([CAT[v.cat]?.[0], where(v)].filter(Boolean).join(', '))}</small></span></button>
           <p class="y-yoklar">${v.st ? `<span class="kir">${v.st === 'wait' ? 'Onay bekliyor' : 'Yayında değil'}</span>` : ''}${yok.length ? `<span>Eksik: ${yok.map(y => kucuk(y[1][0])).join(', ')}</span>` : '<span class="tam">Bilgileri tam</span>'}</p>
@@ -132,13 +146,14 @@ window.PANEL = X => {
     if (a !== acikti) { acikti = a; n.hidden = !a; document.body.style.overflow = a ? 'hidden' : ''; bolum = ''; }
     if (!a) return;
     const b = CIZ[hash()[1]] ? hash()[1] : 'ozet', w = { onay: bekleyen().length, sikayet: RAW.reports.length }, c = CIZ[b], yeni = b !== bolum;
-    if (yeni) { bolum = b; D.q = ''; D.n = 40; if (b === 'foto') X.topAc(); }
+    if (yeni) { bolum = b; D.q = ''; D.n = 40; if (b === 'foto') X.topAc(); if (b === 'mekan') bulAc(); }
     put('y-nav', Object.entries(BOL).map(([k, [t, i]]) => `<button data-a="y-git" data-v="${k}"${k === b ? ' aria-current="page"' : ''}>${svg(i)}<span>${t}</span>${w[k] ? `<b class="un">${w[k]}</b>` : ''}</button>`).join(''));
     if (yeni) $('y-nav').querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     put('y-ust', `<h2>${c.ad || BOL[b][0]}</h2>${c.sag ? c.sag() : ''}`);
     const kay = $('y-bas').querySelector('.chips')?.scrollLeft || 0;
     if (put('y-bas', c.bas ? c.bas() : '')) { const q = $('y-bas').querySelector('[data-y=q]'); if (q) q.value = D.q; const k = $('y-bas').querySelector('.chips'); if (k) k.scrollLeft = yeni ? 0 : kay; }
-    put('y-ic', c.ic());
+    const lis = $('y-ic').querySelector('.y-bul details')?.open;
+    if (put('y-ic', c.ic()) && lis && !yeni) { const d = $('y-ic').querySelector('.y-bul details'); if (d) d.open = true; }
     if (yeni) $('y-ana').scrollTop = 0;
   }
   async function tik(a, v, c, b, sure) {
@@ -149,6 +164,12 @@ window.PANEL = X => {
     if (a === 'daha') { D.n += 40; return ciz(); }
     if (a === 'onay' || a === 'foto' || a === 'tur') { D[a] = v; D.n = 40; D.q = ''; $('y-bas')._h = ''; ciz(); const k = $('y-bas').querySelector('[aria-pressed=true]'); return k?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
     try {
+      if (a === 'bulek') { const x = raw('venues', v); await X.patch('venues', v, yeniler(x)); return X.say('Kaydedildi.'); }
+      if (a === 'bulhep') {
+        if (yaziyor) return; yaziyor = 1; ciz(); let n = 0;
+        try { for (const [x] of bulunan()) { const y = yeniler(raw('venues', x.id) || { id: '' }); if (Object.keys(y).length) { await X.patch('venues', x.id, y); n++; } } } finally { yaziyor = 0; ciz(); }
+        return X.say(`${n} mekana eklendi.`);
+      }
       if (a === 'gizle') { if (!sure('Emin misin? Kaldır')) return; await X.patch('venues', v, { st: 'no', note: 'Yönetim yayından kaldırdı.', done: Date.now() }); return X.say('Yayından kaldırıldı. “Yayında olmayanlar” bölümünden geri alabilirsin.'); }
       if (a === 'fsil') { if (!sure('Emin misin? Sil')) return; await X.patch('venues', c, { photos: (raw('venues', c).photos || []).filter(p => p !== v) }); return X.say('Silindi.'); }
       if (a === 'yon') { if (!sure('Emin misin?')) return; raw('staff', v) ? await X.sil('staff', v) : await X.save('staff', v, { at: Date.now() }); return X.say('Kaydedildi.'); }

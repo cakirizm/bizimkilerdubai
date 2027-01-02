@@ -73,6 +73,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: "Hepsine resim bul": fotoğrafsız mekanlara siteden resim seçer, yönetici onaylayınca yayına girer. 91 siteyle yerelde denendi, 64'üne buldu
 - [x] 2 Ocak: sitesi yazılı olmayan 88 mekanın 49'unun sitesi bulundu (`www/siteler.json`), tek düğmeyle boş olanlara yazılır. Yerelde denendi
 - [x] 2 Ocak: yeni yönetim paneli: Özet, Onaylar, Mekanlar (arama, eksik süzgeci, yayından kaldırma), Fotoğraflar (silme), Şikayetler, Üyeler, İçerikler, Ayarlar. Bilgisayarda doğrudan adresin sonuna `#yonetim` yazılarak açılır. Uydurma veriyle yerelde denendi
+- [x] 2 Ocak: internetten eksik bilgi bulundu (`www/eksikler.json`, 116 mekan: 110 Instagram, 27 telefon, 4 adres, 26 çalışma saati). Yönetim > Mekanlar > "Hepsini ekle" sadece boş alanları doldurur. Instagram hesaplarının açıldığı tek tek denendi; telefon ve saatler mekanın sitesinden, birkaçı rehber sitelerinden. Yerelde denendi
+- [ ] Yönetim > Mekanlar > "Hepsini ekle"ye bas (yeni sürümde). Sonra 28 Instagram, 27 telefon, 7 adres ve 79 çalışma saati elle sorulacak
 
 ## Hatalar ve çözümleri
 
