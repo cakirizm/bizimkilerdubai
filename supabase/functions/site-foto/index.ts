@@ -69,12 +69,13 @@ function unique(l: string[]) {
   return [...m.values()];
 }
 // Galeri, menü ve Dubai şubesi gibi sayfalara da bakılır.
-function links({ url, html }: { url: string; html: string }) {
+const MENU = /menu|men%C3%BC|yemek|food|urun|product|shop/i;
+function links({ url, html }: { url: string; html: string }, menu = false) {
   const here = new URL(url), s = new Set<string>();
   for (const [, l] of html.matchAll(/<a\b[^>]*?href=["']([^"'#]+)/gi)) {
-    try { const x = safe(l, url); x.hash = ''; if (x.hostname === here.hostname && x.href !== here.href && /galer|gallery|foto|photo|dubai|emirates|uae|menu|about|hakk/i.test(x.pathname) && !/\.\w{2,4}$/.test(x.pathname)) s.add(x.href); } catch { /* bozuk adres */ }
+    try { const x = safe(l, url); x.hash = ''; if (x.hostname === here.hostname && x.href !== here.href && (menu ? MENU : /galer|gallery|foto|photo|dubai|emirates|uae|menu|about|hakk/i).test(x.pathname) && !/\.\w{2,4}$/.test(x.pathname)) s.add(x.href); } catch { /* bozuk adres */ }
   }
-  const rank = (u: string) => /galer|gallery|foto|photo/i.test(u) ? 0 : /dubai|emirates|uae/i.test(u) ? 1 : 2;
+  const rank = (u: string) => menu ? (/menu|men%C3%BC/i.test(u) ? 0 : 1) : /galer|gallery|foto|photo/i.test(u) ? 0 : /dubai|emirates|uae/i.test(u) ? 1 : 2;
   return [...s].sort((a, b) => rank(a) - rank(b)).slice(0, 4);
 }
 
@@ -82,7 +83,7 @@ Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
   try {
     if (!await staff(req)) return json({ error: 'yetki' }, 403);
-    const { url, img } = await req.json();
+    const { url, img, menu } = await req.json();
     if (typeof img === 'string') {
       const r = await get(img, 15e6, 'image/avif,image/webp,image/*');
       if (!/^image\/(jpeg|png|webp|avif)/i.test(r.type)) return json({ error: 'resim degil' }, 415);
@@ -90,8 +91,9 @@ Deno.serve(async (req) => {
     }
     const first = await page(String(url));
     if (/slot\s*gacor|judi\s*online|situs\s*(slot|togel)|togel|deneme\s*bonusu|canl[ıi]\s*bahis|ka[cç]ak\s*(bahis|iddaa)/i.test(first.html)) return json({ error: 'supheli' }, 422);   // ele geçirilmiş site
-    const more = await Promise.allSettled(links(first).map((u) => page(u)));
-    return json({ images: unique([first, ...more.flatMap((r) => r.status === 'fulfilled' ? [r.value] : [])].flatMap(images)).slice(0, 60) });
+    const more = await Promise.allSettled(links(first, !!menu).map((u) => page(u)));
+    const alt = more.flatMap((r) => r.status === 'fulfilled' ? [r.value] : []);
+    return json({ images: unique((menu ? [...alt, first] : [first, ...alt]).flatMap(images)).slice(0, 60) });   // menü istenince menü sayfaları önce
   } catch (x) {
     const m = String((x as Error)?.message ?? x), zaman = (x as Error)?.name === 'TimeoutError';
     console.error('site-foto', m);   // ayrıntı Supabase > Edge Functions > Logs içinde

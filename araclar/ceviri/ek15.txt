@@ -1,0 +1,50 @@
+Listede yok|Not on the list|غير موجود في القائمة
+Yerin adını kendim yazacağım|I will type the name myself|سأكتب اسم المكان بنفسي
+Restoran ve kafeler|Restaurants and cafes|المطاعم والمقاهي
+Diğer yerler|Other places|أماكن أخرى
+Mekan veya semt ara|Search by place or area|ابحث باسم المكان أو الحي
+Yerin adı|Place name|اسم المكان
+Adres veya semt (istersen)|Address or area (optional)|العنوان أو الحي (اختياري)
+Listeden seç|Pick from the list|اختر من القائمة
+Yeri değiştir|Change place|تغيير المكان
+Hangi şube?|Which branch?|أي فرع؟
+Yerin sayfasını aç|Open the place page|افتح صفحة المكان
+Yeri listeden seç veya “Listede yok”a dokun.|Pick a place from the list or tap “Not on the list”.|اختر مكانًا من القائمة أو اضغط «غير موجود في القائمة».
+Yerin adını yaz.|Type the place name.|اكتب اسم المكان.
+# kişi|# people|# أشخاص
+# kişi daha|# more people|# أشخاص آخرين
+# üye daha|# more members|# أعضاء آخرين
+Henüz mesajın yok. Mesaj almayı açanlara, yorumundaki adına dokunup yazabilirsin.|No messages yet. If someone accepts messages, tap their name on a comment to write to them.|لا رسائل بعد. اضغط على اسم من يستقبل الرسائل في تعليقه لتكتب له.
+Engellediklerin|Blocked people|الأشخاص المحظورون
+Engellediklerin (#)|Blocked people (#)|الأشخاص المحظورون (#)
+Engellediğin kişi sana özel mesaj atamaz, yazdıklarını da görmezsin.|People you block cannot send you private messages, and you will not see what they write.|من تحظره لا يستطيع مراسلتك على الخاص ولن ترى ما يكتبه.
+Kimseyi engellemedin.|You have not blocked anyone.|لم تحظر أحدًا.
+Engeli kaldır|Unblock|إلغاء الحظر
+Bu kişiyi engelledin.|You blocked this person.|لقد حظرت هذا الشخص.
+Bu kişi özel mesaj almıyor.|This person does not accept private messages.|هذا الشخص لا يستقبل الرسائل الخاصة.
+Özel mesaj almıyor.|Does not accept private messages.|لا يستقبل الرسائل الخاصة.
+Engellendi. Yazdıklarını görmezsin, sana mesaj atamaz.|Blocked. You will not see their posts and they cannot message you.|تم الحظر. لن ترى ما يكتبه ولن يستطيع مراسلتك.
+Engel kaldırıldı.|Unblocked.|تم إلغاء الحظر.
+Bana özel mesaj|Private messages to me|الرسائل الخاصة إليّ
+Gönderilebilsin|Allowed|مسموح
+Gönderilemesin|Not allowed|غير مسموح
+Kapalıyken sadece senin yazdığın kişiler cevap verebilir.|When off, only people you wrote to can reply.|عند الإيقاف يستطيع الرد فقط من كتبت إليهم.
+Yayında ilanın veya işletmen varsa onun için de yazabilirler.|If you have a live listing or a business, people can still write to you about it.|إذا كان لديك إعلان منشور أو نشاط تجاري فيمكنهم الكتابة لك بشأنه.
+Artık sana mesaj gönderilebilir.|People can now message you.|يمكن الآن مراسلتك.
+Özel mesaj kapatıldı.|Private messages are off.|تم إيقاف الرسائل الخاصة.
+Herkese açık bir şey yazmadıkça adın listelerde çıkmaz; katıldığın grubun yöneticisi ve buluşmayı açan kişi görür.|Your name does not appear in lists until you post something public; the admin of a group you join and the host of a meetup can see it.|لا يظهر اسمك في القوائم ما لم تكتب شيئًا عامًا؛ ويراه مشرف المجموعة التي تنضم إليها ومنظم اللقاء.
+Özel mesaj kapalı gelir, Profil’deki ayarlardan açabilirsin.|Private messages are off by default; you can turn them on in Profile settings.|الرسائل الخاصة متوقفة افتراضيًا ويمكنك تفعيلها من إعدادات الملف الشخصي.
+Menüden|From the menu|من القائمة
+Menü fotoğrafı #|Menu photo #|صورة القائمة #
+Menüden fotoğraflar|Menu photos|صور من القائمة
+En fazla 4 fotoğraf. Menü sayfası veya menüdeki yemekler.|Up to 4 photos. Menu pages or dishes on the menu.|حتى 4 صور. صفحات القائمة أو أطباق منها.
+Siteden menü fotoğrafı getir|Get menu photos from website|جلب صور القائمة من الموقع
+Menü fotoğrafı bul|Find menu photos|البحث عن صور القوائم
+Restoran ve kafelerin kendi sitesindeki menüye bakılır, her biri için en çok 3 fotoğraf seçilir.|Checks the menu on each restaurant and cafe website and picks up to 3 photos.|يتم فحص القائمة في موقع كل مطعم ومقهى واختيار 3 صور كحد أقصى.
+İstemediğine dokun, çıkar.|Tap a photo to leave it out.|اضغط على صورة لاستبعادها.
+Sen yayınlayana kadar kimse görmez.|Nobody sees them until you publish.|لن يراها أحد حتى تنشرها.
+Resimler mekanların malı, kullanmak için izin al.|The photos belong to the venues, ask permission to use them.|الصور ملك للأماكن، اطلب الإذن لاستخدامها.
+# mekana bak|Check # places|فحص # مكان
+# mekan yayında.|# places published.|تم نشر # مكان.
+# mekana menü fotoğrafı eklendi.|Menu photos added to # places.|أضيفت صور القائمة إلى # مكان.
+Bakılacak mekan kalmadı.|No places left to check.|لم يبق أماكن للفحص.

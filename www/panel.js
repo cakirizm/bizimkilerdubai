@@ -54,7 +54,7 @@ window.PANEL = X => {
   const dug = (a, v, t, x = '') => `<button class="y-b" data-a="${a}" data-v="${e(v)}" ${x}>${t}</button>`;
   const sec = (id, o, on, ad) => `<select data-y="${id}" aria-label="${ad}">${opts(o, on)}</select>`;
   const ara = t => `<input type="search" data-y="q" placeholder="${t}" aria-label="${t}">`;
-  const fotolar = () => [...recent(RAW.photos.filter(p => !p.st)).map(p => ({ a: p.asset, v: p.venue, id: p.id, uid: p.uid })), ...RAW.venues.flatMap(v => (v.photos || []).map(a => ({ a, v: v.id })))];
+  const fotolar = () => [...recent(RAW.photos.filter(p => !p.st)).map(p => ({ a: p.asset, v: p.venue, id: p.id, uid: p.uid })), ...RAW.venues.flatMap(v => [...(v.photos || []), ...(v.menuPhotos || [])].map(a => ({ a, v: v.id })))];
   const metin = (c, x) => c === 'reviews' ? `${'★'.repeat(Math.max(1, Math.min(5, +x.stars || 1)))} ${x.text || ''}` : x.title || x.name || x.text || '';
   const yeri = (c, x) => c === 'reviews' || c === 'deals' ? raw('venues', x.venue)?.name : c === 'replies' ? raw('posts', x.post)?.title : '';
 
@@ -102,9 +102,10 @@ window.PANEL = X => {
       }
     },
     foto: {
-      bas: () => chips('y-foto', { ...(X.B().siteFoto ? { bul: 'Toplu resim bul' } : {}), var: `Yayındakiler (${fotolar().length})` }, X.B().siteFoto ? D.foto : 'var') + (D.foto === 'var' || !X.B().siteFoto ? `<div class="y-suz">${ara('Mekan adı ara')}</div>` : ''),
+      bas: () => chips('y-foto', { ...(X.B().siteFoto ? { bul: 'Toplu resim bul', menu: 'Menü fotoğrafı bul' } : {}), var: `Yayındakiler (${fotolar().length})` }, X.B().siteFoto ? D.foto : 'var') + (D.foto === 'var' || !X.B().siteFoto ? `<div class="y-suz">${ara('Mekan adı ara')}</div>` : ''),
       ic() {
         if (D.foto === 'bul' && X.B().siteFoto) return X.topHtml();
+        if (D.foto === 'menu' && X.B().siteFoto) return X.menHtml();
         const l = fotolar().filter(p => !D.q || hit(D.q, raw('venues', p.v)?.name || ''));
         return `<div class="y-gal">${l.slice(0, D.n).map(p => `<div><button data-a="zoom" data-v="${pic(p.a)}" aria-label="Büyüt">${resim(p.a)}</button><b>${e(raw('venues', p.v)?.name || 'Silinmiş mekan')}</b><small>${p.uid ? `<span class="tx">${e(nick(p.uid))}</span>` : 'Yönetim ekledi'}</small>${p.id ? sil('photos', p.id) : `<button class="y-b kir" data-a="y-fsil" data-c="${e(p.v)}" data-v="${e(p.a)}">Sil</button>`}</div>`).join('')}</div>` + daha(l.length) + (l.length ? '' : bos('Fotoğraf yok. “Toplu resim bul” ile başlayabilir veya Mekanlar’dan tek tek ekleyebilirsin.'));
       }
@@ -176,7 +177,7 @@ window.PANEL = X => {
         return X.say(`${n} mekana eklendi.`);
       }
       if (a === 'gizle') { if (!sure('Emin misin? Kaldır')) return; await X.patch('venues', v, { st: 'no', note: 'Yönetim yayından kaldırdı.', done: Date.now() }); return X.say('Yayından kaldırıldı. “Yayında olmayanlar” bölümünden geri alabilirsin.'); }
-      if (a === 'fsil') { if (!sure('Emin misin? Sil')) return; await X.patch('venues', c, { photos: (raw('venues', c).photos || []).filter(p => p !== v) }); return X.say('Silindi.'); }
+      if (a === 'fsil') { if (!sure('Emin misin? Sil')) return; const x = raw('venues', c), at = l => (l || []).filter(p => p !== v); await X.patch('venues', c, { photos: at(x.photos), ...(x.menuPhotos ? { menuPhotos: at(x.menuPhotos) } : {}) }); return X.say('Silindi.'); }
       if (a === 'yon') { if (!sure('Emin misin?')) return; raw('staff', v) ? await X.sil('staff', v) : await X.save('staff', v, { at: Date.now() }); return X.say('Kaydedildi.'); }
     } catch (x) { X.err(x); }
   }
