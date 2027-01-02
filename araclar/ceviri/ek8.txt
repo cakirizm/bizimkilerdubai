@@ -1,0 +1,21 @@
+Google puanı|Google rating|تقييم Google
+Bizimkiler puanı|Bizimkiler rating|تقييم Bizimkiler
+Google puanı #|Google rating #|تقييم Google #
+Bizimkiler puanı #|Bizimkiler rating #|تقييم Bizimkiler #
+En yüksek puanlılar|Top rated|الأعلى تقييمًا
+Mekanlara puan ekleyince sıralama burada çıkar. Üyeler ilk puandan sonra görür.|The ranking shows here once you add ratings. Members see it after the first rating.|يظهر الترتيب هنا بعد إضافة التقييمات. يراه الأعضاء بعد أول تقييم.
+Henüz puan yok. Gittiğin yere yorum yaz, sıralamayı siz belirleyin.|No ratings yet. Review a place you've been to and help set the ranking.|لا توجد تقييمات بعد. اكتب تقييمًا لمكان زرته وساهم في الترتيب.
+Haritada bak|See on map|شاهد على الخريطة
+Puanı Google’da gör|See the rating on Google|شاهد التقييم على Google
+Puan ver|Rate it|قيّم
+İlk puanı sen ver|Be the first to rate|كن أول من يقيّم
+Ne yenir? (virgülle ayır, menüde olanı yaz)|What to eat? (separate with commas, only what's on the menu)|ماذا تأكل؟ (افصل بفواصل، فقط ما في القائمة)
+Google yorum sayısı|Number of Google reviews|عدد تقييمات Google
+Google puanı 1 ile 5 arasında olmalı, örneğin 4,6.|The Google rating must be between 1 and 5, for example 4.6.|يجب أن يكون تقييم Google بين 1 و5، مثل 4.6.
+Mekanı sil|Delete place|حذف المكان
+İndirimi sil|Delete offer|حذف العرض
+İndirim, süresi doldu|Offer, expired|عرض، انتهى
+İndirim, yayında değil|Offer, not live|عرض، غير منشور
+İndirimler (#)|Offers (#)|العروض (#)
+Yazdıkların kaybolmasın: önce kaydet ya da çarpıya bas.|Don't lose what you wrote: save first or tap the cross.|لا تفقد ما كتبته: احفظ أولًا أو اضغط على علامة الإغلاق.
+Adana, künefe, menemen|Adana kebab, künefe, menemen|أضنة، كنافة، منمن
