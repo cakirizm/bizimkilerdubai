@@ -9,6 +9,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 ## Nasıl kullanılır
 
 - İşe başlamadan `git pull` yap ve bu dosyayı oku.
+- Uygulamayı bu bilgisayarda derleyeceksen `git pull` sonrası `npm ci` de yap (Node 24). Android için ardından `npx cap sync android`.
 - Bir işe başlayınca yanına adını yaz: `[~] ... (Sedat)`. İkiniz aynı işe girmeyin.
 - Bitince `[x]` yap, tarihi yaz, **Yapıldı** bölümüne taşı.
 - Yeni hata çıkarsa **Hatalar ve çözümleri** tablosuna tek satır ekle.
