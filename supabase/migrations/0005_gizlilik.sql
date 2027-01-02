@@ -35,7 +35,7 @@ $$ select auth.uid() is not null and case
     and (c<>'msgs' or (public.in_room(d->>'room') and (d->>'room' not like 'd:%' or public.dm_ok(d->>'room')))) end $$;
 
 -- Kimin kimi engellediğini sadece engelleyen görür, yöneticiler de göremez
-alter policy oku on public.docs usin  g (case
+alter policy oku on public.docs using (case
   when collection='msgs' and data->>'room' like 'd:%' then public.in_room(data->>'room')
   when uid=auth.uid() then true
   when collection='blocks' then false

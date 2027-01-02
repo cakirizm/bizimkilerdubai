@@ -19,6 +19,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 
 ### Önce bunlar
 - [ ] Supabase > SQL Editor'de `supabase/migrations/0005_gizlilik.sql` dosyasını çalıştır. Çalışana kadar engelleme sadece o telefonda geçerli olur, özel mesaj kapatma da sunucuda korunmaz.
+- [ ] Ardından `supabase/migrations/0006_profil_gizliligi.sql` dosyasını çalıştır: yazmayan üyenin profili sunucudan da okunamaz. Sıra önemli, önce 0005.
 - [ ] `supabase functions deploy site-foto`, sonra Yönetim > Fotoğraflar > "Menü fotoğrafı bul": kontrol et, yayınla. Mekanlardan izin al.
 - [ ] Herkes yeni sürüme geçince Supabase'deki "Confirm signup" şablonundan bağlantı satırını sil, sadece kod kalsın. Eski sürüm kod ekranını bilmiyor.
 - [ ] Kendi alan adını al, Brevo > Domains içinde doğrula ve gönderen adresi değiştir. Şu an kişisel bir Gmail adresinden gidiyor; spam'e düşebilir, herkese açmadan önce şart.
@@ -80,6 +81,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: ikinci arama, 45 mekana daha bilgi: 4 Instagram, 6 site, 13 telefon, 3 adres, 29 çalışma saati, 5 mekanın şube telefonu/saati. `eksikler.json` içindeki `sube` şubelerin boş telefon ve saatini doldurur. Kaynakları çelişenler eklenmedi. Yerelde denendi
 - [x] 2 Ocak: yönetim paneli, resim bulma ve eksik bilgi işleri (`claude/venue-image-fetching-dcd68b` dalı) `main` ile birleştirildi ve GitHub'a gönderildi. Diğer bilgisayarda `git pull` yap. Telefona gelmesi için yeni sürüm derlenmeli
 - [x] 2 Ocak: gizlilik: Akış'taki kişi listesi ve "Kim ne iş yapıyor?" kaldırıldı; herkese açık bir şey yazmayan üye listelerde adıyla çıkmaz (grup yöneticisi ve buluşmayı açan görür). Özel mesaj kapalı gelir, Profil > Ayarlar'dan açılır. Engelleme hesaba bağlandı, tek tek kaldırılır. Kurallar geçici bir veritabanında, ekranlar yerelde denendi
+- [x] 2 Ocak: herkese açık bir şey yazmayan üyenin profili (ad, semt, meslek) sunucuda da gizlendi (`0006`). İlk kez yazınca adı kendiliğinden görünür. Geçici veritabanında ve yerelde denendi
 - [x] 2 Ocak: buluşma açarken yer listeden seçilir (en üstte "Listede yok", sonra kaydedilenler); buluşmada adres, mekan sayfası ve yol tarifi çıkar. Yerelde denendi
 - [x] 2 Ocak: mekanlara menü fotoğrafı (en çok 4): formdan, siteden veya toplu. Gerçek sitelerle yerelde denendi: bakılan 22 mekanın 20'sinde bulundu
 - [ ] "Hepsini ekle"ye tekrar bas. Sonra elle sorulacak kalır: 24 Instagram, 12 telefon, 4 adres, 47 çalışma saati, 33 site (çoğunun sitesi yok)
@@ -98,6 +100,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Günaydın'ın adı Arapçaya "iyi sabahlar" diye çevrildi | Selamlama ile aynı kelime | Çeviri anahtarları ayrıldı |
 | "Siteden resim getir" HuQQabaz'da çalışmadı, Huqqa'da çalıştı | Kesinleşmedi; site bu bilgisayardan açılıyor, Supabase'den açılmıyor | Elle ekle; ayrıntı Supabase > Edge Functions > Logs |
 | Resim arama bazı sitelerde dakikalarca takılıyordu (CLT Translation) | Uzun gömülü veride yavaş arama kalıbı; 2 Ocak düzeltildi | `site-foto` yeniden yüklenmeli |
+| `0005_gizlilik.sql` çalışmıyordu: `syntax error at or near "usin"` | `using` kelimesi bölünmüş yazılmıştı; `791ceb2` ile `main`'e öyle gitti | 2 Ocak düzeltildi; dosyanın son hali çalıştırılmalı |
 
 ## Ne nerede
 
@@ -109,7 +112,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
 | Siteden resim bulma | `supabase/functions/site-foto/index.ts`, ekranı `www/app.js` içinde `siteden` |
-| Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda, 0005 çalıştırılacak) |
+| Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda, 0005 ve 0006 çalıştırılacak) |
 | Android'e özel kod | `android/app/src/main/java/` (geri tuşu, paylaşma), `www/app.js` içinde `geriTusu` ve `ANDR` |
 | Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |
 | Derleme | iPhone: `codemagic.yaml`, Android: README bölüm 5 |

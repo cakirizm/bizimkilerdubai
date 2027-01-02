@@ -333,9 +333,12 @@ const eye=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){e
 function google(){if(!B.ratings)return;document.querySelectorAll('[data-g]').forEach(n=>{const r=RT[n.dataset.g];if(r?.closed&&!n._c){n._c=1}if(r?.rating){const t=`Google Haritalar ★ ${num(r.rating)} (${Number(r.count||0).toLocaleString(DIL.LC)})`;if(n.textContent!==t)n.textContent=t}else if(!n._o){n._o=1;n.parentNode._g=n.dataset.g;eye.observe(n.parentNode)}})}
 
 // Sohbet odası: g: grup, e: etkinlik, a: ilan
+// Yazmayan üyenin profili sunucudan gelmez. Adı bilinmeyen biri yazınca üye listesi yeniden istenir.
+const uyeS=new Set();let uyeUn=null,uyeT,uyeAl=()=>{};
+const uyeBak=(c,l)=>{if(!got.members||!uid&&B.mode!=='supabase')return;let y=0;for(const x of l){if(!x.uid||raw('members',x.uid))continue;if(!(/^(reviews|posts|replies|shares|ads|events|msgs|groups)$/.test(c)||c==='going'&&raw('events',x.event)?.uid===uid||c==='joins'&&isMod(raw('groups',x.group)||{})))continue;const k=[c,x.uid,x.room||x.event||x.group||''].join();if(!uyeS.has(k)){uyeS.add(k);y=1}}if(y){clearTimeout(uyeT);uyeT=setTimeout(()=>uyeAl(),400)}};
 const ROOM={r:null,un:null,list:[]};
 function openRoom(r){if(ROOM.r===r)return;ROOM.un?.();ROOM.r=r;ROOM.list=[];ROOM.un=null;RE=null;if(!r||!db)return;
- ROOM.un=db.collection('msgs').where('room','==',r).orderBy('at','desc').limit(200).onSnapshot(s=>{if(ROOM.r!==r)return;ROOM.list=s.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>a.at-b.at);mark(r);if(sheet?.[0]==='dm'&&!$('i-m')&&dmOk(sheet[1]))$('form').innerHTML=F.dm(sheet[1]);live2()},()=>{})}
+ ROOM.un=db.collection('msgs').where('room','==',r).orderBy('at','desc').limit(200).onSnapshot(s=>{if(ROOM.r!==r)return;ROOM.list=s.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>a.at-b.at);uyeBak('msgs',ROOM.list);mark(r);if(sheet?.[0]==='dm'&&!$('i-m')&&dmOk(sheet[1]))$('form').innerHTML=F.dm(sheet[1]);live2()},()=>{})}
 const mark=r=>{const l=ROOM.list[ROOM.list.length-1];if(l&&l.at>(seen[r]||0)){seen[r]=l.at;keep('biz-seen',seen);setTimeout(draw)}};
 function talk(mod){let day='',who='',last=0;const l=ROOM.list.filter(clean);return l.map(m=>{const d=dayOf(m.at),my=m.uid===uid,nd=d!==day,nw=nd||who!==m.uid||m.at-last>6e5;day=d;who=m.uid;last=m.at;const q=m.re&&ROOM.list.find(x=>x.id===m.re);
  return `${nd?`<p class="dd">${d}</p>`:''}<div class="line ${my?'my':nw?'':'in'}"${nw&&!nd?' style="margin-top:12px"':''}>${nw&&!my?face(m.uid,nick(m.uid)):''}<div class="msg ${my?'my':''}" data-a="pick" data-v="${e(m.id)}" role="button" tabindex="0">${nw&&!my?`<b style="color:hsl(${hue(m.uid)} 60% var(--nl))">${e(nick(m.uid))}</b>`:''}${q?`<span class="qt">${e(nick(q.uid))}: ${e((q.text||'Fotoğraf').slice(0,80))}</span>`:''}${m.asset?`<button data-a="zoom" data-v="${pic(m.asset)}" aria-label="Fotoğrafı büyüt"><img src="${pic(m.asset)}" alt="Sohbet fotoğrafı"></button>`:''}${m.text?`<span class="tx">${e(m.text)}</span>`:''}<time>${clock(m.at)}</time></div></div>${$('dlg')._p===m.id?`<div class="row acts ${my?'my':''}"><button class="txt" data-a="re" data-v="${e(m.id)}">Yanıtla</button>${my||mod?`<button class="txt" data-a="del" data-c="msgs" data-v="${e(m.id)}">Sil</button>`:''}${my?'':`<button class="txt" data-a="report" data-c="msgs" data-v="${e(m.id)}">Bildir</button><button class="txt" data-a="block" data-v="${e(m.uid)}">Engelle</button>`}</div>`:''}`}).join('')}
@@ -726,13 +729,14 @@ const note=t=>{$('note').textContent=t;$('note').hidden=!t};
  const info=B.mode==='local'?'Deneme modu: yazdıkların sadece bu telefonda kalır.':'';
  if(user){uid=await user.id();owner=await user.isOwner();canW=(await user.can('data.write'))!==false}
  const lost=()=>{clearTimeout(slow);note('Veri bağlantısı koptu. Sayfayı yeniden aç.')};
- const take=(c,s)=>{RAW[c]=s.docs.map(d=>({...d.data(),id:d.id}));sift();if(!s.metadata.fromCache||s.docs.length)got[c]=1;
+ const take=(c,s)=>{RAW[c]=s.docs.map(d=>({...d.data(),id:d.id}));sift();if(!s.metadata.fromCache||s.docs.length)got[c]=1;if(c!=='members')uyeBak(c,RAW[c]);
   if(!s.metadata.fromCache&&c==='venues'){clearTimeout(slow);note(info);const ids=rank(S.venues.filter(v=>v.ig)).slice(0,20).map(v=>v.id);if(B.instagram&&!IG.ok&&ids.length){IG.ok=1;B.instagram(ids).then(o=>{Object.assign(IG,o||{});draw()})}}
   if(c==='blocks'&&uid&&!s.metadata.fromCache&&!take.eng){take.eng=1;const l=mem('biz-block',[]);keep('biz-block',[]);l.forEach(engel)}   // eski sürümde telefonda duran engeller
   draw();
   if(c==='members'&&!s.metadata.fromCache&&!gate0){gate0=1;if(uid&&B.auth&&!me())welcome('ad');else if(!mem('biz-wel',0)&&!back)welcome('bas')}
   if(back&&cols.every(k=>got[k])){const d=back;back=null;PH=d.PH||[];MP=d.MP||[];YR=d.YR||{};BR=d.BR||[];show(d.sheet[0],d.sheet[1],true);if(sheet)for(const i in d.vals||{})if($(i))$(i).type==='checkbox'?$(i).checked=d.vals[i]:$(i).value=d.vals[i];if($('i-k'))kindUI();setStar(d.stars)}};
- cols.forEach(c=>db.collection(c).limit(1000).onSnapshot(s=>take(c,s),lost));
+ uyeAl=()=>{uyeUn?.();uyeUn=db.collection('members').limit(1000).onSnapshot(s=>{take('members',s);if(sheet)live2()},got.members?()=>{}:lost)};uyeAl();
+ cols.filter(c=>c!=='members').forEach(c=>db.collection(c).limit(1000).onSnapshot(s=>take(c,s),lost));
  db.collection('msgs').orderBy('at','desc').limit(400).onSnapshot(s=>take('msgs',s),()=>{});
 })();
 // Bir adım geri. Geri gidecek yer yoksa false döner.
