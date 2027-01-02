@@ -38,7 +38,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Supabase'de "Confirm email" ayarı açık mı kontrol et; herkese açarken açık olmalı.
 
 ### Android (Google Play)
-- [~] Android sürümü (Sedat): proje `android/` içinde, `android-surumu` dalında. Emülatörde denendi (Android 16). Kalan: gerçek telefonda üye girişiyle dene (yorum, fotoğraf yükleme, sohbet), sonra `main`'e birleştir.
+- [~] Android sürümü (Sedat): proje `android/` içinde, `main`'de. Emülatörde denendi (Android 16). Kalan: gerçek telefonda üye girişiyle dene (yorum, fotoğraf yükleme, sohbet).
 - [ ] Google Play geliştirici hesabı: kimin adına açılacağına karar ver. Yeni kişisel hesapta yayından önce en az 12 kişi 14 gün kesintisiz kapalı testte kalmalı.
 - [ ] İmza anahtarı oluştur, iki yerde yedekle, depoya koyma.
 - [ ] Hesap silme sayfasını web'de yayınla (Google, uygulama içindeki silmeye ek olarak istiyor).
