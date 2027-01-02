@@ -9,7 +9,7 @@ Uygulama üyelik ekranıyla açılır: e-posta, şifre, takma ad. App Store kura
 ## 1. Ortak veri ve üyelik (Supabase)
 
 1. supabase.com'da proje aç.
-2. SQL Editor'de sırayla çalıştır: `supabase/migrations/0001_init.sql`, `supabase/migrations/0002_sosyal.sql`, sonra `supabase/seed.sql`.
+2. SQL Editor'de sırayla çalıştır: `supabase/migrations/0001_init.sql`, `supabase/migrations/0002_sosyal.sql`, `supabase/migrations/0003_yonetici_kaydetme.sql`, sonra `supabase/seed.sql`.
 3. Uygulama şu an e-posta ve şifreyle üyelik kullanır (`www/config.js`, `login: 'sifre'`). Denemede Authentication > Sign In / Providers > Email içinde **Confirm email** kapalı olmalı. Herkese açmadan önce kendi SMTP hesabını bağla, Confirm email'i geri aç. Kodla girişe geçmek için iki e-posta şablonuna `{{ .Token }}` ekleyip `login: 'kod'` yap.
 4. Project Settings > API: adresi ve **anon** anahtarını `www/config.js` içine yaz. `service_role` anahtarını asla yazma.
 5. Uygulamaya giriş yap, sonra kendini yönetici yap:
