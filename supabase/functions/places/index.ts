@@ -31,11 +31,11 @@ Deno.serve(async (req) => {
     const pid = rows[0] && await placeId(rows[0].id, rows[0].data, Number(branch) || 0);
     if (!pid) return json({});
     const p = await detail(pid, 'rating,userRatingCount,reviews,photos,googleMapsUri,businessStatus,formattedAddress,internationalPhoneNumber,regularOpeningHours.weekdayDescriptions');
-    // İşletmenin kendi yüklediği kareler önce gelir, en fazla 6 fotoğraf (her biri ayrı ücretli istek)
+    // İşletmenin kendi yüklediği kareler önce gelir, en fazla 3 fotoğraf (her biri ayrı ücretli istek)
     const low = (t = '') => t.toLocaleLowerCase('tr').replace(/[^a-z0-9ığüşöç]/g, ''), nm = low(rows[0].data.name);
     const own = (f: any) => { const b = low(f.authorAttributions?.[0]?.displayName); return b.length > 2 && (b.includes(nm) || nm.includes(b)) ? 0 : 1; };
     const best = (p.photos ?? []).filter((f: any) => (f.widthPx ?? 0) >= 1000).sort((x: any, y: any) => own(x) - own(y));
-    const photos = (await Promise.all((best.length ? best : p.photos ?? []).slice(0, 6).map(async (f: any) => {
+    const photos = (await Promise.all((best.length ? best : p.photos ?? []).slice(0, 3).map(async (f: any) => {
       const m = await fetch(`https://places.googleapis.com/v1/${f.name}/media?maxWidthPx=1600&skipHttpRedirect=true`, { headers: { 'X-Goog-Api-Key': key } }).then((r) => r.json());
       return { img: m.photoUri, by: f.authorAttributions?.[0]?.displayName ?? 'Google Haritalar' };
     }))).filter((f) => f.img);

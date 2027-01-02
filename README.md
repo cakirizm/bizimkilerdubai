@@ -29,8 +29,8 @@ Anahtarlar uygulamada değil Supabase'de durur:
     supabase functions deploy instagram
     supabase secrets set GOOGLE_PLACES_KEY=... IG_TOKEN=... IG_USER_ID=...
 
-- **Google:** Google Cloud'da Places API (New) açık bir anahtar. Ücretli olabilir, bütçe uyarısı ve günlük kota koy. Kartlardaki puanlar (4,2 gibi) Google'ın şartları gereği saklanmaz, kart ekrana geldikçe canlı sorulur; bu en çok istek harcayan yerdir. `www/config.js` içinde `googleCards: false` yaparsan puan sadece yerin sayfasında çıkar. Yer başına en fazla 5 yorum gelir.
-- **Mekan fotoğrafları:** Mekan sayfası açılınca Google'dan en fazla 6 gerçek fotoğraf canlı gelir, çekenin adı üstünde yazar, kopyası saklanmaz. Her fotoğraf ayrı istek sayılır (sayfa başına en fazla 6).
+- **Google:** Google Cloud'da Places API (New) açık bir anahtar. Ücretli olabilir, bütçe uyarısı ve günlük kota koy. Kartlardaki puanlar (4,2 gibi) Google'ın şartları gereği saklanmaz, kart ekrana geldikçe canlı sorulur; bu en çok istek harcayan yerdir. Bu yüzden `www/config.js` içinde `googleCards: false` ile kapalı, puan sadece yerin sayfasında çıkar. Yer başına en fazla 5 yorum gelir.
+- **Mekan fotoğrafları:** Mekan sayfası açılınca Google'dan en fazla 3 gerçek fotoğraf canlı gelir, çekenin adı üstünde yazar, kopyası saklanmaz. Her fotoğraf ayrı istek sayılır (sayfa başına en fazla 3).
 - **Instagram:** Facebook sayfasına bağlı bir işletme hesabın ve Meta geliştirici uygulaman olmalı. Sadece işletme veya içerik üreticisi hesaplarının gönderileri gelir. Süresi dolmayan erişim anahtarı kullan. Meta, canlı kullanım için uygulama incelemesi isteyebilir.
 - Bir yerin Instagram'ı gelsin diye kaydında `ig` alanı dolu olmalı.
 
