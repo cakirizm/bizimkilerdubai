@@ -24,6 +24,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
 - [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
 
+- [ ] `site-foto` fonksiyonunu canlıya yükle (README bölüm 2) ve yönetici hesabıyla bir mekanda dene. Yüklenmeden "Siteden resim getir" düğmesi çalışmaz. Telefonda görünmesi için yeni sürüm de gerekir.
+
 ### İçerik
 - [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim).
 - [ ] Eksik bilgiler: 138 mekanda Instagram, 56 mekanda telefon yok.
@@ -66,6 +68,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: Android projesi, geri tuşu, konum izni, paylaşma, simge; emülatörde denendi
 - [x] 2 Ocak: "Şifremi unuttum" (kodla şifre yenileme), SMTP Brevo ile bağlandı, gerçek e-postayla denendi
 - [x] 2 Ocak: üyelik onayı bağlantı yerine kodla, gerçek e-postayla denendi
+- [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi, canlıya yüklenmedi
 
 ## Hatalar ve çözümleri
 
@@ -86,6 +89,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Gezi ve rehber yazıları, araçlar | `www/rehber.js`, `www/araclar.js` |
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
+| Siteden resim bulma | `supabase/functions/site-foto/index.ts`, ekranı `www/app.js` içinde `siteden` |
 | Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda) |
 | Android'e özel kod | `android/app/src/main/java/` (geri tuşu, paylaşma), `www/app.js` içinde `geriTusu` ve `ANDR` |
 | Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |

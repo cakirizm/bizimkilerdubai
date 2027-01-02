@@ -36,6 +36,8 @@ Anahtarlar uygulamada değil Supabase'de durur:
 - **Instagram:** Facebook sayfasına bağlı bir işletme hesabın ve Meta geliştirici uygulaman olmalı. Sadece işletme veya içerik üreticisi hesaplarının gönderileri gelir. Süresi dolmayan erişim anahtarı kullan. Meta, canlı kullanım için uygulama incelemesi isteyebilir.
 - Bir yerin Instagram'ı gelsin diye kaydında `ig` alanı dolu olmalı.
 
+- **Mekanın kendi sitesi:** Anahtar istemez. `supabase functions deploy site-foto` ile yüklenir. Yönetici, mekanı düzenlerken "Siteden resim getir" ile siteden resim seçer, seçilen resim kopyalanıp saklanır. Yayınlamadan önce mekandan izin al.
+
 ## 3. TestFlight (Codemagic, Mac gerekmez)
 
 1. developer.apple.com > Identifiers: `com.cakirizm.bizimkiler` kimliğini ekle.
