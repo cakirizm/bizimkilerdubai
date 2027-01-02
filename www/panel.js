@@ -21,12 +21,17 @@ window.PANEL = X => {
   const TUR = { reviews: 'Yorumlar', posts: 'Sorular', replies: 'Cevaplar', ads: 'İlanlar', shares: 'Paylaşımlar', groups: 'Gruplar', events: 'Etkinlikler', deals: 'İndirimler' };
   const GIT = { reviews: x => ['venue', x.venue], posts: x => ['post', x.id], replies: x => ['post', x.post], ads: x => ['ad', x.id], shares: x => ['akis', x.id], groups: x => ['group', x.id], events: x => ['event', x.id], deals: x => ['venue', x.venue] };
   // İnternetten bulunan bilgiler: siteler.json (web) ve eksikler.json (instagram, telefon, adres, saat). Sadece boş alana yazılır.
-  const ALAN = { ig: ['Instagram', 'ig'], web: ['Web sitesi', 'web'], phone: ['Telefon', 'tel'], area: ['Adres', 'adres'], hours: ['Çalışma saati', 'saat'] };
+  const ALAN = { ig: ['Instagram', 'ig'], web: ['Web sitesi', 'web'], phone: ['Telefon', 'tel'], area: ['Adres', 'adres'], hours: ['Çalışma saati', 'saat'], branches: ['Şube bilgisi'] };
   let BUL = null, yaziyor = 0;
   const bulAc = () => { if (BUL) return; BUL = {}; Promise.all(['eksikler.json', 'siteler.json'].map(u => fetch(u).then(r => r.json()))).then(([x, w]) => { for (const i in w) (x[i] ||= {}).web = w[i]; BUL = x; ciz(); }).catch(() => { BUL = null; }); };
-  const yeniler = v => Object.fromEntries(Object.entries(BUL?.[v.id] || {}).filter(([k]) => ALAN[k] && EKSIK[ALAN[k][1]][1](v) && !(v.branches?.length && (k === 'phone' || k === 'area'))));
+  // sube: { şube adı: { p: telefon, h: saat } }. Şubenin sadece boş telefonu ve saati dolar.
+  const subeler = (v, s) => { let n = 0; const l = v.branches.map(b => { const y = Object.fromEntries(Object.entries(s[b.n] || {}).filter(([k]) => (k === 'p' || k === 'h') && !b[k])); n += Object.keys(y).length; return { ...b, ...y }; }); return n ? l : null; };
+  const yeniler = v => {
+    const x = BUL?.[v.id] || {}, sb = v.branches?.length ? 1 : 0, y = Object.fromEntries(Object.entries(x).filter(([k]) => k !== 'branches' && ALAN[k] && EKSIK[ALAN[k][1]][1](v) && !(sb && (k === 'phone' || k === 'area'))));
+    const l = sb && x.sube ? subeler(v, x.sube) : null; if (l) y.branches = l; return y;
+  };
   const bulunan = () => S.venues.map(v => [v, yeniler(v)]).filter(x => Object.keys(x[1]).length);
-  const bulBag = (k, t) => k === 'ig' ? `<a href="https://www.instagram.com/${e(t)}/" target="_blank" rel="noopener">@${e(t)}</a>` : k === 'web' ? `<a href="${e(t)}" target="_blank" rel="noopener">${e(t.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40))}</a>` : e(t);
+  const bulBag = (k, t) => k === 'ig' ? `<a href="https://www.instagram.com/${e(t)}/" target="_blank" rel="noopener">@${e(t)}</a>` : k === 'web' ? `<a href="${e(t)}" target="_blank" rel="noopener">${e(t.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40))}</a>` : k === 'branches' ? t.map(b => [b.n, b.p, b.h].filter(Boolean).map(e).join(', ')).join('<br>') : e(t);
   const bulKutu = () => {
     const l = bulunan(); if (!l.length) return '';
     const n = k => l.filter(x => x[1][k]).length;

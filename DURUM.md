@@ -74,7 +74,11 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: sitesi yazılı olmayan 88 mekanın 49'unun sitesi bulundu (`www/siteler.json`), tek düğmeyle boş olanlara yazılır. Yerelde denendi
 - [x] 2 Ocak: yeni yönetim paneli: Özet, Onaylar, Mekanlar (arama, eksik süzgeci, yayından kaldırma), Fotoğraflar (silme), Şikayetler, Üyeler, İçerikler, Ayarlar. Bilgisayarda doğrudan adresin sonuna `#yonetim` yazılarak açılır. Uydurma veriyle yerelde denendi
 - [x] 2 Ocak: internetten eksik bilgi bulundu (`www/eksikler.json`, 116 mekan: 110 Instagram, 27 telefon, 4 adres, 26 çalışma saati). Yönetim > Mekanlar > "Hepsini ekle" sadece boş alanları doldurur. Instagram hesaplarının açıldığı tek tek denendi; telefon ve saatler mekanın sitesinden, birkaçı rehber sitelerinden. Yerelde denendi
-- [ ] Yönetim > Mekanlar > "Hepsini ekle"ye bas (yeni sürümde). Sonra 28 Instagram, 27 telefon, 7 adres ve 79 çalışma saati elle sorulacak
+- [x] 2 Ocak: ilk bulunan bilgiler "Hepsini ekle" ile canlıya yazıldı (110 Instagram, 49 site)
+- [x] 2 Ocak: ikinci arama, 45 mekana daha bilgi: 4 Instagram, 6 site, 13 telefon, 3 adres, 29 çalışma saati, 5 mekanın şube telefonu/saati. `eksikler.json` içindeki `sube` şubelerin boş telefon ve saatini doldurur. Kaynakları çelişenler eklenmedi. Yerelde denendi
+- [ ] "Hepsini ekle"ye tekrar bas. Sonra elle sorulacak kalır: 24 Instagram, 12 telefon, 4 adres, 47 çalışma saati, 33 site (çoğunun sitesi yok)
+- [ ] 70 fotoğrafsız mekan: 38'inin sitesi var, "Hepsine resim bul" denenir; 32'sinden fotoğraf istenecek
+- [ ] BABA Turkish Steakhouse kapanmış, Hesapsız Meyhane "Buonanotte by Hesapsız" olmuş olabilir: sorup düzelt
 
 ## Hatalar ve çözümleri
 

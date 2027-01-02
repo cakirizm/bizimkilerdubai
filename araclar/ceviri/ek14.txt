@@ -8,3 +8,5 @@ Sadece boş alanlar dolar, yazılı bilgiler değişmez.|Only empty fields are f
 Kaydediliyor, uygulamayı kapatma.|Saving, keep the app open.|جارٍ الحفظ، لا تغلق التطبيق.
 Hepsini ekle|Add all|إضافة الكل
 # mekana eklendi.|Added to # places.|تمت الإضافة إلى # مكان.
+Şube bilgisi|Branch info|معلومات الفرع
+Şube bilgisi: #|Branch info: #|معلومات الفرع: #
