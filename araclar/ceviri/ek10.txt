@@ -1,0 +1,3 @@
+E-postanı onayla|Confirm your email|أكّد بريدك الإلكتروني
+Yeni kod gönderildi.|A new code has been sent.|تم إرسال رمز جديد.
+Onaylanamadı.|Couldn't confirm.|تعذر التأكيد.
