@@ -39,7 +39,7 @@ Anahtarlar uygulamada değil Supabase'de durur:
 1. developer.apple.com > Identifiers: `com.cakirizm.bizimkiler` kimliğini ekle.
 2. App Store Connect > Uygulamalar > Yeni uygulama: "Bizimkiler Dubai" kaydını bu kimlikle aç.
 3. Codemagic'te bu depoyu uygulama olarak ekle.
-4. Team settings > Team integrations > Developer Portal: anahtar `uzaykargo` adıyla duruyorsa yenisi gerekmez. Adı farklıysa `codemagic.yaml` içinde düzelt.
+4. Team settings > Team integrations > Developer Portal: anahtar `BizimDubai2026` adıyla duruyorsa yenisi gerekmez. Adı farklıysa `codemagic.yaml` içinde düzelt.
 5. Team settings > codemagic.yaml settings > Code signing identities > iOS certificates: Apple Distribution sertifikası. Oyun için eklediysen aynısı kullanılır.
 6. developer.apple.com > Profiles: bu kimlik ve o sertifikayla "App Store Connect" profili oluştur. Codemagic > iOS provisioning profiles > Fetch profiles ile getir.
 7. "TestFlight" iş akışını `main` dalından başlat. Bitince App Store Connect > TestFlight'ta kendini dahili test kullanıcısı yap.
