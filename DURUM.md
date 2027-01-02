@@ -18,8 +18,9 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 ## Yapılacaklar
 
 ### Önce bunlar
-- [ ] Supabase > SQL Editor'de `supabase/migrations/0005_gizlilik.sql` dosyasını çalıştır. Çalışana kadar engelleme sadece o telefonda geçerli olur, özel mesaj kapatma da sunucuda korunmaz.
-- [ ] Ardından `supabase/migrations/0006_profil_gizliligi.sql` dosyasını çalıştır: yazmayan üyenin profili sunucudan da okunamaz. Sıra önemli, önce 0005.
+- [x] 2 Ocak: `0005_gizlilik.sql` canlıda çalıştırıldı (özel mesaj kapatma ve engelleme sunucuda)
+- [x] 2 Ocak: `0006_profil_gizliligi.sql` canlıda çalıştırıldı (yazmayan üyenin profili gizli)
+- [ ] Yeni sürümü al, yönetici olmayan iki hesapla profil gizleme, mesaj kapatma ve engellemeyi dene
 - [ ] `supabase functions deploy site-foto`, sonra Yönetim > Fotoğraflar > "Menü fotoğrafı bul": kontrol et, yayınla. Mekanlardan izin al.
 - [ ] Herkes yeni sürüme geçince Supabase'deki "Confirm signup" şablonundan bağlantı satırını sil, sadece kod kalsın. Eski sürüm kod ekranını bilmiyor.
 - [ ] Kendi alan adını al, Brevo > Domains içinde doğrula ve gönderen adresi değiştir. Şu an kişisel bir Gmail adresinden gidiyor; spam'e düşebilir, herkese açmadan önce şart.
@@ -112,7 +113,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
 | Siteden resim bulma | `supabase/functions/site-foto/index.ts`, ekranı `www/app.js` içinde `siteden` |
-| Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda, 0005 ve 0006 çalıştırılacak) |
+| Veritabanı kuralları | `supabase/migrations/` (0001-0006 canlıda) |
 | Android'e özel kod | `android/app/src/main/java/` (geri tuşu, paylaşma), `www/app.js` içinde `geriTusu` ve `ANDR` |
 | Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |
 | Derleme | iPhone: `codemagic.yaml`, Android: README bölüm 5 |
