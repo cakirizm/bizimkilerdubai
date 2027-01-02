@@ -12,7 +12,9 @@ window.BIZ = (() => {
         io.load(c, w, n).then(o => { q.rows = { ...o, ...q.rows }; q.ok = true; emit(q); }).catch(x => bad && bad(x)); return () => live.delete(q); } });
     const doc = p => { const i = p.indexOf('/'), c = p.slice(0, i), id = p.slice(i + 1); return {
       async set(d) { change(c, id, await io.put(c, id, d) || d); }, async delete() { await io.del(c, id); change(c, id, null); } }; };
-    return { doc, change, collection: c => ({ ...query(c), add: d => doc(c + '/' + crypto.randomUUID()).set(d) }) };
+    // Canlı hat kopup geri gelince arada kaçanları almak için açık sorguları yeniden çeker
+    const tazele = l => Promise.all([...live].filter(q => q.ok && (!l || l.includes(q.c))).map(q => io.load(q.c, q.w, q.n).then(o => { if (!live.has(q) || JSON.stringify(o) === JSON.stringify(q.rows)) return; q.rows = o; emit(q); }).catch(() => {})));
+    return { doc, change, tazele, collection: c => ({ ...query(c), add: d => doc(c + '/' + crypto.randomUUID()).set(d) }) };
   };
   const script = s => new Promise((ok, no) => { const e = document.createElement('script'); e.src = s; e.onload = ok; e.onerror = no; document.head.append(e); });
 
@@ -26,10 +28,15 @@ window.BIZ = (() => {
       async put(c, id, data) { const { data: r, error } = await sb.from('docs').upsert({ collection: c, id, data }).select('data').maybeSingle(); bad(error); return r?.data; },
       async del(c, id) { const { error } = await sb.from('docs').delete().eq('collection', c).eq('id', id); bad(error); }
     });
-    sb.channel('docs').on('postgres_changes', { event: '*', schema: 'public', table: 'docs' }, p => { const r = p.eventType === 'DELETE' ? p.old : p.new; db.change(r.collection, r.id, p.eventType === 'DELETE' ? null : r.data); }).subscribe();
+    // Önce oturum, sonra canlı hat. Sıra ters olursa hat üyeliksiz açılıyor ve özel mesajlar gelmiyor.
+    await sb.realtime.setAuth().catch(() => {});
+    let hat = '', ilk = 1, sonT = Date.now();
+    const canli = () => { if (!sb.realtime.isConnected()) sb.realtime.connect(); if (Date.now() - sonT < 5000) return db.tazele(['msgs', 'okundu']); sonT = Date.now(); db.tazele(); };
+    sb.channel('docs').on('postgres_changes', { event: '*', schema: 'public', table: 'docs' }, p => { const r = p.eventType === 'DELETE' ? p.old : p.new; db.change(r.collection, r.id, p.eventType === 'DELETE' ? null : r.data); }).subscribe(s => { hat = s; if (s === 'SUBSCRIBED') { if (!ilk) canli(); ilk = 0; } });
+    setInterval(() => { if (!document.hidden && hat !== 'SUBSCRIBED') db.tazele(['msgs', 'okundu']); }, 8000);   // hat yokken mesajlar yine gelsin
     const owner = uid ? !!(await sb.rpc('is_admin')).data : false;
     const call = (n, body) => sb.functions.invoke(n, { body }).then(r => r.error ? null : r.data).catch(() => null);
-    return { mode: 'supabase', db, user: { id: async () => uid, isOwner: async () => owner, can: async () => true },
+    return { mode: 'supabase', db, canli, telefonEkle: t => sb.rpc('telefon_ekle', { t }).then(r => !r.error), telefonSil: t => sb.rpc('telefon_sil', { t }).then(r => !r.error), user: { id: async () => uid, isOwner: async () => owner, can: async () => true },
       assets: uid && { async upload(b) { const id = `${uid}/${crypto.randomUUID()}.jpg`; const { error } = await sb.storage.from('photos').upload(id, b, { contentType: 'image/jpeg' }); bad(error); return { id }; } },
       assetUrl: a => sb.storage.from('photos').getPublicUrl(a).data.publicUrl,
       places: (venue, branch) => call('places', { venue, branch }), ratings: conf.googleCards === false ? null : ids => call('places', { ids }), instagram: venues => call('instagram', { venues }),

@@ -1,0 +1,28 @@
+# okunmamış|# unread|# غير مقروءة
+İlan: |Ad: |إعلان: 
+Okundu|Read|مقروءة
+Gönderildi|Sent|أُرسلت
+İlan kapandı|Ad closed|أُغلق الإعلان
+İlan yayından kalktı|This ad is no longer live|لم يعد الإعلان منشورًا
+İlanı çıkar|Remove ad|إزالة الإعلان
+Yeni mesajlar|New messages|رسائل جديدة
+Mesaj gelince haberin olsun|Know when a message arrives|اعرف عند وصول رسالة
+Uygulama kapalıyken de bildirim gelsin.|Get notified even when the app is closed.|تصلك الإشعارات حتى عند إغلاق التطبيق.
+Bildirimleri aç|Turn on notifications|تفعيل الإشعارات
+Şimdi değil|Not now|ليس الآن
+Mesaj bildirimi|Message notifications|إشعارات الرسائل
+Bildirim bu sürümde henüz çalışmıyor.|Notifications do not work in this version yet.|الإشعارات لا تعمل في هذا الإصدار بعد.
+Telefonun Ayarlar > Bildirimler > Bizimkiler Dubai bölümünden aç.|Turn it on in your phone: Settings > Notifications > Bizimkiler Dubai.|فعّلها من هاتفك: الإعدادات > الإشعارات > Bizimkiler Dubai.
+Hâlâ duruyor mu?|Is it still available?|هل ما زال متوفرًا؟
+Son fiyat ne olur?|What is your best price?|ما آخر سعر؟
+Ne zaman görebilirim?|When can I see it?|متى يمكنني رؤيته؟
+Hâlâ iş arıyor musun?|Are you still looking for a job?|هل ما زلت تبحث عن عمل؟
+Ne zaman görüşebiliriz?|When can we talk?|متى يمكننا التحدث؟
+İlan hâlâ açık mı?|Is the ad still open?|هل الإعلان ما زال مفتوحًا؟
+Başvurmak istiyorum.|I would like to apply.|أود التقديم.
+Çalışma şartları nasıl?|What are the working conditions?|ما شروط العمل؟
+Hâlâ geçerli mi?|Is it still valid?|هل ما زال ساريًا؟
+Ayrıntı verir misin?|Can you give more details?|هل يمكنك إعطاء تفاصيل؟
+Gelsin|Send them|تصلني
+Gelmesin|Do not send|لا تصلني
+Takma adın, semtin, yazdıkların ve fotoğrafların görünür. İlana WhatsApp numaranı yazarsan onu da herkes görür. Profiline yazdığın iş, memleket ve fotoğraf da görünür. Grup mesajları gizli haberleşme değildir, yöneticiler bildirilen mesajları inceler. Özel mesajı uygulamada sadece iki taraf görür; bildirirsen o mesaj yöneticiye gider. Özel mesajı okuduğunda karşı taraf görür. Mesaj bildirimini açarsan gönderenin adı ve mesajın başı Apple üzerinden telefonuna gelir. E-postan görünmez, verini satmayız. Profilden “Hesabımı sil” dediğinde hesabın ve yazdıkların silinir.|Your nickname, area, posts and photos are visible. If you put your WhatsApp number in an ad, everyone sees it. The job, hometown and photo in your profile are also visible. Group messages are not private; managers review reported messages. Private messages are seen only by the two people in the app; if you report one, it goes to a manager. Your email is not shown and we don't sell your data. “Delete my account” in Profile deletes your account and posts. When you read a private message, the other person can see it. If you turn on message notifications, the sender’s name and the start of the message reach your phone through Apple.|اسمك المستعار ومنطقتك وما تكتبه وصورك ظاهرة. إن كتبت رقم واتساب في إعلان فسيراه الجميع. المهنة والمدينة والصورة في ملفك ظاهرة أيضًا. رسائل المجموعات ليست سرية ويراجع المشرفون ما يُبلَّغ عنه. الرسائل الخاصة يراها الطرفان فقط داخل التطبيق، وإن أبلغت عن رسالة تصل إلى المشرف. بريدك لا يظهر ولا نبيع بياناتك. «احذف حسابي» في الملف الشخصي يحذف حسابك وما كتبته. عندما تقرأ رسالة خاصة يرى الطرف الآخر ذلك. وإذا فعّلت إشعارات الرسائل يصل اسم المرسل وبداية الرسالة إلى هاتفك عبر Apple.

@@ -16,6 +16,19 @@ workflows:
         script: npm ci && npx cap sync ios
       - name: Yapı numarası
         script: sed -i '' "s/CURRENT_PROJECT_VERSION = .*;/CURRENT_PROJECT_VERSION = $PROJECT_BUILD_NUMBER;/" ios/App/App.xcodeproj/project.pbxproj
+      - name: Bildirim izni
+        # Profilde "Push Notifications" varsa bildirim açılır, yoksa sürüm bildirimsiz ama sorunsuz derlenir
+        script: |
+          VAR=0
+          for D in "$HOME/Library/MobileDevice/Provisioning Profiles" "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"; do
+            for F in "$D"/*.mobileprovision; do
+              [ -f "$F" ] && security cms -D -i "$F" 2>/dev/null | grep -q "aps-environment" && VAR=1
+            done
+          done
+          if [ "$VAR" = 1 ]; then
+            sed -i '' 's/PRODUCT_BUNDLE_IDENTIFIER = com.cakirizm.bizimkiler;/PRODUCT_BUNDLE_IDENTIFIER = com.cakirizm.bizimkiler; CODE_SIGN_ENTITLEMENTS = App\/App.entitlements;/' ios/App/App.xcodeproj/project.pbxproj
+            echo "Bildirim açık"
+          else echo "Profilde bildirim yok, bildirimsiz derleniyor"; fi
       - name: İmza
         script: xcode-project use-profiles
       - name: Derle

@@ -1,6 +1,6 @@
 # Bizimkiler Dubai: durum
 
-Son güncelleme: 2 Ocak 2027
+Son güncelleme: 3 Ocak 2027
 
 Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar, ilanlar, buluşmalar, gezi rehberi ve günlük araçlar. Türkçe, İngilizce ve Arapça.
 
@@ -18,6 +18,14 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 ## Yapılacaklar
 
 ### Önce bunlar
+- [ ] Yeni sürümü al, Mehmet ve Sedat iki telefonda sohbeti dene: klavye açıkken arkası görünmemeli, mesaj kendiliğinden gelmeli, okununca çift mavi tik olmalı
+- [ ] Uygulama kapalıyken bildirim (Mehmet, kod ve sunucu hazır, Apple tarafı kaldı):
+  1. Apple Developer > Identifiers > `com.cakirizm.bizimkiler` > Push Notifications işaretle, Save
+  2. Apple Developer > Profiles > Bizimkiler > Edit > Save ile yenile, sonra Codemagic > Code signing identities > provisioning profiles'da yeniden al (`bizimkiler_appstore`)
+  3. Apple Developer > Keys > yeni anahtar, Apple Push Notifications service (APNs) > `.p8` dosyasını indir (bir kez iner)
+  4. Supabase > Edge Functions > Secrets: `APNS_KEY` (dosyanın içi), `APNS_KEY_ID`, `APNS_TEAM_ID`. Anahtar sohbete veya depoya yazılmaz
+  5. Yeni sürüm al, Topluluk > Sohbet > "Bildirimleri aç". Profilde izin yoksa sürüm bildirimsiz derlenir, hata vermez
+- [ ] Android bildirimi: Firebase projesi ve `google-services.json` ister, henüz yapılmadı
 - [x] 2 Ocak: `0005_gizlilik.sql` canlıda çalıştırıldı (özel mesaj kapatma ve engelleme sunucuda)
 - [x] 2 Ocak: `0006_profil_gizliligi.sql` canlıda çalıştırıldı (yazmayan üyenin profili gizli)
 - [ ] Yeni sürümü al, yönetici olmayan iki hesapla profil gizleme, mesaj kapatma ve engellemeyi dene
@@ -86,6 +94,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: herkese açık bir şey yazmayan üyenin profili (ad, semt, meslek) sunucuda da gizlendi (`0006`). İlk kez yazınca adı kendiliğinden görünür. Geçici veritabanında ve yerelde denendi
 - [x] 2 Ocak: buluşma açarken yer listeden seçilir (en üstte "Listede yok", sonra kaydedilenler); buluşmada adres, mekan sayfası ve yol tarifi çıkar. Yerelde denendi
 - [x] 2 Ocak: mekanlara menü fotoğrafı (en çok 4): formdan, siteden veya toplu. Gerçek sitelerle yerelde denendi: bakılan 22 mekanın 20'sinde bulundu
+- [x] 3 Ocak: sohbet yenilendi: arka sayfa kilitli, yazma yeri belirgin, okunmamış mesaj sayısı ve "Yeni mesajlar" çizgisi, okundu tikleri, ana sayfada mesaj simgesi, uygulama açıkken gelen mesaj şeridi. İlandan yazınca ilan kartı ve hazır mesaj. Yerelde denendi (`araclar/deneme_mesaj.py`), telefonda denenmedi
+- [x] 3 Ocak: `0007_mesaj.sql` ve `bildirim` fonksiyonu canlıda. Kurallar geçici veritabanında denendi
 - [ ] "Hepsini ekle"ye tekrar bas. Sonra elle sorulacak kalır: 24 Instagram, 12 telefon, 4 adres, 47 çalışma saati, 33 site (çoğunun sitesi yok)
 - [ ] 70 fotoğrafsız mekan: 38'inin sitesi var, "Hepsine resim bul" denenir; 32'sinden fotoğraf istenecek
 - [ ] BABA Turkish Steakhouse kapanmış, Hesapsız Meyhane "Buonanotte by Hesapsız" olmuş olabilir: sorup düzelt
@@ -103,6 +113,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | "Siteden resim getir" HuQQabaz'da çalışmadı, Huqqa'da çalıştı | Kesinleşmedi; site bu bilgisayardan açılıyor, Supabase'den açılmıyor | Elle ekle; ayrıntı Supabase > Edge Functions > Logs |
 | Resim arama bazı sitelerde dakikalarca takılıyordu (CLT Translation) | Uzun gömülü veride yavaş arama kalıbı; 2 Ocak düzeltildi | `site-foto` 2 Ocak'ta yeniden yüklendi |
 | `0005_gizlilik.sql` çalışmıyordu: `syntax error at or near "usin"` | `using` kelimesi bölünmüş yazılmıştı; `791ceb2` ile `main`'e öyle gitti | 2 Ocak düzeltildi, son hali canlıda çalıştırıldı |
+| Özel mesaj kendiliğinden gelmiyordu, liste eski kalıyordu | Canlı hat bazen oturumdan önce, üyeliksiz açılıyordu; arka plandan dönünce kaçan mesajlar çekilmiyordu | 3 Ocak: önce oturum, sonra hat; dönünce yeniden çekiliyor (`www/backend.js`) |
+| Sohbette klavye açılınca arkadaki sayfa görünüyordu | Pencere klavyeye göre küçülmüyordu | 3 Ocak: pencere görünen alana oturuyor, arka sayfa kilitleniyor |
 
 ## Ne nerede
 
@@ -114,7 +126,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
 | Siteden resim bulma | `supabase/functions/site-foto/index.ts`, ekranı `www/app.js` içinde `siteden` |
-| Veritabanı kuralları | `supabase/migrations/` (0001-0006 canlıda) |
+| Mesaj bildirimi | `supabase/functions/bildirim/index.ts`, telefonda `www/app.js` içinde `PUSH` |
+| Veritabanı kuralları | `supabase/migrations/` (0001-0007 canlıda) |
 | Android'e özel kod | `android/app/src/main/java/` (geri tuşu, paylaşma), `www/app.js` içinde `geriTusu` ve `ANDR` |
 | Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |
 | Derleme | iPhone: `codemagic.yaml`, Android: README bölüm 5 |
