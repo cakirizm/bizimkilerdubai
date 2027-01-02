@@ -33,7 +33,11 @@ window.BIZ = (() => {
       assets: uid && { async upload(b) { const id = `${uid}/${crypto.randomUUID()}.jpg`; const { error } = await sb.storage.from('photos').upload(id, b, { contentType: 'image/jpeg' }); bad(error); return { id }; } },
       assetUrl: a => sb.storage.from('photos').getPublicUrl(a).data.publicUrl,
       places: (venue, branch) => call('places', { venue, branch }), ratings: conf.googleCards === false ? null : ids => call('places', { ids }), instagram: venues => call('instagram', { venues }),
-      auth: { pass: conf.login === 'sifre', join: (email, password) => sb.auth.signUp({ email, password }).then(r => { if (r.error) throw r.error; return !!r.data.session; }), code: email => sb.auth.signInWithOtp({ email }).then(r => bad(r.error)), verify: (email, token) => sb.auth.verifyOtp({ email, token, type: 'email' }).then(r => bad(r.error)), password: (email, password) => sb.auth.signInWithPassword({ email, password }).then(r => bad(r.error)), out: () => sb.auth.signOut() },
+      auth: { pass: conf.login === 'sifre', join: (email, password) => sb.auth.signUp({ email, password }).then(r => { if (r.error) throw r.error; return !!r.data.session; }), code: email => sb.auth.signInWithOtp({ email }).then(r => bad(r.error)), verify: (email, token) => sb.auth.verifyOtp({ email, token, type: 'email' }).then(r => bad(r.error)), password: (email, password) => sb.auth.signInWithPassword({ email, password }).then(r => bad(r.error)), out: () => sb.auth.signOut(),
+        // Şifre yenileme: e-postaya kod gider (Supabase "Reset password" şablonunda {{ .Token }} olmalı), kod tutunca oturum açılır.
+        forgot: email => sb.auth.resetPasswordForEmail(email).then(r => { if (r.error) throw r.error; }),
+        resetCode: (email, token) => sb.auth.verifyOtp({ email, token, type: 'recovery' }).then(r => { if (r.error) throw r.error; }),
+        newPass: password => sb.auth.updateUser({ password }).then(r => { if (r.error) throw r.error; }) },
       async deleteAccount() {
         const { data } = await sb.storage.from('photos').list(uid, { limit: 1000 });
         if (data?.length) bad((await sb.storage.from('photos').remove(data.map(f => uid + '/' + f.name))).error);

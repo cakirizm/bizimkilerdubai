@@ -17,7 +17,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 ## Yapılacaklar
 
 ### Önce bunlar
-- [ ] "Şifremi unuttum": uygulamada yok, şifresini unutan giremiyor. Önce e-posta gönderimi (SMTP) bağlanmalı.
+- [~] "Şifremi unuttum" (Sedat): ekran hazır, `sifremi-unuttum` dalında. Kalan: SMTP bağla, Supabase > Authentication > Emails > "Reset password" şablonuna `{{ .Token }}` koy, gerçek e-postayla dene. Bunlar bitmeden yeni sürüm çıkarma, kod gelmez.
 - [ ] SMTP bağla (ör. Brevo) ve onay e-postasındaki bağlantıyı düzelt. Şu an onaydan sonra `localhost` sayfasına gidiyor; onay geçiyor ama sayfa açılmıyor.
 - [ ] Menü kontrolü: "Ne yenir?" listesi menüde olmayan yemek göstermesin. Mercan'da "Kelle paça" duruyor, menüde yoksa sil.
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
@@ -56,6 +56,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: Google ve Bizimkiler puanı, ana ekranda sıralama
 - [x] 2 Ocak: indirim silme, kayan fotoğraflar, kenardan çekince geri, üst şerit düzeltmesi
 - [x] 2 Ocak: forma "Ne yenir?", Google puanı ve yorum sayısı alanları
+- [x] 2 Ocak: "Şifremi unuttum" ekranı (kodla şifre yenileme), sahte sunucuyla denendi
 
 ## Hatalar ve çözümleri
 

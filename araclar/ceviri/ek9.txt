@@ -1,0 +1,21 @@
+Şifremi unuttum|Forgot password|نسيت كلمة المرور
+E-postanı yaz, sana bir kod gönderelim.|Enter your email and we'll send you a code.|اكتب بريدك الإلكتروني وسنرسل لك رمزًا.
+Kod gönder|Send code|أرسل الرمز
+Girişe dön|Back to log in|العودة إلى تسجيل الدخول
+Yeni şifre belirle|Set a new password|عيّن كلمة مرور جديدة
+Yeni şifre|New password|كلمة المرور الجديدة
+Yeni şifre, tekrar|New password, again|كلمة المرور الجديدة مرة أخرى
+En az # karakter.|At least # characters.|# أحرف على الأقل.
+Kod gelmediyse gereksiz klasörüne bak.|If the code hasn't arrived, check your spam folder.|إذا لم يصلك الرمز فتحقق من مجلد الرسائل غير المرغوب فيها.
+Bu e-postayla üyelik yoksa kod gelmez.|No code is sent if there is no account with this email.|لن يصل رمز إذا لم يكن هناك حساب بهذا البريد.
+Şifreyi değiştir|Change password|غيّر كلمة المرور
+Yeni kod iste|Request a new code|اطلب رمزًا جديدًا
+Şifreler aynı değil.|The passwords don't match.|كلمتا المرور غير متطابقتين.
+Kod gönderilemedi.|The code couldn't be sent.|تعذر إرسال الرمز.
+İnternetini ve e-postanı kontrol et.|Check your internet and your email address.|تحقق من الإنترنت ومن بريدك الإلكتروني.
+Bu zaten eski şifren.|That's already your old password.|هذه هي كلمة مرورك القديمة.
+Başka bir şifre yaz.|Enter a different one.|اكتب كلمة مرور أخرى.
+Kod yanlış ya da süresi dolmuş.|The code is wrong or has expired.|الرمز غير صحيح أو انتهت صلاحيته.
+Şifre değişmedi.|The password wasn't changed.|لم تتغير كلمة المرور.
+İnternetini kontrol edip tekrar dene.|Check your internet and try again.|تحقق من الإنترنت وحاول مجددًا.
+Yeni kod iste.|Request a new code.|اطلب رمزًا جديدًا.
