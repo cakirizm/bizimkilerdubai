@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bizimkiler Dubai</string>
+    <string name="title_activity_main">Bizimkiler Dubai</string>
+    <string name="package_name">com.cakirizm.bizimkiler</string>
+    <string name="custom_url_scheme">com.cakirizm.bizimkiler</string>
+</resources>

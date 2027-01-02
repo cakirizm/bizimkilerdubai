@@ -37,6 +37,12 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Apple'ın incelemesi için deneme hesabı.
 - [ ] Supabase'de "Confirm email" ayarı açık mı kontrol et; herkese açarken açık olmalı.
 
+### Android (Google Play)
+- [~] Android sürümü (Sedat): proje `android/` içinde, `android-surumu` dalında. Emülatörde denendi (Android 16). Kalan: gerçek telefonda üye girişiyle dene (yorum, fotoğraf yükleme, sohbet), sonra `main`'e birleştir.
+- [ ] Google Play geliştirici hesabı: kimin adına açılacağına karar ver. Yeni kişisel hesapta yayından önce en az 12 kişi 14 gün kesintisiz kapalı testte kalmalı.
+- [ ] İmza anahtarı oluştur, iki yerde yedekle, depoya koyma.
+- [ ] Hesap silme sayfasını web'de yayınla (Google, uygulama içindeki silmeye ek olarak istiyor).
+
 ### İsteğe bağlı
 - [ ] Google fotoğraf ve yorumları: kod hazır, anahtar yok. Kart ve 50 dolarlık geçici blokaj istediği için vazgeçildi.
 - [ ] Instagram fotoğrafları: kod hazır, `instagram` fonksiyonu yüklenmedi, Meta izni gerekiyor.
@@ -56,6 +62,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: Google ve Bizimkiler puanı, ana ekranda sıralama
 - [x] 2 Ocak: indirim silme, kayan fotoğraflar, kenardan çekince geri, üst şerit düzeltmesi
 - [x] 2 Ocak: forma "Ne yenir?", Google puanı ve yorum sayısı alanları
+- [x] 2 Ocak: Android projesi, geri tuşu, konum izni, paylaşma, simge; emülatörde denendi
 
 ## Hatalar ve çözümleri
 
@@ -77,8 +84,9 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Supabase bağlantısı | `www/backend.js`, `www/config.js` |
 | Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
 | Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda) |
+| Android'e özel kod | `android/app/src/main/java/` (geri tuşu, paylaşma), `www/app.js` içinde `geriTusu` ve `ANDR` |
 | Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |
-| Derleme | `codemagic.yaml` |
+| Derleme | iPhone: `codemagic.yaml`, Android: README bölüm 5 |
 | Kurulum ayrıntısı | `README.md` |
 
 **Kullanılanlar:** düz HTML ve JavaScript, Capacitor 9, Supabase (ücretsiz plan), Codemagic, TestFlight.

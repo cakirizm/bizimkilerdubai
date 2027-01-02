@@ -2,7 +2,7 @@
 
 Güncel durum ve yapılacaklar: [DURUM.md](DURUM.md)
 
-Dubai'deki Türkler için yerler, yorumlar, forum, gruplar ve etkinlikler. Ekranlar `www/` içinde, iPhone projesi `ios/` içinde (Capacitor).
+Dubai'deki Türkler için yerler, yorumlar, forum, gruplar ve etkinlikler. Ekranlar `www/` içinde, iPhone projesi `ios/`, Android projesi `android/` içinde (Capacitor).
 
 `www/config.js` Supabase projesine bağlı. Oradaki adres ve anahtar boşaltılırsa uygulama **deneme modunda** açılır: ekranlar görünür, yazılanlar sadece o telefonda kalır.
 
@@ -60,6 +60,14 @@ Anahtar, sertifika ve profili depoya koyma. Mac varsa: Node 24 ile `npm ci && np
 Fotoğraf kaynakları uygulamada Profil > Fotoğraf kaynakları altında.
 
 Çeviriler: `araclar/ceviri/` içine `Türkçe|İngilizce|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır.
+
+## 5. Android
+
+Android Studio yeter, Mac gerekmez. `npm ci && npx cap sync android`, sonra `android/` klasörünü Android Studio'da aç ve çalıştır. Komutla derlemek için `android/` içinde `gradlew assembleDebug` (Android Studio'nun kendi Java'sıyla, Java 21 veya üstü). `www/` değişince `npx cap sync android` komutunu yeniden çalıştır.
+
+- Android 8 ve üstünde çalışır. Konum izni yaklaşıktır, kamera izni istenmez: fotoğrafı telefonun kamera uygulaması çeker.
+- Geri tuşu `www/app.js` içindeki `geriTusu` ile çalışır. Yeni bir tam ekran pencere eklersen oraya da ekle.
+- İmza anahtarını (`.jks`) depoya koyma.
 
 ## Bu sürümdeki bölümler
 

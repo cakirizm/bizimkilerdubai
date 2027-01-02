@@ -100,7 +100,8 @@ const likeB=x=>{const n=S.likes.filter(l=>l.share===x.id).length,on=raw('likes',
 const shareCard=(x,full)=>{const c=by('msgs','room','s:'+x.id).length,m=raw('members',x.uid);return `<article class="post"><div class="row nw">${face(x.uid,nick(x.uid))}<div>${who(x.uid)}${bdg(x.uid)}<p class="mut">${e([m?.job,ago(x.at)].filter(Boolean).join(', '))}</p></div></div><p class="bdg">${SK[x.kind]||SK.an}</p><p class="tx">${e(x.text)}</p>${shotsOf(x.photos,'Paylaşım')}${x.place?`<button class="txt" data-a="yol" data-v="${e(x.place)}">${svg('M12 21c-5-6-7-8-7-11a7 7 0 0 1 14 0c0 3-2 5-7 11')} ${e(x.place)}</button>`:''}<div class="row">${likeB(x)}${full?'':`<button class="txt" data-a="akis" data-v="${e(x.id)}">${c?c+' yorum':'Yorum yaz'}</button>`}<button class="txt" data-a="share" data-c="akis" data-v="${e(x.id)}">Paylaş</button></div>${full?tools('shares',x):''}</article>`};
 const revCard=x=>{const v=one('venues',x.venue);return v?`<article class="post"><div class="row nw">${face(x.uid,nick(x.uid))}<div>${who(x.uid)}${bdg(x.uid)}<p class="mut">${ago(x.at)}, mekan yorumu</p></div></div><button class="rv" data-a="venue" data-v="${e(v.id)}"><b>${e(v.name)}</b> <span class="star">${'★'.repeat(Math.max(1,Math.min(5,+x.stars||1)))}</span></button><p class="tx">${e(x.text)}</p>${shotsOf(x.photos,v.name)}</article>`:''};
 const flow=()=>recent([...S.shares.map(x=>({at:x.at,h:()=>shareCard(x)})),...S.reviews.filter(r=>r.uid&&one('venues',r.venue)).map(x=>({at:x.at,h:()=>revCard(x)}))]);
-const wayBox=q=>{const t=encodeURIComponent(/dubai|abu dhabi|sharjah|khaimah|khor fakkan/i.test(q)?q:q+' Dubai');return `<div class="way"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${t}">Google Haritalar ile git</a><a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?q=${t}&navigate=yes">Waze ile git</a><a class="btn" target="_blank" rel="noopener" href="https://maps.apple.com/?daddr=${t}">Apple Haritalar ile git</a></div>`};
+const ANDR=/Android/.test(navigator.userAgent);
+const wayBox=q=>{const t=encodeURIComponent(/dubai|abu dhabi|sharjah|khaimah|khor fakkan/i.test(q)?q:q+' Dubai');return `<div class="way"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${t}">Google Haritalar ile git</a><a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?q=${t}&navigate=yes">Waze ile git</a>${ANDR?'':`<a class="btn" target="_blank" rel="noopener" href="https://maps.apple.com/?daddr=${t}">Apple Haritalar ile git</a>`}</div>`};
 const gezImg=(x,k)=>`img/${x[7]}${k&&x[7].startsWith('gez/')?'-k':''}.webp`;
 const gezPic=(i,c='pic')=>{const x=GEZ[i];return x[7]?`<span class="${c}"><img src="${gezImg(x,1)}" alt="" loading="lazy"></span>`:`<span class="${c} sign" style="background-color:${SIGN[hue(i)%SIGN.length]}"><b>${e(x[0])}</b></span>`};
 const gezRow=i=>{const x=GEZ[i];return `<button class="item place" data-a="gez" data-v="${i}">${gezPic(i)}<span><h3>${e(x[0])}</h3><p class="mut two">${e(x[3])}</p><p class="mut">${GC[x[1]]}${x[6]?' <span class="bdg">Ücretsiz</span>':''}</p></span></button>`};
@@ -118,7 +119,8 @@ const who=u=>u?`<button class="who" data-a="who" data-v="${e(u)}">${e(nick(u))}<
 const SH='M12 15V4M8 7l4-4 4 4M5 12v8h14v-8', shareB=(k,v)=>`<button class="btn alt" data-a="share" data-c="${k}" data-v="${e(v)}">${svg(SH)} Paylaş</button>`;
 const shareTxt=(k,v)=>{const x=raw({venue:'venues',post:'posts',event:'events',ad:'ads',akis:'shares'}[k]||'x',v);if(k==='gez')return [GEZ[v][0],GEZ[v][3],'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(GEZ[v][2]),'Bizimkiler Dubai uygulamasından'].join('\n');if(!x)return '';const m=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Dubai');
  return [...(k==='venue'?[x.name,where(x),branches(x)[0].p,m(x.name+' '+(branches(x).length>1?'':branches(x)[0].a))]:k==='post'?[x.title,x.text]:k==='event'?[x.title,dayOf(new Date(x.date+'T12:00'))+', '+x.time,x.place,m(x.place)]:k==='akis'?[x.text,x.place]:[x.title,price(x),x.area,x.text]),'Bizimkiler Dubai uygulamasından'].filter(Boolean).join('\n')};
-const share=async t=>{if(navigator.share)try{return await navigator.share({text:t})}catch(x){if(x?.name==='AbortError')return}
+const share=async t=>{if(ANDR&&window.Capacitor?.nativePromise)try{return await window.Capacitor.nativePromise('Paylas','metin',{text:t})}catch{}
+ if(navigator.share)try{return await navigator.share({text:t})}catch(x){if(x?.name==='AbortError')return}
  let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch{const n=document.createElement('textarea');n.value=t;($('dlg').open?$('dlg'):document.body).append(n);n.select();try{ok=document.execCommand('copy')}catch{}n.remove()}say(ok?'Kopyalandı, istediğin yere yapıştır.':'Paylaşma bu ekranda açılmıyor.')};
 const calU=x=>{const p=n=>String(n).padStart(2,'0'),f=d=>d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'T'+p(d.getHours())+p(d.getMinutes())+'00',a=new Date(`${x.date}T${x.time||'12:00'}`);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Asia/Dubai&text='+encodeURIComponent(x.title)+'&dates='+f(a)+'/'+f(new Date(+a+72e5))+'&location='+encodeURIComponent(x.place+' Dubai')};
 const avg=v=>{const r=by('reviews','venue',v);return r.length?[r.reduce((a,x)=>a+(+x.stars||0),0)/r.length,r.length]:null}, num=n=>(+n).toFixed(1).replace('.',',');
@@ -600,13 +602,13 @@ $('cats').innerHTML=catS(0);
 benim();iriY();
 $('nav').innerHTML=Object.entries(TAB).map(([k,c])=>`<a href="#${k}">${svg(c[1])}${c[0]}<b class="un" id="n-${k}"></b></a>`).join('');
 // Karşılama ve üyelik: e-posta, kod, takma ad
-let mail='';
+let mail='',welS='';
 const slides=()=>document.querySelectorAll('[data-slides]').forEach(n=>{if(!n.firstChild)n.innerHTML=SLIDE.map((s,i)=>`<img src="img/${s[0]}.webp" alt=""${i?' loading="lazy"':''}>`).join('')});
 {const o={sabah:['marti','madinat','marina','sahil','gunbatimi','gece','burjgece'],gun:['madinat','marina','marti','sahil','gunbatimi','gece','burjgece'],aksam:['gunbatimi','sahil','marina','marti','gece','burjgece','madinat'],gece:['gece','burjgece','gunbatimi','sahil','marina','marti','madinat']}[part()];SLIDE.sort((a,b)=>o.indexOf(a[0])-o.indexOf(b[0]))}
 let si=0;
 const turn=()=>{document.querySelectorAll('[data-slides]').forEach((n,k)=>[...n.children].forEach((m,i)=>m.classList.toggle('on',i===(si+k*2)%SLIDE.length)));document.querySelectorAll('[data-cap]').forEach(n=>n.textContent=SLIDE[si][1])};
 slides();turn();setInterval(()=>{if($('clk'))$('clk').textContent=new Date().toLocaleTimeString(DIL.LC)},1000);setInterval(()=>{if(document.hidden)return;si=(si+1)%SLIDE.length;turn()},5000);
-function welcome(s){const w=$('wel');document.body.append($('toast'));document.body.style.overflow=s?'hidden':'';w.hidden=!s;if(!s){w.innerHTML='';return}
+function welcome(s){const w=$('wel');welS=s||'';document.body.append($('toast'));document.body.style.overflow=s?'hidden':'';w.hidden=!s;if(!s){w.innerHTML='';return}
  const pre=B.auth?'':'<p class="mut">Önizleme: e-posta gönderilmez ve kaydedilmez.</p>', back=`<button type="button" class="txt" data-a="guest">${me()?'Ana sayfaya geç':'Üye olmadan gez'}</button>`;
  const P={bas:`${document.querySelector('.logo').outerHTML.replace('class="logo"','class="logo" style="width:92px;height:92px;margin:0 0 14px -8px"')}<h1>Bizimkiler Dubai</h1><p style="font-size:18px">Dubai’deki Türklerin buluştuğu yer. Mekan bul, soru sor, gruplara gir, ilan ver.</p><button class="btn sun" data-a="wel" data-v="mail">E-posta ile üye ol</button><button class="btn" style="background:#fff;color:#0b4a5a" data-a="wel" data-v="${B.auth?.pass?'gir':'mail'}">Üyeyim, giriş yap</button>${back}`,
   mail:`<h1>E-postanı yaz</h1><p>Sana tek kullanımlık bir kod gönderelim. Üye değilsen hesabın açılır.</p><form data-f="w-mail"><label for="w-e">E-posta<input id="w-e" type="email" required autocomplete="email"></label>${B.auth?'<div id="pw" hidden><label for="w-p">Şifre<input id="w-p" type="password" autocomplete="current-password"></label></div>':''}${pre}<button class="btn sun">Devam et</button>${B.auth?'<button type="button" class="txt" data-a="pw">Şifreyle gir</button>':''}</form>${back}`,
@@ -646,12 +648,18 @@ const note=t=>{$('note').textContent=t;$('note').hidden=!t};
  cols.forEach(c=>db.collection(c).limit(1000).onSnapshot(s=>take(c,s),lost));
  db.collection('msgs').orderBy('at','desc').limit(400).onSnapshot(s=>take('msgs',s),()=>{});
 })();
+// Bir adım geri. Geri gidecek yer yoksa false döner.
+const geri=()=>{const d=$('dlg');
+ if($('zoom').open){$('zoom').close();return true}
+ if(d.open){if(kirli&&/^f[A-Z]/.test(sheet?.[0]||'')){say('Yazdıkların kaybolmasın: önce kaydet ya da çarpıya bas.');return true}const p=BK[BK.length-1];p?show(...p):close();return true}
+ if(!$('all').hidden&&!$('v-rehber').hidden){document.querySelector('#all [data-a=home]').click();return true}
+ return false};
+// Android geri tuşu (MainActivity.java çağırır): önce karşılama adımları ve pencereler, sonra ana sekme. false dönerse uygulama arka plana geçer.
+window.geriTusu=()=>{if(!$('wel').hidden){const o={gir:'bas',mail:'bas',unut:'gir',yeni:'unut',kod:'mail'}[welS];if(!o)return false;welcome(o);return true}
+ if(geri())return true;if($('v-kesfet').hidden){location.hash='kesfet';return true}return false};
 // Ekranın kenarından içeri çekince geri gider (soldan sağa veya sağdan sola)
 $('form').addEventListener('input',()=>{kirli=1});
-{let x0=null,y0=0,dx=0,yon=0,on=false;const d=$('dlg'),son=()=>{if(x0===null)return;const git=on&&Math.abs(dx)>70;x0=null;on=false;d.style.transition='';d.style.transform='';if(!git)return;
-  if($('zoom').open)return $('zoom').close();
-  if(d.open){if(kirli&&/^f[A-Z]/.test(sheet?.[0]||''))return say('Yazdıkların kaybolmasın: önce kaydet ya da çarpıya bas.');const p=BK[BK.length-1];return p?show(...p):close()}
-  if(!$('all').hidden&&!$('v-rehber').hidden)document.querySelector('#all [data-a=home]').click()};
+{let x0=null,y0=0,dx=0,yon=0,on=false;const d=$('dlg'),son=()=>{if(x0===null)return;const git=on&&Math.abs(dx)>70;x0=null;on=false;d.style.transition='';d.style.transform='';if(git)geri()};
  document.addEventListener('touchstart',ev=>{x0=null;if(ev.touches.length>1)return;const t=ev.touches[0],w=innerWidth;if(t.clientX>26&&t.clientX<w-26||$('wel')&&!$('wel').hidden)return;x0=t.clientX;y0=t.clientY;dx=0;on=false;yon=t.clientX<=26?1:-1},{passive:true});
  document.addEventListener('touchmove',ev=>{if(x0===null)return;const t=ev.touches[0];dx=t.clientX-x0;const dy=Math.abs(t.clientY-y0);if(!on){if(dy>12&&dy>Math.abs(dx)){x0=null;return}if(dx*yon>12)on=true;else return}if(ev.cancelable)ev.preventDefault();if(d.open&&!$('zoom').open){d.style.transition='none';d.style.transform=`translateX(${dx*yon>0?dx*.6:0}px)`}},{passive:false});
  document.addEventListener('touchend',son);document.addEventListener('touchcancel',()=>{dx=0;son()})}
