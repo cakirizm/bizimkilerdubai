@@ -24,7 +24,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
 - [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
 
-- [~] Toplu resim (Sedat): `site-foto` fonksiyonunun son halini canlıya yükle, sonra Profil > Yönetim > "Hepsine resim bul", kontrol et, yayınla. 178 fotoğrafsız mekanın 92'sinde web sitesi yazılı; kalanlara site ekle veya elle fotoğraf koy. Telefonda görünmesi için yeni sürüm gerekir.
+- [~] Toplu resim (Sedat): `site-foto` fonksiyonunun son halini canlıya yükle, sonra Profil > Yönetim > "Hepsine resim bul": önce "Siteleri ekle" (49 site), sonra resim bul, kontrol et, yayınla. 39 mekanın sitesi bulunamadı, onlara elle fotoğraf koy. Telefonda görünmesi için yeni sürüm gerekir.
 - [ ] Galata Fine Foods'un sitesi hacklenmiş (kumar reklamı çıkıyor): mekana haber ver, uygulamadaki site bağlantısını kaldır.
 
 ### İçerik
@@ -71,6 +71,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: üyelik onayı bağlantı yerine kodla, gerçek e-postayla denendi
 - [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi
 - [x] 2 Ocak: "Hepsine resim bul": fotoğrafsız mekanlara siteden resim seçer, yönetici onaylayınca yayına girer. 91 siteyle yerelde denendi, 64'üne buldu
+- [x] 2 Ocak: sitesi yazılı olmayan 88 mekanın 49'unun sitesi bulundu (`www/siteler.json`), tek düğmeyle boş olanlara yazılır. Yerelde denendi
 
 ## Hatalar ve çözümleri
 
@@ -83,6 +84,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | Mekan sayfasında başlığın yanından fotoğraf görünüyordu | Başlık şeridi dardı | Şerit tam genişlik yapıldı |
 | Günaydın'ın adı Arapçaya "iyi sabahlar" diye çevrildi | Selamlama ile aynı kelime | Çeviri anahtarları ayrıldı |
 | "Siteden resim getir" HuQQabaz'da çalışmadı, Huqqa'da çalıştı | Kesinleşmedi; site bu bilgisayardan açılıyor, Supabase'den açılmıyor | Elle ekle; ayrıntı Supabase > Edge Functions > Logs |
+| Resim arama bazı sitelerde dakikalarca takılıyordu (CLT Translation) | Uzun gömülü veride yavaş arama kalıbı; 2 Ocak düzeltildi | `site-foto` yeniden yüklenmeli |
 
 ## Ne nerede
 

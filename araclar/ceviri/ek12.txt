@@ -19,7 +19,7 @@ Fotoğrafı olmayan her mekanın kendi sitesine bakılır ve en uygun resim seç
 Hepsini yayınla (#)|Publish all (#)|نشر الكل (#)
 #/# bakıldı.|#/# checked.|تم فحص #/#.
 #/# bakıldı. Bitene kadar uygulamayı kapatma.|#/# checked. Keep the app open until it finishes.|تم فحص #/#. لا تغلق التطبيق حتى ينتهي.
-#/# yayınlanıyor, uygulamayı kapatma.|Publishing #/#, keep the app open.|جارٍ النشر #/#، لا تغلق التطبيق.
+#/# kaydediliyor, uygulamayı kapatma.|Saving #/#, keep the app open.|جارٍ الحفظ #/#، لا تغلق التطبيق.
 Seçilenler (#)|Selected (#)|المختارة (#)
 Yayına girenler (#)|Published (#)|المنشورة (#)
 Bunu alma|Skip this|تجاهل هذه
@@ -27,3 +27,8 @@ Yayından kaldır|Unpublish|إلغاء النشر
 # fotoğraf yayında.|# photos published.|تم نشر # صورة.
 Site hacklenmiş olabilir|Website may be hacked|قد يكون الموقع مخترقاً
 Bu site hacklenmiş olabilir, resim alınmadı.|This website may be hacked, no photos were taken.|قد يكون هذا الموقع مخترقاً، لم تُؤخذ أي صور.
+# mekanın web sitesi bulundu.|Websites found for # places.|تم العثور على مواقع لـ # مكان.
+Eklersen onlara da resim aranır.|Add them and photos will be searched there too.|أضفها وسيتم البحث عن صور فيها أيضاً.
+Listeye bak|See the list|عرض القائمة
+Siteleri ekle|Add websites|إضافة المواقع
+# web sitesi eklendi.|# websites added.|تمت إضافة # موقع.

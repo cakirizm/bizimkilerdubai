@@ -45,7 +45,8 @@ function images({ url, html }: { url: string; html: string }) {
     for (const [, , s] of m.matchAll(/\s(src|data-src|data-lazy-src|data-original)=["']([^"']+)/gi)) raw.push(s);
     for (const [, s] of m.matchAll(/srcset=["']([^"']+)/gi)) raw.push(s.trim().split(/,\s+/).pop()!.trim().split(/\s+/)[0]);   // en büyüğü sonda durur
   }
-  for (const [s] of h.matchAll(/(?:https?:)?\/?[^"'\s(),<>\\]+\.(?:jpe?g|webp|png|avif)(?:\?[^"'\s()<>\\]*)?/gi)) raw.push(s);
+  // Önce parçala, sonra uzantıya bak: tek kalıpla aramak gömülü uzun verilerde dakikalarca sürüyor
+  for (const [s] of h.matchAll(/[^"'\s(),<>\\]+/g)) if (s.length < 1000 && /\.(?:jpe?g|webp|png|avif)(?:\?|$)/i.test(s)) raw.push(s.replace(/^[^/]*?(?=https?:)/, ''));
   const out: string[] = [];
   for (const s of raw) {
     if (!s || /^data:/i.test(s)) continue;
