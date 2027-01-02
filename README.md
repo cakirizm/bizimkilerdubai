@@ -1,5 +1,7 @@
 # Bizimkiler Dubai
 
+Güncel durum ve yapılacaklar: [DURUM.md](DURUM.md)
+
 Dubai'deki Türkler için yerler, yorumlar, forum, gruplar ve etkinlikler. Ekranlar `www/` içinde, iPhone projesi `ios/` içinde (Capacitor).
 
 `www/config.js` Supabase projesine bağlı. Oradaki adres ve anahtar boşaltılırsa uygulama **deneme modunda** açılır: ekranlar görünür, yazılanlar sadece o telefonda kalır.

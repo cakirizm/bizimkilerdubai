@@ -1,0 +1,96 @@
+# Bizimkiler Dubai: durum
+
+Son güncelleme: 2 Ocak 2027
+
+Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar, ilanlar, buluşmalar, gezi rehberi ve günlük araçlar. Türkçe, İngilizce ve Arapça.
+
+**Şu an:** TestFlight'ta çalışıyor, App Store'a gönderilmedi. Mehmet sahip, Sedat yönetici.
+
+## Nasıl kullanılır
+
+- İşe başlamadan `git pull` yap ve bu dosyayı oku.
+- Bir işe başlayınca yanına adını yaz: `[~] ... (Sedat)`. İkiniz aynı işe girmeyin.
+- Bitince `[x]` yap, tarihi yaz, **Yapıldı** bölümüne taşı.
+- Yeni hata çıkarsa **Hatalar ve çözümleri** tablosuna tek satır ekle.
+- `[ ]` yapılmadı, `[~]` yapılıyor, `[x]` yapıldı.
+
+## Yapılacaklar
+
+### Önce bunlar
+- [ ] "Şifremi unuttum": uygulamada yok, şifresini unutan giremiyor. Önce e-posta gönderimi (SMTP) bağlanmalı.
+- [ ] SMTP bağla (ör. Brevo) ve onay e-postasındaki bağlantıyı düzelt. Şu an onaydan sonra `localhost` sayfasına gidiyor; onay geçiyor ama sayfa açılmıyor.
+- [ ] Menü kontrolü: "Ne yenir?" listesi menüde olmayan yemek göstermesin. Mercan'da "Kelle paça" duruyor, menüde yoksa sil.
+- [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
+- [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
+
+### İçerik
+- [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim).
+- [ ] Eksik bilgiler: 138 mekanda Instagram, 56 mekanda telefon yok.
+- [ ] Google puanı: 4 mekanda var. Google puanların kopyalanıp saklanmasına izin vermiyor; herkese açmadan önce kalsın mı karar ver.
+- [ ] İlk 10-20 üye, birkaç gerçek ilan ve yorum. Şu an hiç yorum ve ilan yok.
+- [ ] Arapçayı bilen birine okut.
+- [ ] Fiyat seviyeleri (uygun, orta, yüksek) bizim tahminimiz, kontrol et.
+
+### App Store'dan önce
+- [ ] `gizlilik.html` dosyasını bir adreste yayınla, App Store Connect'e yaz.
+- [ ] Ekran görüntüleri, açıklama, yaş sınırı, gizlilik soruları.
+- [ ] Apple'ın incelemesi için deneme hesabı.
+- [ ] Supabase'de "Confirm email" ayarı açık mı kontrol et; herkese açarken açık olmalı.
+
+### İsteğe bağlı
+- [ ] Google fotoğraf ve yorumları: kod hazır, anahtar yok. Kart ve 50 dolarlık geçici blokaj istediği için vazgeçildi.
+- [ ] Instagram fotoğrafları: kod hazır, `instagram` fonksiyonu yüklenmedi, Meta izni gerekiyor.
+- [ ] Fotoğrafsız kartlara "Temsilî" yemek fotoğrafı.
+- [ ] Kurye bölümü.
+
+## Yapıldı
+
+- [x] 1 Ocak: uygulamanın tamamı: Ana sayfa, Keşfet, Topluluk, İlanlar, Profil, sohbet, forum, gruplar, buluşmalar
+- [x] 1 Ocak: 200 mekan tarandı; 183 yayında, kapanmış veya şüpheli olanlar çıkarıldı
+- [x] 1 Ocak: gezi rehberi ve gerçek fotoğraflar, Araçlar (kur, para gönderme, kira, kıdem, resmî işler)
+- [x] 1 Ocak: İngilizce ve Arapça, koyu görünüm
+- [x] 1 Ocak: Supabase kuruldu, GitHub'a yüklendi
+- [x] 2 Ocak: iPhone projesi Capacitor 9 ve iOS 16'ya geçirildi
+- [x] 2 Ocak: yeni Apple sertifikası ve profili, Codemagic'ten ilk TestFlight sürümü
+- [x] 2 Ocak: Mehmet sahip, Sedat yönetici yapıldı
+- [x] 2 Ocak: Google ve Bizimkiler puanı, ana ekranda sıralama
+- [x] 2 Ocak: indirim silme, kayan fotoğraflar, kenardan çekince geri, üst şerit düzeltmesi
+- [x] 2 Ocak: forma "Ne yenir?", Google puanı ve yorum sayısı alanları
+
+## Hatalar ve çözümleri
+
+| Ne oldu | Neden | Çözüm |
+|---|---|---|
+| Yönetici mekanı kaydedemedi: "Buna iznin yok" | Uygulama her kaydı upsert ile yazıyor, veritabanı bunu yeni kayıt sanıp reddediyordu | `0003_yonetici_kaydetme.sql` |
+| Derleme uyumsuzdu (Codemagic'ten önce fark edildi) | Proje iOS 15, Capacitor 9 ise iOS 16 istiyor | iOS projesi yeniden kuruldu |
+| Profilde "Not uploaded" | Profildeki sertifika Codemagic'te yoktu; Codemagic'teki eskiler Apple'da yok | Yeni sertifika: `bizimkiler_dist` |
+| "You already have a current Distribution certificate" | Apple'da en fazla 3 sertifika oluyor | Kullanılmayan iptal edildi. **17 Eylül 2027 tarihlisine dokunma**, Saha Dışı kullanıyor |
+| Mekan sayfasında başlığın yanından fotoğraf görünüyordu | Başlık şeridi dardı | Şerit tam genişlik yapıldı |
+| Günaydın'ın adı Arapçaya "iyi sabahlar" diye çevrildi | Selamlama ile aynı kelime | Çeviri anahtarları ayrıldı |
+
+## Ne nerede
+
+| İş | Yer |
+|---|---|
+| Ekranlar ve mantık | `www/app.js`, görünüm `www/index.html` |
+| Gezi ve rehber yazıları, araçlar | `www/rehber.js`, `www/araclar.js` |
+| Supabase bağlantısı | `www/backend.js`, `www/config.js` |
+| Çeviri | `araclar/ceviri/` içine `Türkçe\|İngilizce\|Arapça` satırı ekle, `python3 araclar/dil_yap.py` çalıştır |
+| Veritabanı kuralları | `supabase/migrations/` (0001-0004 canlıda) |
+| Otomatik deneme | `python3 araclar/deneme.py` (Playwright ister) |
+| Derleme | `codemagic.yaml` |
+| Kurulum ayrıntısı | `README.md` |
+
+**Kullanılanlar:** düz HTML ve JavaScript, Capacitor 9, Supabase (ücretsiz plan), Codemagic, TestFlight.
+
+**Yeni sürüm:** `main`'e yükle > Codemagic (`cakir.dubai` hesabı) > bizimkilerdubai > Start new build > TestFlight.
+
+Mekan bilgisi, fotoğraf, puan ve onay uygulamanın içinden değişir, yeni sürüm istemez.
+
+## Dikkat
+
+- Mekanlar artık Supabase'de canlı düzenleniyor. `supabase/seed.sql` dosyasını canlıda yeniden çalıştırma, `www/seed.json` da eski veridir.
+- Şifre, `.p12`, `.p8`, Supabase `service_role` anahtarı bu depoya, sohbete veya bu dosyaya yazılmaz. `config.js` içindeki `anonKey` herkese açık anahtardır, sorun değil.
+- `.p12` dosyası ve şifresi Mehmet'te, kaybolursa yeni sertifika gerekir.
+- Uygulama kimliği: `com.cakirizm.bizimkiler`. Değiştirme.
+- Supabase ücretsiz planda bir hafta kullanılmazsa durur, panelden yeniden başlatılır.
