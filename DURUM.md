@@ -24,7 +24,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
 - [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
 
-- [ ] `site-foto` fonksiyonunu canlıya yükle (README bölüm 2) ve yönetici hesabıyla bir mekanda dene. Yüklenmeden "Siteden resim getir" düğmesi çalışmaz. Telefonda görünmesi için yeni sürüm de gerekir.
+- [~] `site-foto` canlıda (2 Ocak), ama HuQQabaz'da "Site açılamadı" verdi; yerelde aynı site çalışıyor. Hata nedenini gösteren sürümü yeniden yükle ve dene (Sedat). Düğmenin telefonda görünmesi için yeni sürüm gerekir.
 
 ### İçerik
 - [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim).
@@ -68,7 +68,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: Android projesi, geri tuşu, konum izni, paylaşma, simge; emülatörde denendi
 - [x] 2 Ocak: "Şifremi unuttum" (kodla şifre yenileme), SMTP Brevo ile bağlandı, gerçek e-postayla denendi
 - [x] 2 Ocak: üyelik onayı bağlantı yerine kodla, gerçek e-postayla denendi
-- [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi, canlıya yüklenmedi
+- [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi
 
 ## Hatalar ve çözümleri
 

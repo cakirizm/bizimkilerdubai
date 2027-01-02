@@ -6,3 +6,7 @@ Site açılamadı. Adresi kontrol et.|Couldn't open the website. Check the addre
 Eklemek istediğine dokun, sonra Kaydet’e bas. Yayınlamadan önce mekandan izin al.|Tap the ones you want, then press Save. Get the venue's permission before publishing.|اضغط على الصور التي تريدها ثم اضغط حفظ. احصل على إذن المكان قبل النشر.
 Bu resmi ekle|Add this photo|أضف هذه الصورة
 Bu resim alınamadı, başka birini dene.|Couldn't get this photo, try another one.|تعذر جلب هذه الصورة، جرّب صورة أخرى.
+Yönetici girişi doğrulanamadı. Çıkış yapıp yeniden gir.|Couldn't verify your admin sign-in. Sign out and sign in again.|تعذر التحقق من دخول المشرف. سجّل الخروج ثم ادخل من جديد.
+Bu site otomatik bakmaya izin vermiyor. Resimleri elle ekle.|This website doesn't allow automatic access. Add the photos by hand.|هذا الموقع لا يسمح بالوصول التلقائي. أضف الصور يدوياً.
+Site çok geç cevap verdi, tekrar dene.|The website took too long to respond, try again.|استغرق الموقع وقتاً طويلاً للرد، حاول مرة أخرى.
+Sunucuya ulaşılamadı, tekrar dene.|Couldn't reach the server, try again.|تعذر الوصول إلى الخادم، حاول مرة أخرى.

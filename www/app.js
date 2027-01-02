@@ -470,9 +470,10 @@ const toggle=async(c,id,d)=>{try{raw(c,id)?await db.doc(c+'/'+id).delete():await
 // Fotoğraf: küçültülüp yüklenir
 const kucult=async f=>{const b=await createImageBitmap(f),s=Math.min(1,(B.small?700:1280)/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*s;c.height=b.height*s;c.getContext('2d').drawImage(b,0,0,c.width,c.height);const o=await new Promise(r=>c.toBlob(r,'image/jpeg',B.small?.6:.82));return (await assets.upload(o)).id};
 // Mekanın kendi sitesindeki resimler: küçük olanlar ve logolar listede görünmez, dokununca forma eklenir
+const SFH={yetki:'Yönetici girişi doğrulanamadı. Çıkış yapıp yeniden gir.',engel:'Bu site otomatik bakmaya izin vermiyor. Resimleri elle ekle.',zaman:'Site çok geç cevap verdi, tekrar dene.',baglanti:'Sunucuya ulaşılamadı, tekrar dene.'};
 async function siteden(b){const w=$('i-w').value.trim(),box=$('sf');if(!w)return say('Önce web sitesi adresini yaz.');b.disabled=true;box.innerHTML='<p class="mut">Siteye bakılıyor…</p>';
- const l=(await B.siteFoto(/^https?:/.test(w)?w:'https://'+w))?.images;b.disabled=false;if(!box.isConnected)return;
- if(!l?.length)return box.innerHTML=`<p class="mut">${l?'Bu sitede uygun resim bulunamadı.':'Site açılamadı. Adresi kontrol et.'}</p>`;
+ const r=await B.siteFoto(/^https?:/.test(w)?w:'https://'+w),l=r?.images;b.disabled=false;if(!box.isConnected)return;
+ if(!l?.length)return box.innerHTML=`<p class="mut">${l?'Bu sitede uygun resim bulunamadı.':SFH[r?.error]||'Site açılamadı. Adresi kontrol et.'}</p>`;
  box.innerHTML='<p class="mut">Eklemek istediğine dokun, sonra Kaydet’e bas. Yayınlamadan önce mekandan izin al.</p><div class="thumbs sf"></div>';
  const g=box.lastChild;let kalan=l.length;const cik=x=>{x.remove();if(!--kalan&&box.isConnected)box.innerHTML='<p class="mut">Bu sitede uygun resim bulunamadı.</p>'};
  l.forEach(u=>{const x=document.createElement('button'),i=new Image();x.type='button';x.dataset.a='sfal';x.dataset.v=u;x.setAttribute('aria-label','Bu resmi ekle');i.alt='';i.referrerPolicy='no-referrer';i.onerror=()=>cik(x);i.onload=()=>{const a=i.naturalWidth,h=i.naturalHeight;if(Math.max(a,h)<500||Math.min(a,h)<250||a/h>3)cik(x)};i.src=u;x.append(i);g.append(x)})}

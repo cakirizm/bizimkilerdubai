@@ -4,7 +4,7 @@ const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...cors, 'content-type': 'application/json' } });
 
 async function staff(req: Request) {
-  const r = await fetch(`${Deno.env.get('SUPABASE_URL')}/rest/v1/rpc/is_staff`, { method: 'POST', body: '{}', headers: { apikey: Deno.env.get('SUPABASE_ANON_KEY') ?? '', authorization: req.headers.get('authorization') ?? '', 'content-type': 'application/json' } });
+  const r = await fetch(`${Deno.env.get('SUPABASE_URL')}/rest/v1/rpc/is_staff`, { method: 'POST', body: '{}', headers: { apikey: req.headers.get('apikey') ?? Deno.env.get('SUPABASE_ANON_KEY') ?? '', authorization: req.headers.get('authorization') ?? '', 'content-type': 'application/json' } });
   return r.ok && (await r.json()) === true;
 }
 
@@ -21,7 +21,7 @@ async function get(u: string, max: number, accept: string) {
     const r = await fetch(x, { redirect: 'manual', signal, headers: { accept, 'user-agent': 'Mozilla/5.0 (compatible; site-foto/1.0)' } });
     const to = r.headers.get('location');
     if (r.status >= 300 && r.status < 400 && to) { await r.body?.cancel(); x = safe(to, x.href); continue; }
-    if (!r.ok || !r.body) { await r.body?.cancel(); throw new Error('cevap'); }
+    if (!r.ok || !r.body) { await r.body?.cancel(); throw new Error([401, 403, 429, 503].includes(r.status) ? 'engel' : 'cevap ' + r.status); }
     const parts: Uint8Array[] = []; let n = 0;
     for await (const p of r.body as any) { n += p.length; if (n > max) throw new Error('boyut'); parts.push(p); }
     const all = new Uint8Array(n); let at = 0;
@@ -30,7 +30,11 @@ async function get(u: string, max: number, accept: string) {
   }
   throw new Error('yonlendirme');
 }
-const page = async (u: string) => { const r = await get(u, 4e6, 'text/html'); return { url: r.url, html: new TextDecoder().decode(r.body) }; };
+async function page(u: string, again = true): Promise<{ url: string; html: string }> {
+  const r = await get(u, 4e6, 'text/html'), html = new TextDecoder().decode(r.body);
+  const to = again && html.length < 5000 && html.match(/http-equiv=["']refresh["'][^>]*url=([^"'>\s]+)/i)?.[1];   // boş giriş sayfası asıl sayfaya gönderiyor
+  return to ? page(new URL(to, r.url).href, false) : { url: r.url, html };
+}
 
 const NO = /logo|icon|favicon|flag|sprite|placeholder|avatar|payment|badge|loader|loading|spinner|pattern|qr-?code|whatsapp|facebook|google|app-?store|blank|pixel|sertifika|certificate/i;
 function images({ url, html }: { url: string; html: string }) {
@@ -67,9 +71,9 @@ function unique(l: string[]) {
 function links({ url, html }: { url: string; html: string }) {
   const here = new URL(url), s = new Set<string>();
   for (const [, l] of html.matchAll(/<a\b[^>]*?href=["']([^"'#]+)/gi)) {
-    try { const x = safe(l, url); x.hash = ''; if (x.hostname === here.hostname && x.href !== here.href && /galer|gallery|foto|photo|dubai|menu|about|hakk/i.test(x.pathname) && !/\.\w{2,4}$/.test(x.pathname)) s.add(x.href); } catch { /* bozuk adres */ }
+    try { const x = safe(l, url); x.hash = ''; if (x.hostname === here.hostname && x.href !== here.href && /galer|gallery|foto|photo|dubai|emirates|uae|menu|about|hakk/i.test(x.pathname) && !/\.\w{2,4}$/.test(x.pathname)) s.add(x.href); } catch { /* bozuk adres */ }
   }
-  const rank = (u: string) => /galer|gallery|foto|photo/i.test(u) ? 0 : /dubai/i.test(u) ? 1 : 2;
+  const rank = (u: string) => /galer|gallery|foto|photo/i.test(u) ? 0 : /dubai|emirates|uae/i.test(u) ? 1 : 2;
   return [...s].sort((a, b) => rank(a) - rank(b)).slice(0, 4);
 }
 
@@ -84,7 +88,11 @@ Deno.serve(async (req) => {
       return new Response(r.body, { headers: { ...cors, 'content-type': 'application/octet-stream' } });
     }
     const first = await page(String(url));
-    const more = await Promise.allSettled(links(first).map(page));
+    const more = await Promise.allSettled(links(first).map((u) => page(u)));
     return json({ images: unique([first, ...more.flatMap((r) => r.status === 'fulfilled' ? [r.value] : [])].flatMap(images)).slice(0, 60) });
-  } catch { return json({ error: 'acilmadi' }, 502); }
+  } catch (x) {
+    const m = String((x as Error)?.message ?? x), zaman = (x as Error)?.name === 'TimeoutError';
+    console.error('site-foto', m);   // ayrıntı Supabase > Edge Functions > Logs içinde
+    return json({ error: zaman ? 'zaman' : m === 'engel' ? 'engel' : 'acilmadi' }, 502);
+  }
 });
