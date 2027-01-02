@@ -12,7 +12,7 @@ Uygulama üyelik ekranıyla açılır: e-posta, şifre, takma ad. App Store kura
 
 1. supabase.com'da proje aç.
 2. SQL Editor'de sırayla çalıştır: `supabase/migrations/0001_init.sql`, `supabase/migrations/0002_sosyal.sql`, `supabase/migrations/0003_yonetici_kaydetme.sql`, `supabase/migrations/0004_google_puani.sql`, sonra `supabase/seed.sql`.
-3. Uygulama şu an e-posta ve şifreyle üyelik kullanır (`www/config.js`, `login: 'sifre'`). Denemede Authentication > Sign In / Providers > Email içinde **Confirm email** kapalı olmalı. Herkese açmadan önce kendi SMTP hesabını bağla, Confirm email'i geri aç. Kodla girişe geçmek için iki e-posta şablonuna `{{ .Token }}` ekleyip `login: 'kod'` yap. “Şifremi unuttum” için SMTP bağlı olmalı ve “Reset password” şablonunda `{{ .Token }}` bulunmalı; uygulama bağlantı değil kod ister.
+3. Uygulama şu an e-posta ve şifreyle üyelik kullanır (`www/config.js`, `login: 'sifre'`). Denemede Authentication > Sign In / Providers > Email içinde **Confirm email** kapalı olmalı. Herkese açmadan önce kendi SMTP hesabını bağla, Confirm email'i geri aç. Kodla girişe geçmek için iki e-posta şablonuna `{{ .Token }}` ekleyip `login: 'kod'` yap. “Şifremi unuttum” için SMTP bağlı olmalı ve “Reset password” şablonunda `{{ .Token }}` bulunmalı; uygulama bağlantı değil kod ister. Üyelik onayı da aynı: “Confirm signup” şablonunda `{{ .Token }}` bulunmalı.
 4. Project Settings > API: adresi ve **anon** anahtarını `www/config.js` içine yaz. `service_role` anahtarını asla yazma.
 5. Uygulamaya giriş yap, sonra kendini yönetici yap:
    `insert into public.admins select id from auth.users where email='SENIN@EPOSTAN';`

@@ -17,7 +17,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 ## Yapılacaklar
 
 ### Önce bunlar
-- [ ] Onay e-postasındaki bağlantıyı düzelt. Şu an onaydan sonra `localhost` sayfasına gidiyor; onay geçiyor ama sayfa açılmıyor.
+- [~] Üyelik onayı kodla (Sedat): ekran hazır, `onay-kodu` dalında. Kalan: Supabase'de "Confirm signup" şablonuna `{{ .Token }}` ekle, gerçek e-postayla dene. Eski TestFlight sürümü kod ekranını bilmiyor, herkes yeni sürüme geçene kadar şablonda bağlantı da kalsın.
 - [ ] Kendi alan adını al, Brevo > Domains içinde doğrula ve gönderen adresi değiştir. Şu an kişisel bir Gmail adresinden gidiyor; spam'e düşebilir, herkese açmadan önce şart.
 - [ ] Menü kontrolü: "Ne yenir?" listesi menüde olmayan yemek göstermesin. Mercan'da "Kelle paça" duruyor, menüde yoksa sil.
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
@@ -57,6 +57,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: indirim silme, kayan fotoğraflar, kenardan çekince geri, üst şerit düzeltmesi
 - [x] 2 Ocak: forma "Ne yenir?", Google puanı ve yorum sayısı alanları
 - [x] 2 Ocak: "Şifremi unuttum" (kodla şifre yenileme), SMTP Brevo ile bağlandı, gerçek e-postayla denendi
+- [x] 2 Ocak: üyelik onayı için kod ekranı, sahte sunucuyla denendi
 
 ## Hatalar ve çözümleri
 
