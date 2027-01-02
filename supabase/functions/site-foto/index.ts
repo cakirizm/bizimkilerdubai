@@ -88,6 +88,7 @@ Deno.serve(async (req) => {
       return new Response(r.body, { headers: { ...cors, 'content-type': 'application/octet-stream' } });
     }
     const first = await page(String(url));
+    if (/slot\s*gacor|judi\s*online|situs\s*(slot|togel)|togel|deneme\s*bonusu|canl[ıi]\s*bahis|ka[cç]ak\s*(bahis|iddaa)/i.test(first.html)) return json({ error: 'supheli' }, 422);   // ele geçirilmiş site
     const more = await Promise.allSettled(links(first).map((u) => page(u)));
     return json({ images: unique([first, ...more.flatMap((r) => r.status === 'fulfilled' ? [r.value] : [])].flatMap(images)).slice(0, 60) });
   } catch (x) {

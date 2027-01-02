@@ -24,7 +24,8 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [ ] Fotoğraf ekle: 183 mekanın 4'ünde var (Mercan, Grand Bazaar, Baba İskender, Zouzou). Sıradaki: Günaydın, Bosporus, Turkish Village, CZN Burak, HuQQabaz, Nusr-Et, Kapadokya, BESH, Rüya.
 - [ ] Eklenen fotoğraflar için mekanlardan izin al, cevabın ekran görüntüsünü sakla.
 
-- [~] `site-foto` canlıda (2 Ocak), ama HuQQabaz'da "Site açılamadı" verdi; yerelde aynı site çalışıyor. Hata nedenini gösteren sürümü yeniden yükle ve dene (Sedat). Düğmenin telefonda görünmesi için yeni sürüm gerekir.
+- [~] Toplu resim (Sedat): `site-foto` fonksiyonunun son halini canlıya yükle, sonra Profil > Yönetim > "Hepsine resim bul", kontrol et, yayınla. 178 fotoğrafsız mekanın 92'sinde web sitesi yazılı; kalanlara site ekle veya elle fotoğraf koy. Telefonda görünmesi için yeni sürüm gerekir.
+- [ ] Galata Fine Foods'un sitesi hacklenmiş (kumar reklamı çıkıyor): mekana haber ver, uygulamadaki site bağlantısını kaldır.
 
 ### İçerik
 - [ ] Onay bekleyen 3 yere karar ver: Penti, FLO, İstikbal (Profil > Yönetim).
@@ -69,6 +70,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 - [x] 2 Ocak: "Şifremi unuttum" (kodla şifre yenileme), SMTP Brevo ile bağlandı, gerçek e-postayla denendi
 - [x] 2 Ocak: üyelik onayı bağlantı yerine kodla, gerçek e-postayla denendi
 - [x] 2 Ocak: mekan formuna "Siteden resim getir": mekanın kendi sitesindeki resimler listelenir, yönetici seçer. Yerelde denendi
+- [x] 2 Ocak: "Hepsine resim bul": fotoğrafsız mekanlara siteden resim seçer, yönetici onaylayınca yayına girer. 91 siteyle yerelde denendi, 64'üne buldu
 
 ## Hatalar ve çözümleri
 
@@ -80,6 +82,7 @@ Dubai'deki Türkler için iPhone uygulaması: mekanlar, puanlar, forum, gruplar,
 | "You already have a current Distribution certificate" | Apple'da en fazla 3 sertifika oluyor | Kullanılmayan iptal edildi. **17 Eylül 2027 tarihlisine dokunma**, Saha Dışı kullanıyor |
 | Mekan sayfasında başlığın yanından fotoğraf görünüyordu | Başlık şeridi dardı | Şerit tam genişlik yapıldı |
 | Günaydın'ın adı Arapçaya "iyi sabahlar" diye çevrildi | Selamlama ile aynı kelime | Çeviri anahtarları ayrıldı |
+| "Siteden resim getir" HuQQabaz'da çalışmadı, Huqqa'da çalıştı | Kesinleşmedi; site bu bilgisayardan açılıyor, Supabase'den açılmıyor | Elle ekle; ayrıntı Supabase > Edge Functions > Logs |
 
 ## Ne nerede
 

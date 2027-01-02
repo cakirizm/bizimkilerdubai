@@ -1,0 +1,29 @@
+Hepsine resim bul|Find photos for all|البحث عن صور للجميع
+Toplu resim bul|Bulk photo finder|البحث الجماعي عن الصور
+# mekana resim bul|Find photos for # places|ابحث عن صور لـ # مكان
+Açılmayanları tekrar dene|Retry the ones that failed|أعد محاولة ما لم يُفتح
+Durdur|Stop|إيقاف
+Bulunamayanlar (#)|Not found (#)|لم يُعثر عليها (#)
+Web sitesi yazılı olmayanlar (#)|No website listed (#)|بدون موقع مسجل (#)
+Başka resim|Another photo|صورة أخرى
+Emin misin? Kaldır|Are you sure? Remove|هل أنت متأكد؟ إزالة
+Aranıyor…|Searching…|جارٍ البحث…
+Elle ekle|Add by hand|إضافة يدوية
+Uygun resim bulunamadı|No suitable photo found|لم توجد صورة مناسبة
+Site izin vermiyor|Website doesn't allow it|الموقع لا يسمح
+Site geç cevap verdi|Website was slow to respond|تأخر رد الموقع
+Sunucuya ulaşılamadı|Couldn't reach the server|تعذر الوصول إلى الخادم
+Site açılamadı|Couldn't open the website|تعذر فتح الموقع
+Bu sitede başka uygun resim yok.|No other suitable photos on this website.|لا توجد صور مناسبة أخرى في هذا الموقع.
+Fotoğrafı olmayan her mekanın kendi sitesine bakılır ve en uygun resim seçilir. Sen kontrol edip yayınlayana kadar kimse görmez. Resimler mekanların malı, kullanmak için izin al.|Each place without a photo has its own website checked and the best photo is picked. Nobody sees them until you review and publish. The photos belong to the places, so get permission to use them.|يتم فحص موقع كل مكان بلا صورة وتُختار أنسب صورة. لن يراها أحد حتى تراجعها وتنشرها. الصور ملك للأماكن، فاحصل على إذن لاستخدامها.
+Hepsini yayınla (#)|Publish all (#)|نشر الكل (#)
+#/# bakıldı.|#/# checked.|تم فحص #/#.
+#/# bakıldı. Bitene kadar uygulamayı kapatma.|#/# checked. Keep the app open until it finishes.|تم فحص #/#. لا تغلق التطبيق حتى ينتهي.
+#/# yayınlanıyor, uygulamayı kapatma.|Publishing #/#, keep the app open.|جارٍ النشر #/#، لا تغلق التطبيق.
+Seçilenler (#)|Selected (#)|المختارة (#)
+Yayına girenler (#)|Published (#)|المنشورة (#)
+Bunu alma|Skip this|تجاهل هذه
+Yayından kaldır|Unpublish|إلغاء النشر
+# fotoğraf yayında.|# photos published.|تم نشر # صورة.
+Site hacklenmiş olabilir|Website may be hacked|قد يكون الموقع مخترقاً
+Bu site hacklenmiş olabilir, resim alınmadı.|This website may be hacked, no photos were taken.|قد يكون هذا الموقع مخترقاً، لم تُؤخذ أي صور.
